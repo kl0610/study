@@ -412,6 +412,18 @@ def dqp63(s):
     return Patcher(s, "dqp63")
 
 
+def dqp143(s):
+    """Don Quixote pages 143-150 - the tangled stirrup that puts both men on
+    the ground, the Prince of Knights welcomed into the Duke's castle, an
+    island promised at the dinner table, the chaplain walking out, and
+    Sancho telling the Duchess in private what really happened outside
+    Toboso. Scan rendered and read by eye into dq_pages_143_150.json, which
+    every question is checked against. Eight pages, two of them full-page
+    plates with no story on them: 145 and 147. The stretch ends Chapter 11,
+    so page 150 stops a third of the way down. Config only."""
+    return Patcher(s, "dqp143")
+
+
 def dqp116(s):
     """Don Quixote pages 116-124 — daylight on the nose-monster, the horse
     that stood still and lost Sampson Carrasco the duel, the cardboard mask,
@@ -707,6 +719,8 @@ APPS = {
     "reading/dq-p49-53":           (dqp49, dict(app="dqp49", shake="#card", lift=None,
                                            dragon=["all"])),
     "reading/dq-p63-70":           (dqp63, dict(app="dqp63", shake="#card", lift=None,
+                                           dragon=["all"])),
+    "reading/dq-p143-150":         (dqp143, dict(app="dqp143", shake="#card", lift=None,
                                            dragon=["all"])),
     "reading/dq-p116-124":         (dqp116, dict(app="dqp116", shake="#card", lift=None,
                                            dragon=["all"])),

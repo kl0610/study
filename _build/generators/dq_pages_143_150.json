@@ -1,0 +1,138 @@
+{
+ "book": "Don Quixote, Core Classics abridged edition",
+ "author": "Miguel de Cervantes",
+ "note": "A summary of what happens on each printed page of 143-150, read off the Core Classics scan page by page. The book is a scan with no text layer, so this file is the record of that reading and is what every question is checked against. These are notes on the action, not the book's text. This stretch finishes Chapter 11, The Duke's Hunting Party, which is why page 150 stops a third of the way down with white paper below it; Chapter 12 opens on 151 and is not part of tonight's reading. Two of the eight pages carry no story and are marked art: 145 and 147 are both full-page Dore plates. Page 143 opens in mid-sentence, carrying on from the foot of page 142, where Sancho got his foot tangled in a rope attached to his saddle. Page 146 and page 148 also open in mid-sentence, because the plates at 145 and 147 sit between them and the pages they continue.",
+ "chapter": "The Duke's Hunting Party (the end of it)",
+ "pages": {
+  "143": {
+   "facts": [
+    "Sancho, his foot caught in the rope from his saddle, ended up hanging with his feet upwards and his face on the ground",
+    "Don Quixote was unaware of Sancho's catastrophe and assumed his squire was at his proper post holding the stirrup",
+    "The knight began to dismount, intending to do it in the most graceful manner possible",
+    "His saddle turned under his weight and he was promptly thrown to the ground",
+    "Lying there, he vented his sense of shame by muttering curses on his squire",
+    "The Duke sent his servants to help the knight, who was now limping from his fall, and expressed his own concern over the accident",
+    "Don Quixote said there could be nothing unfortunate in an occasion which introduced him to his grace and the incomparable lady, his wife",
+    "The Duke corrected him softly: as long as Dulcinea del Toboso lives, he cannot very well say that any other lady is incomparable",
+    "Sancho interjected that when a potter has the knack of throwing good pots he can turn out quite a number in a row, and he expected it was the same in nature",
+    "Sancho swore her highness was every bit as good-looking as Lady Dulcinea",
+    "Don Quixote said no knight-errant in the world has ever had such a babbling squire as he is plagued with, and begged her ladyship to take no notice of him",
+    "The Duchess replied that if Sancho is talkative she shall like him better, for he may use original expressions which will interest her"
+   ],
+   "glossary": {
+    "incomparable": "beyond compare, better than anyone else, which is why the Duke says it cannot be said of a second lady while Dulcinea lives",
+    "babbling": "chattering on and on without stopping, which is Don Quixote's complaint about his squire"
+   }
+  },
+  "144": {
+   "facts": [
+    "The party set out for the Duke's country castle, with the Duke himself riding ahead to arrange a suitable reception for such a famous knight",
+    "When Don Quixote arrived he was met by a crowd of attentive servants who called him the Prince of Knights",
+    "The servants sprinkled him with perfumes, threw a fine scarlet cape over his shoulders and escorted him into the mansion with music",
+    "In the large hall they entered, hung with tapestries, he was made the object of more ceremonies",
+    "Six maidens took off his armor and would have completely undressed him, in order to change him into finer clothes, if his modesty had not opposed them",
+    "He was finally allowed to escape to the apartments assigned to him and Sancho, where he put on the splendid clothes the Duke had given him",
+    "He strapped on his sword and returned to the large hall with his new scarlet cape over his shoulders and a green satin cap on his head",
+    "Dinner was served there, and in spite of his protests he was seated at the head of the table",
+    "During dinner Don Quixote was coaxed into explaining his theories of knight-errantry, magic and spells, and into telling of his personal exploits, all of which he did with seriousness and modesty",
+    "Sancho occasionally added remarks of his own, which the company found very amusing and Don Quixote found very annoying",
+    "One of Sancho's comments touched on the promise his master had made him, and the sentence runs on past the foot of the page"
+   ],
+   "glossary": {
+    "tapestries": "heavy woven wall-hangings with pictures in them, which is what the great hall was hung with",
+    "modesty": "being shy about being seen undressed, which is what stopped the six maidens finishing the job"
+   }
+  },
+  "145": {
+   "art": true,
+   "caption": "Don Quixote was met by a crowd who called him the Prince of Knights.",
+   "facts": [
+    "A full-page engraving of the arrival at the castle: the knight among horses and a press of courtiers in a stone courtyard, with a long staircase and galleries of arched windows above",
+    "The caption repeats the welcome that the text already describes on page 144, so there is no story on this page that is not told better on the page before it"
+   ]
+  },
+  "146": {
+   "facts": [
+    "Sancho's dinner-table comment, begun on page 144, was about the promise his master had made to find him the governorship of an island",
+    "He complained there were no prospects that the promise might be fulfilled, though he believed it one day would be, if he lived long enough",
+    "Hearing this, the Duke declared that Sancho shall not be disappointed, and in the name of Don Quixote promised him the governorship of one of his own islands, which was now vacant",
+    "Don Quixote ordered Sancho to kneel and kiss his excellency's feet for the great favor he had done him",
+    "Sancho did so gratefully and with haste",
+    "A priest, the chaplain of the family, had been murmuring throughout dinner",
+    "The chaplain now stood up from the table, saying he could no longer be a part of fooling with a couple of lunatics, and left the room with his dinner unfinished",
+    "The Duke and Duchess made light of his exit, and Don Quixote commented on the lack of understanding of some narrow-minded people",
+    "When dinner was over Don Quixote retired to take a nap",
+    "The Duchess took Sancho to her rooms for a private conversation",
+    "She challenged Sancho to tell his true opinion of his master's sanity and the real facts about what had happened in the Dulcinea episode outside Toboso",
+    "Sancho frankly admitted that his master, who he said was one of the noblest men alive, and the sentence runs on past the foot of the page"
+   ],
+   "glossary": {
+    "governorship": "the job of governing a place, which is what the Duke promises Sancho over one of his islands",
+    "chaplain": "a priest attached to a household, in this case the Duke's family",
+    "lunatics": "mad people, which is what the chaplain calls the knight and his squire before walking out"
+   }
+  },
+  "147": {
+   "art": true,
+   "caption": "The Duchess took Sancho to her rooms for a private conversation.",
+   "facts": [
+    "A full-page engraving of a grand panelled room with an enormous carved fireplace, the ladies of the household seated and standing about, and Sancho kneeling on the floor among them",
+    "The caption repeats the sentence that ends page 146, so there is no story on this page that is not told better on the page before it"
+   ]
+  },
+  "148": {
+   "facts": [
+    "Sancho finished the sentence begun on page 146: his master, one of the noblest men in the world, was indeed crazy where some matters were concerned, but wise on some others",
+    "As to the Toboso affair, Sancho confessed that he had tricked his master, and he told her ladyship all the details of the business",
+    "The Duchess remarked that from what he said, Sancho must be as crazy as his master to believe his promises of promotion",
+    "She said it made her think it would be unwise to give him the governorship of an island",
+    "Sancho answered that he is as mad as his master in many ways, and that if he has been a fool to believe his master about the island, he has been a greater fool to follow him around the country on this knight-errant nonsense",
+    "He said he knows his master means honestly by him and he loves him well, and that he will stick with him through thick and thin, whatever happens",
+    "As for the island, Sancho was sure his master meant it sincerely, though he had never felt certain about getting it",
+    "He said that even now, if he does not get it because he is a fool, he has enough wisdom not to care about it",
+    "He has lived without an island since he was born, and when he dies it will be easier for Sancho the squire to get into heaven than Sancho the governor",
+    "The Duchess told him he certainly shall have the island, because the Duke will not go back on his word",
+    "She added that as for the rest of it, he will make a good governor if he does what he thinks is right and just"
+   ],
+   "glossary": {
+    "promotion": "being raised to a higher position, which here means Sancho being made a governor",
+    "sincerely": "meaning it honestly, which is how Sancho believes his master made the promise"
+   }
+  },
+  "149": {
+   "facts": [
+    "Sancho replied that he is naturally good-natured and fair-minded, but that he cannot put up with rogues",
+    "He said the best thing is to make a good beginning, and if he succeeds at that he shall be as good a governor as he is a squire",
+    "The Duchess returned to the matter of Dulcinea, saying she has reason to suspect that Sancho was a mere tool in the hands of the magicians, and as deceived by their illusions as was his master",
+    "She said it appears likely that the country girl who vaulted so nimbly onto the back of her mule was no other than Lady Dulcinea herself",
+    "She said Dulcinea may yet turn up in her true shape and convince Sancho that he was even more deceived than his master on that occasion",
+    "Sancho shouted Lord bless us, and said he had never thought of that",
+    "He said he now begins to see that his master spoke truly when he said he saw Lady Dulcinea in the cave of Montesinos exactly as Sancho had pretended she appeared to him on the road outside Toboso",
+    "Sancho asked how his stupid head could have thought up, on the spur of the moment, so many details of her appearance unless the magicians had been at work on him",
+    "He asked how his master could be so silly as to take his word over the evidence of his own eyes, unless the master was also under their spell",
+    "He asked whether her ladyship would think ill of him for his share in the business, since a simple fellow like him cannot be on guard against the cunning of those evil enchanters",
+    "He said he thought he was only inventing a way out of trouble, and the sentence runs on past the foot of the page"
+   ],
+   "glossary": {
+    "illusions": "things made to look real that are not, which is what the Duchess thinks the magicians worked on both men",
+    "deceived": "tricked into believing something false, which the Duchess says happened to Sancho as much as to his master",
+    "enchanters": "magicians who cast spells, blamed here for the whole Dulcinea business"
+   }
+  },
+  "150": {
+   "facts": [
+    "Sancho finished the sentence begun on page 149: he thought he was inventing a way to avoid his master's scolding, but all the while he was doing the wicked work of sorcerers",
+    "He exclaimed that God is the judge of everything",
+    "The Duchess reassured Sancho that she did not blame him, under the circumstances",
+    "She then got him to tell what happened at the cave of Montesinos, which was a new story to her",
+    "Afterward she sent him away to take a nap",
+    "She went to tell the Duke what she had learned and to arrange more entertainment for the knight and squire",
+    "The chapter ends a third of the way down this page, and the rest of the paper is blank"
+   ],
+   "glossary": {
+    "scolding": "a telling-off, which is what Sancho says he was trying to avoid when he invented the enchanted Dulcinea",
+    "sorcerers": "magicians, whose wicked work Sancho now fears he was doing without knowing it"
+   }
+  }
+ }
+}
