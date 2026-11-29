@@ -1,0 +1,129 @@
+{
+ "book": "Don Quixote, Core Classics abridged edition",
+ "author": "Miguel de Cervantes",
+ "note": "A summary of what happens on each printed page of 151-158, read off the Core Classics scan page by page. The book is a scan with no text layer, so this file is the record of that reading and is what every question is checked against. These are notes on the action, not the book's text. This stretch opens Chapter 12, which begins on page 151 and runs on past 158, so the reading breaks off in the middle of Sancho's complaint at the foot of 158. Only one of the eight pages carries no story: 156 is a full-page Dore plate and is marked art. Pages 153 and 154 each carry a half-page plate at the top with story printed underneath, so they are ordinary content pages and are asked about like the rest. Page 152 carries one of the book's own grey-circle glossary notes, on the boar-hunt, and that note is recorded in the glossary for that page.",
+ "chapter": "The Boar-Hunt, a Display of Magic, the Question of Flogging, and Good Advice (the start of it)",
+ "pages": {
+  "151": {
+   "facts": [
+    "Chapter 12 opens here, titled The Boar-Hunt, a Display of Magic, the Question of Flogging, and Good Advice",
+    "It was decided to organize a sort of theatrical performance on the adventure of Don Quixote at the cave of Montesinos",
+    "Five or six days were spent getting ready for it",
+    "Finally a large party set out for the mountains",
+    "Events were to start with a boar-hunt",
+    "The sport was begun with a tremendous amount of shouting and blowing of horns",
+    "Before long a huge boar was flushed from his cover, and the sentence runs on past the foot of the page"
+   ]
+  },
+  "152": {
+   "facts": [
+    "The boar was chased by dogs and hunters in the direction where the Duke, the Duchess and Don Quixote were waiting",
+    "As the great boar came near, the Duke attacked it with a long spear",
+    "Don Quixote raised his shield and drew his sword",
+    "Sancho ran and climbed a tree, but slipped as he was going up",
+    "He would have fallen, had his clothing not caught on a jagged stump of a lower branch",
+    "There he hung suspended and unable to get down without help",
+    "His clothes were gradually stretching from the strain on them, and he roared for help as he continued to droop toward the boar's reach, should it run near him",
+    "The boar never did run near him: while Sancho struggled and yelled, the hunters speared the boar and killed him",
+    "The carcass was carried on a mule to where a large tent had been pitched for a banquet",
+    "The whole party passed the day in gaiety and conversation",
+    "Soon after sunset the surrounding woods were suddenly lit up as if by magic and trumpets blared, alarming all who were not in on the secret",
+    "A mounted figure in the costume of a demon came out of the trees toward the Duke's party, blowing an enormous horn",
+    "Other ghostly figures could be seen moving through the forest"
+   ],
+   "glossary": {
+    "boar-hunt": "the book's own note on this page says wild boars are male pigs about three feet tall and five feet long with large menacing tusks, fierce and dangerous in the wild, and a favorite animal to hunt for sport"
+   }
+  },
+  "153": {
+   "plate": "A half-page engraving at the top of the page shows Sancho caught in the branches with the boar below him, captioned: Sancho continued to droop toward the boar's reach. The story is printed underneath it, so this is a content page and not a full-page plate.",
+   "facts": [
+    "The Duke called out to the mounted figure, asking who it was and what its business was there",
+    "The figure replied that it was the Devil, and that it was seeking Don Quixote de la Mancha",
+    "It said the shadows in the trees were six companies of magicians, escorting Dulcinea del Toboso",
+    "It said Dulcinea came under the protection of the brave French knight Montesino",
+    "It said she was coming to inform her knight how she may be freed from her enchantment"
+   ],
+   "glossary": {
+    "enchantment": "the spell Dulcinea is under, which is the thing the whole night's performance is arranged around"
+   }
+  },
+  "154": {
+   "plate": "A half-page engraving at the top of the page shows a torchlit procession of hooded figures and a skeletal figure with its arm raised, captioned: The figure proclaimed itself to be Merlin the magician. That caption belongs to what happens on page 155; the story printed underneath the picture is the exchange with the demon, so this is a content page and not a full-page plate.",
+   "facts": [
+    "Don Quixote stepped calmly forward and told the figure that if it was the Devil, it should know that Don Quixote de la Mancha stood before it",
+    "The demon exclaimed that he had not recognized him",
+    "The demon addressed him as Knight of the Lions",
+    "He said he was commanded by the valiant Montesinos to tell the knight to wait there until Montesinos arrives with Lady Dulcinea",
+    "He ended by saying may devils have the knight in their keeping",
+    "Don Quixote said to the Duke that he shall wait and hold this ground, even if all hell attacks him"
+   ]
+  },
+  "155": {
+   "facts": [
+    "A large wagon rumbled into view, pulled by four oxen with black blankets over their backs and flaming torches attached to their horns",
+    "It was driven by two extremely ugly figures, also in black",
+    "It carried an old man with a white beard, also dressed in black, who stood up and said he was the wise man Lirgandeo, and then sat back down",
+    "Next came a similar wagon whose occupant said aloud that he was the wise man Alguife, the friend of Urganda the Unknown",
+    "In a third wagon a repulsive figure proclaimed itself Arcalaus the enchanter, mortal enemy of Amadis of Gaul and all his kind",
+    "Then came a stately carriage drawn by six pale mules, each ridden by a figure in white holding a burning torch",
+    "On a throne in the carriage sat a woman of great beauty dressed in colorful, glittering garments",
+    "At her feet sat a male figure in a long robe with a black veil",
+    "As the carriage neared and stopped, that figure stood up, threw open his robe and cast off his veil, revealing a horrible image of death, as some people have tried to depict it",
+    "The figure proclaimed itself to be Merlin the Magician",
+    "Merlin recited verses to tell Don Quixote how to break the spell on Lady Dulcinea",
+    "The solution was to whip Sancho's bare flesh with three thousand three hundred lashes, struck with force"
+   ]
+  },
+  "156": {
+   "art": true,
+   "caption": "\"No,\" said Merlin. \"You must decide on the spot.\"",
+   "facts": [
+    "A full-page engraving of the night scene in the woods: ranks of hooded torchbearers, mounted figures crowded under dark trees, and Merlin standing in the carriage with one arm raised",
+    "The caption is a line Merlin speaks later, on page 159, after Sancho asks for a couple of days to think the lashes over, so it is not even an illustration of anything in tonight's reading"
+   ]
+  },
+  "157": {
+   "facts": [
+    "Sancho yelled, asking whether he was to be flogged in order that Lady Dulcinea is not enchanted, and said the Devil can fly away with that",
+    "He asked what his flesh had got to do with her ladyship",
+    "He said that if there is no other way of freeing her, then she will die under a spell as far as he is concerned",
+    "Don Quixote thundered at him as an ungrateful, garlic-stinking wretch, and asked whether he would not consent to be flogged for this purpose",
+    "Don Quixote threatened to tie him to a tree as naked as the hour he was born and give him six thousand six hundred lashes, which is double the number Merlin named",
+    "He told Sancho to say not a word, scoundrel, or he will tear his very soul out of him",
+    "Merlin interrupted that the lashes must be accepted freely, or the method will not work",
+    "Merlin added that there is no time fixed for the completion of the lashes, and that Sancho may give half the lashes to himself with his own hand",
+    "Sancho shouted that he will not have any lashes, whether from his own hand or anybody else's",
+    "He asked why he should be whipped for Lady Dulcinea's sake, and said it is different for his master, who calls her his life and soul",
+    "He said that if anybody's flesh has to be stung for her it should be his master's, and that it will not be his, and that is final",
+    "The glittering woman in the carriage then stood and removed her veil, revealing a face of exceptional beauty, and addressed Sancho",
+    "She began by calling him a soulless wretch, a crop-eared rascal and a thief, and the sentence runs on past the foot of the page"
+   ],
+   "glossary": {
+    "flogged": "whipped as a punishment, which is what Merlin's remedy asks of Sancho and what Sancho refuses",
+    "scoundrel": "a dishonest, worthless person, which is what Don Quixote calls his squire in the quarrel"
+   }
+  },
+  "158": {
+   "facts": [
+    "Dulcinea finished the sentence begun on page 157: if Sancho had been asked to throw himself from a tower, eat toads and lizards, or kill his wife and children, his squeamishness might be understandable",
+    "She said that to hesitate over three thousand three hundred lashes on his fat carcass, with its gross, filthy hide, is simply amazing, and that all who hear of it in the future will find it incredible",
+    "She told him to look at her with his big goggly eyes, see her tear-washed face, and think of the terrible fate from which he alone can save her",
+    "She said she can now appear as her natural self, but that because of his objections she shall be transformed again and her beauty concealed beneath the skin of a coarse peasant girl",
+    "She said that being whipped on that thick flesh of his will raise him from his laziness and gluttony, as well as restore her to her beauty",
+    "She said that if that is not reason enough, he should look on the unhappiness of his master and have compassion on him",
+    "The Duchess asked Sancho what he said now",
+    "Sancho said what he had said before, that he will not be lashed",
+    "He said he should like to ask Lady Dulcinea where she learned her manner of asking for a favor, since she wants his flesh sliced open to please her and at the same time calls him names the Devil himself hardly deserves",
+    "He asked whether she thinks his skin is made of brass, or that he cares two straws whether she remains under a spell or not",
+    "He asked where are the sweet words and presents she should offer to persuade him, and said she only abuses him",
+    "He said his master is just as bad, threatening him with a double dose of lashes and more names",
+    "He began a further complaint, and the sentence runs on past the foot of the page"
+   ],
+   "glossary": {
+    "squeamishness": "being easily sickened or shocked, which is what Dulcinea says would be understandable over a far worse demand than lashes",
+    "compassion": "pity for somebody else's suffering, which Dulcinea asks Sancho to feel for his master"
+   }
+  }
+ }
+}

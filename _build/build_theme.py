@@ -412,6 +412,19 @@ def dqp63(s):
     return Patcher(s, "dqp63")
 
 
+def dqp151(s):
+    """Don Quixote pages 151-158 - the boar-hunt that leaves Sancho hanging
+    by his clothes from a stump, the woods lit up after sunset, a demon who
+    says he is the Devil, a procession of enchanters in torchlit wagons,
+    and Merlin setting the price of Dulcinea's freedom at three thousand
+    three hundred lashes on a squire who will not have them. Scan rendered
+    and read by eye into dq_pages_151_158.json, which every question is
+    checked against. Eight pages, one of them a full-page plate: 156. The
+    plates on 153 and 154 are half-page, with story printed under them, so
+    those two are asked about like any other page. Config only."""
+    return Patcher(s, "dqp151")
+
+
 def dqp143(s):
     """Don Quixote pages 143-150 - the tangled stirrup that puts both men on
     the ground, the Prince of Knights welcomed into the Duke's castle, an
@@ -719,6 +732,8 @@ APPS = {
     "reading/dq-p49-53":           (dqp49, dict(app="dqp49", shake="#card", lift=None,
                                            dragon=["all"])),
     "reading/dq-p63-70":           (dqp63, dict(app="dqp63", shake="#card", lift=None,
+                                           dragon=["all"])),
+    "reading/dq-p151-158":         (dqp151, dict(app="dqp151", shake="#card", lift=None,
                                            dragon=["all"])),
     "reading/dq-p143-150":         (dqp143, dict(app="dqp143", shake="#card", lift=None,
                                            dragon=["all"])),

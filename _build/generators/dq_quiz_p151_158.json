@@ -1,0 +1,166 @@
+{
+ "title": "Don Quixote, pages 151–158",
+ "blurb": "A boar-hunt that leaves Sancho hanging in a tree, a procession of enchanters out of the dark woods, and a price set on Dulcinea's freedom that Sancho flatly refuses to pay.",
+ "sub": "Twelve questions on tonight's reading, about five minutes. Just the story: what happened, and who it happened to.",
+ "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
+ "note": "Questions and answers are shuffled every time, so running it twice is not the same quiz twice. Get one wrong and a hint names the page.",
+ "from": "dq_pages_151_158.json",
+ "items": [
+  {
+   "page": 151,
+   "q": "The Duke's household spent five or six days getting ready, and then a large party rode out into the mountains. What were the events to start with?",
+   "opts": [
+    "A boar-hunt, begun with a great deal of shouting and blowing of horns.",
+    "A tournament, with the knight jousting against the best of the Duke's men.",
+    "A falconry display, with hawks flown at herons along the riverbank.",
+    "A mock battle fought on foot between two parties of the Duke's servants."
+   ],
+   "a": 0,
+   "hint": "The whole outing was staged as a sort of theatrical performance about the cave of Montesinos, but it did not open with the acting.",
+   "why": "Events were to start with a boar-hunt, and the sport was begun with a tremendous amount of shouting and blowing of horns. Before long a huge boar was flushed from his cover."
+  },
+  {
+   "page": 152,
+   "q": "Sancho's answer to a charging boar was to run for a tree. What went wrong on the way up?",
+   "opts": [
+    "A branch snapped under him and dropped him almost at the boar's feet.",
+    "He slipped, and his clothes caught on a stump, leaving him hanging there.",
+    "He climbed the wrong tree entirely and found the Duke's hounds waiting below.",
+    "He got up safely but could not be coaxed down again until nightfall."
+   ],
+   "a": 1,
+   "hint": "He did not reach the ground, and he did not reach safety either. What saved him was also what trapped him.",
+   "why": "Sancho slipped as he was going up and would have fallen, had his clothing not caught on a jagged stump of a lower branch. There he hung suspended and unable to get down without help, his clothes gradually stretching from the strain."
+  },
+  {
+   "page": 152,
+   "q": "Sancho roared for help as he drooped lower and lower toward the boar's reach. What actually became of the boar?",
+   "opts": [
+    "It escaped into the thickest part of the woods and was not found again.",
+    "The Duke wounded it and Don Quixote finished it off with his sword.",
+    "It charged the tree, and servants had to drive it off.",
+    "It was speared and killed by the hunters, and never came near him."
+   ],
+   "a": 3,
+   "hint": "All that drooping was for nothing. Afterward the carcass was carried off on a mule to a tent pitched for a banquet.",
+   "why": "While Sancho struggled and yelled, the hunters speared the boar and killed him — it never did run near the tree. The carcass was carried on a mule to a large tent pitched for a banquet, and the party passed the day in gaiety and conversation."
+  },
+  {
+   "page": 153,
+   "q": "After sunset the woods lit up as if by magic, and a mounted figure rode out of the trees blowing an enormous horn. When the Duke called out to ask who it was, what did it answer?",
+   "opts": [
+    "A herald of the Duke's, sent ahead to announce the evening's banquet.",
+    "The ghost of Montesinos, come to answer for what he showed in the cave.",
+    "The Devil, and it was looking for Don Quixote de la Mancha himself.",
+    "An enchanter in Merlin's service, sent to carry the knight away."
+   ],
+   "a": 2,
+   "hint": "It also explained the other shadows in the trees: six companies of magicians, with somebody in the middle of them.",
+   "why": "The figure replied that it was the Devil and was seeking Don Quixote de la Mancha. It said the shadows in the trees were six companies of magicians escorting Dulcinea del Toboso, who came under the protection of the brave French knight Montesino to tell her knight how she might be freed from her enchantment."
+  },
+  {
+   "page": 154,
+   "q": "Don Quixote stepped calmly forward and announced that he was the man being looked for. What did the demon tell him to do?",
+   "opts": [
+    "Wait there until Montesinos arrived, bringing Lady Dulcinea with him.",
+    "Follow the wagons into the woods until Montesinos could be found.",
+    "Kneel, because Lady Dulcinea was already within sight of the clearing.",
+    "Ride out alone to meet the six companies of magicians in the trees."
+   ],
+   "a": 0,
+   "hint": "The demon apologized for not recognizing him and called him by a title he had earned earlier in the book. Then he gave him an order from Montesinos.",
+   "why": "The demon said he had not recognized him, addressed him as Knight of the Lions, and said he was commanded by the valiant Montesinos to tell him to wait there until Montesinos arrives with Lady Dulcinea. Don Quixote told the Duke he would wait and hold that ground even if all hell attacked him."
+  },
+  {
+   "page": 155,
+   "q": "Three wagons of enchanters went by, and then a stately carriage drawn by six pale mules. A veiled figure sat at the feet of a beautiful woman, and it stood up and cast off its veil. Who did it say it was?",
+   "opts": [
+    "Arcalaus the enchanter, the mortal enemy of Amadis of Gaul.",
+    "Merlin the Magician, who then recited verses about the spell.",
+    "The wise man Lirgandeo, who had ridden in the first of the wagons.",
+    "Montesinos himself, arriving at last as the demon had promised."
+   ],
+   "a": 1,
+   "hint": "What was under the veil was a horrible image of death. The other three names had already been called out from the wagons.",
+   "why": "The figure threw open his robe and cast off his veil, revealing a horrible image of death, and proclaimed itself to be Merlin the Magician. Lirgandeo, Alguife and Arcalaus had each announced themselves from the wagons before the carriage came."
+  },
+  {
+   "page": 155,
+   "q": "Merlin recited verses telling Don Quixote how the spell on Lady Dulcinea could be broken. What did the remedy turn out to be?",
+   "opts": [
+    "That the knight keep watch over his armor for three nights running.",
+    "That Dulcinea be carried to the cave of Montesinos before sunrise.",
+    "A year of penance done by Don Quixote in the mountains.",
+    "Three thousand three hundred lashes, laid on Sancho's bare flesh."
+   ],
+   "a": 3,
+   "hint": "The remedy did not ask anything of the knight at all. It asked a great deal of somebody standing nearby.",
+   "why": "The solution Merlin recited was to whip Sancho's bare flesh with three thousand three hundred lashes, struck with force."
+  },
+  {
+   "page": 157,
+   "q": "Sancho refused the lashes flatly, saying the Devil could fly away with the whole idea. How did his master answer him?",
+   "opts": [
+    "He threatened to tie him to a tree and give him double the number.",
+    "He said nothing, and let Merlin argue the point with his squire.",
+    "He offered Sancho the island at once if he would only agree to it.",
+    "He begged him, reminding Sancho of every kindness he had done him."
+   ],
+   "a": 0,
+   "hint": "He called his squire an ungrateful, garlic-stinking wretch first. The number he named was six thousand six hundred.",
+   "why": "Don Quixote thundered at him as an ungrateful, garlic-stinking wretch and threatened to tie him to a tree as naked as the hour he was born and give him six thousand six hundred lashes — double what Merlin had asked."
+  },
+  {
+   "page": 157,
+   "q": "Merlin interrupted the quarrel between master and squire to add a condition. What did he say about the lashes?",
+   "opts": [
+    "They had to be given all at once, before the night was over.",
+    "They had to be accepted freely, or the method would not work.",
+    "They had to be given by Don Quixote's hand and nobody else's.",
+    "They had to be counted aloud by Merlin himself as they fell."
+   ],
+   "a": 1,
+   "hint": "His condition undercut the threat that had just been made. He also said there was no time fixed for finishing them.",
+   "why": "Merlin interrupted that the lashes must be accepted freely or the method will not work. He added that there is no time fixed for their completion, and that Sancho may give half the lashes to himself with his own hand."
+  },
+  {
+   "page": 157,
+   "q": "Sancho argued that if anybody's flesh had to be stung over this spell, it should not be his. Whose did he say it should be, and why?",
+   "opts": [
+    "Because it was his master who had made the promise to Merlin, not him.",
+    "Because his master had far more flesh to spare than a squire did.",
+    "Because his master calls Dulcinea his life and soul; Sancho does not.",
+    "Because his master was the one who saw Dulcinea down in the cave."
+   ],
+   "a": 2,
+   "hint": "His point was about who actually cares for her. He himself said he did not care two straws.",
+   "why": "Sancho asked why he should be whipped for Lady Dulcinea's sake, and said it is different for his master, who calls her his life and soul. If anybody's flesh has to be stung for her it should be his master's — it will not be his, and that is final."
+  },
+  {
+   "page": 158,
+   "q": "The glittering woman in the carriage removed her veil, showed a face of exceptional beauty, and spoke to Sancho directly. What did she say would happen if he kept refusing?",
+   "opts": [
+    "She would be carried off by the magicians and never seen in Spain again.",
+    "She would come to him every night in his sleep until he gave in to her.",
+    "She would ask the Duke to take back the island he had promised him.",
+    "She would be transformed again, her beauty hidden as a peasant girl's."
+   ],
+   "a": 3,
+   "hint": "She said she could appear as her natural self now, and that it was his objections that would change that.",
+   "why": "She said she can now appear as her natural self, but that because of his objections she shall be transformed again and her beauty concealed beneath the skin of a coarse peasant girl. Being whipped, she said, would raise him from his laziness and gluttony as well as restore her beauty."
+  },
+  {
+   "page": 158,
+   "q": "The Duchess asked Sancho what he said now. He said what he had said before — but what was his complaint about the way Dulcinea had asked him?",
+   "opts": [
+    "That she had sent the Devil to fetch him rather than coming herself.",
+    "That she abused him instead of using the sweet words and presents.",
+    "That she had waited until his master was there to shame him with it.",
+    "That she had asked in verse, which he could not follow properly."
+   ],
+   "a": 1,
+   "hint": "He wanted to know where she had learned her manner of asking for a favor. She had just called him names the Devil himself hardly deserves.",
+   "why": "Sancho said he should like to ask where she learned her manner of asking for a favor: she wants his flesh sliced open to please her and at the same time calls him names the Devil hardly deserves. He asked where are the sweet words and presents she should offer to persuade him, and said she only abuses him."
+  }
+ ]
+}
