@@ -3,7 +3,7 @@
  "blurb": "The chain gang on the road to the galleys, the men who told him why they were there, and what he did about it. About six minutes.",
  "sub": "Fourteen questions on tonight's reading, about six minutes. Just the story: what happened, and who it happened to.",
  "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
- "note": "Questions and answers are shuffled every time, so running it twice is not the same quiz twice. Get one wrong and a hint names the page.",
+ "note": "The questions follow the book, page by page, so you study them in the order you read them. The four answers are shuffled every time. Get one wrong and a hint names the page — and at the end you can go back over just the ones you missed, then retake those asked another way.",
  "from": "dq_pages_63_70.json",
  "items": [
   {
@@ -17,7 +17,19 @@
    ],
    "a": 2,
    "hint": "Sancho named them the moment he saw them, before his master had worked out what impressed meant.",
-   "why": "Sancho said it was a chain gang, impressed by the king and going to the galleys. The men on horseback with muskets were guarding them."
+   "why": "Sancho said it was a chain gang, impressed by the king and going to the galleys. The men on horseback with muskets were guarding them.",
+   "b": {
+    "q": "Horsemen with muskets, and two men on foot with pikes and swords, came along the road. What did Sancho make of them straight away?",
+    "opts": [
+     "Men condemned by the king and taken to the galleys by force.",
+     "Soldiers of the king marching down to the coast against the Moors.",
+     "Pilgrims bound for a shrine, with a priest praying at their head.",
+     "Shepherds taking flocks to market."
+    ],
+    "a": 0,
+    "hint": "Sancho had to explain the word impressed to his master, who wanted to know whether the king really has the power to impress whoever he pleases.",
+    "why": "As soon as Sancho saw them he said it was a chain gang, impressed by the king and going to the galleys. He explained that those men had been condemned by the king for their crimes to serve in the galleys, and were being taken there by force."
+   }
   },
   {
    "page": 63,
@@ -30,7 +42,19 @@
    ],
    "a": 0,
    "hint": "Sancho was not arguing about danger. He was arguing about justice, and about who had done the wrong.",
-   "why": "Sancho said the king, for the sake of justice, does no wrong or violence to such men but only punishes them for their crimes. Don Quixote had just called it an occasion to oppose violence."
+   "why": "Sancho said the king, for the sake of justice, does no wrong or violence to such men but only punishes them for their crimes. Don Quixote had just called it an occasion to oppose violence.",
+   "b": {
+    "q": "Don Quixote saw a duty here. Sancho did not. What was Sancho's objection?",
+    "opts": [
+     "That no knight should pick a quarrel with muskets and pikes.",
+     "That the guards would let nobody near enough to speak to them.",
+     "That punishment for a crime is justice, not wrong or violence.",
+     "That they had no food left and no time to stop for anybody."
+    ],
+    "a": 2,
+    "hint": "His master's answer was that his duty is to oppose violence and help those who are suffering, and Sancho was arguing straight back at that.",
+    "why": "Sancho argued back that the king does no wrong or violence to such men for the sake of justice, but only punishes them for their crimes. Don Quixote had just said that this was an occasion for him to perform his duty, which is to oppose violence and help those who are suffering."
+   }
   },
   {
    "page": 63,
@@ -43,7 +67,19 @@
    ],
    "a": 1,
    "hint": "Sancho answered this one straight back, telling him the king had done the men no wrong at all.",
-   "why": "He said this was an occasion to perform his duty, which is to oppose violence and help those who are suffering. Sancho answered that the king does no wrong to such men and only punishes them for their crimes."
+   "why": "He said this was an occasion to perform his duty, which is to oppose violence and help those who are suffering. Sancho answered that the king does no wrong to such men and only punishes them for their crimes.",
+   "b": {
+    "q": "Don Quixote called the chain gang an occasion for performing his duty. How did he describe that duty?",
+    "opts": [
+     "Winning glory for Lady Dulcinea.",
+     "Serving the king wherever his officers happened to need him.",
+     "Punishing wrongdoers and seeing every crime fairly paid for.",
+     "Standing against violence and helping those who suffer."
+    ],
+    "a": 3,
+    "hint": "He had just worked out with Sancho that the men were not going of their own free will.",
+    "why": "Don Quixote said that this was an occasion for him to perform his duty, which is to oppose violence and help those who are suffering. He had just concluded, with Sancho agreeing, that the men were not going of their own free will."
+   }
   },
   {
    "page": 64,
@@ -56,7 +92,19 @@
    ],
    "a": 3,
    "hint": "He said his was not the sort of love Don Quixote was thinking of. What he had embraced so ardently was not a person.",
-   "why": "His affection was for a laundry basket of fine linen, and only the force of the law separated him from it. He was caught in the act, so nobody had to torture him into confessing."
+   "why": "His affection was for a laundry basket of fine linen, and only the force of the law separated him from it. He was caught in the act, so nobody had to torture him into confessing.",
+   "b": {
+    "q": "The first convict's answer was that he was there for falling in love. What did that turn out to mean?",
+    "opts": [
+     "He had run off with a rich man's daughter against her father's will.",
+     "His affection was for a laundry basket of fine linen.",
+     "He took the blame for a thief he loved.",
+     "He wrote love songs that mocked the king and all his officers."
+    ],
+    "a": 1,
+    "hint": "Only the force of the law separated him from it, and he was caught in the act, so nobody had to torture him into confessing.",
+    "why": "The fellow explained that his was not that sort of love: his affection had been for a laundry basket of fine linen, and only the force of the law separated him from it. He had been caught in the act, so nobody needed to torture him into confessing, and his sentence was a hundred lashes across the shoulders and three years in the galleys."
+   }
   },
   {
    "page": 64,
@@ -69,7 +117,19 @@
    ],
    "a": 1,
    "hint": "The records were right there. The guard's objection was about the moment, not about the paperwork.",
-   "why": "The chief guard said they carried the official records of the wretches, but that it was not a convenient time to read them out. That is why Don Quixote asked each man himself instead."
+   "why": "The chief guard said they carried the official records of the wretches, but that it was not a convenient time to read them out. That is why Don Quixote asked each man himself instead.",
+   "b": {
+    "q": "Don Quixote asked the guards why the men were being conducted along in chains. What did the one acting as chief say about the paperwork?",
+    "opts": [
+     "The official records were with him, but reading them could wait.",
+     "The men had nothing to say that was worth a gentleman's time at all.",
+     "The king had forbidden them to speak to anybody on the road.",
+     "He could ask what he liked once they had all reached the inn."
+    ],
+    "a": 0,
+    "hint": "The other mounted guard had already said the men were convicts, slaves of the King, and that there was no more to be said about it.",
+    "why": "The other mounted guard, who acted as chief, said they carried the official records of the wretches, but that it was not a convenient time to read them out. The first guard had already said the men were convicts, the slaves of the King, going to the galleys, and that there was no more to be said about it."
+   }
   },
   {
    "page": 66,
@@ -82,7 +142,19 @@
    ],
    "a": 0,
    "hint": "A guard had to explain it to Don Quixote, who thought singing sounded harmless enough.",
-   "why": "A guard explained that among these rogues, singing in pain means confessing under torture. The man had been tortured and confessed to stealing cattle."
+   "why": "A guard explained that among these rogues, singing in pain means confessing under torture. The man had been tortured and confessed to stealing cattle.",
+   "b": {
+    "q": "The second convict was said to pass for a canary. What did a guard explain that it meant among these rogues?",
+    "opts": [
+     "That he played music for a living once.",
+     "That he kept the guards cheerful on the road with his singing.",
+     "That he never stopped complaining about the weight of his chains.",
+     "Singing in pain: confessing while being tortured."
+    ],
+    "a": 3,
+    "hint": "The man had been tortured and had confessed to stealing cattle: six years in the galleys and two hundred lashes on the shoulders.",
+    "why": "A guard explained that among these rogues, singing in pain means confessing under torture. The guard said this man had been tortured and had confessed to stealing cattle, and that his sentence was six years in the galleys plus two hundred lashes on the shoulders."
+   }
   },
   {
    "page": 66,
@@ -95,7 +167,19 @@
    ],
    "a": 2,
    "hint": "The convicts had a saying about it: No is as easy to say as Yes.",
-   "why": "They hated him for confessing, because he had not the nerve to go on denying his guilt. They reckon a criminal has good luck when his fate depends only on his own tongue."
+   "why": "They hated him for confessing, because he had not the nerve to go on denying his guilt. They reckon a criminal has good luck when his fate depends only on his own tongue.",
+   "b": {
+    "q": "The guard said this man is always downcast, and gave the reason. Why did the rest of the gang hate and abuse him?",
+    "opts": [
+     "He had not the nerve to go on denying his guilt.",
+     "He got a lighter sentence than any of them and boasted of it.",
+     "He had stolen cattle from their own families before being caught.",
+     "He sang out of tune and kept them awake."
+    ],
+    "a": 0,
+    "hint": "Among themselves the convicts say that No is as easy to say as Yes, and they reckon a man has good luck when his fate rests on his own tongue.",
+    "why": "The guard said the man is always downcast because the other convicts hate and abuse him for confessing, since he had not the nerve to go on denying his guilt. The convicts say among themselves that No is as easy to say as Yes, and they reckon a criminal has good luck when his fate depends only on his own tongue rather than on witnesses and evidence."
+   }
   },
   {
    "page": 67,
@@ -108,7 +192,19 @@
    ],
    "a": 1,
    "hint": "This was Sancho acting on his own, without his master telling him to, and it cost him something.",
-   "why": "Sancho felt such compassion for the old man that he took a coin from his own pocket and gave it to him in charity."
+   "why": "Sancho felt such compassion for the old man that he took a coin from his own pocket and gave it to him in charity.",
+   "b": {
+    "q": "One of the convicts was an old man with a long gray beard who wept and said nothing at all. What did Sancho do about him?",
+    "opts": [
+     "He argued with the guards until the old man's collar came off.",
+     "He shared out his own bread and cheese.",
+     "He gave him a coin out of his own pocket, in charity.",
+     "He begged his master to buy the old man's freedom on the spot."
+    ],
+    "a": 2,
+    "hint": "The man beside him explained the charges, and the old man admitted them but said he had meant no harm. Sancho felt such compassion for him.",
+    "why": "The man beside him explained that this fellow was going to the galleys for four years for selling women to men, witchcraft and fortune-telling. The old man admitted the offenses but said he had meant no harm, and lamented that at his age and in his state of health he would never be free again. Sancho felt such compassion for the old man that he took a coin from his own pocket and gave it to him in charity."
+   }
   },
   {
    "page": 67,
@@ -121,7 +217,19 @@
    ],
    "a": 3,
    "hint": "He was the liveliest of all of them. He ended with a saying about life and hope.",
-   "why": "He said he was satisfied with the price of six years in the galleys, because he was still young, and while there is life there is hope. His neck had been about to be stretched."
+   "why": "He said he was satisfied with the price of six years in the galleys, because he was still young, and while there is life there is hope. His neck had been about to be stretched.",
+   "b": {
+    "q": "One of the gang was dressed as a student, and a guard called him a wonderful speaker. What was his own view of his sentence?",
+    "opts": [
+     "That his judges had been prejudiced against him from the start.",
+     "He was content with six years, being young, and hope still alive.",
+     "That he would appeal to the king as soon as they reached Toledo.",
+     "That he would have got away already but for the risk to his neck."
+    ],
+    "a": 1,
+    "hint": "The proofs were clear against him; he had no friends and no money, and his neck was about to be stretched, so he settled for the galleys.",
+    "why": "That man said the proofs were clear against him, and that having no friends and no money, and his neck about to be stretched, he was satisfied with the price of six years in the galleys. He added that he was still young, and while there is life there is hope."
+   }
   },
   {
    "page": 68,
@@ -134,7 +242,19 @@
    ],
    "a": 0,
    "hint": "An officer explained it. The answer was not about anything he had done on this particular road.",
-   "why": "An officer said he was guilty of more crimes than all the rest put together, and was so desperate and violent a ruffian that despite his shackles they always feared he would escape."
+   "why": "An officer said he was guilty of more crimes than all the rest put together, and was so desperate and violent a ruffian that despite his shackles they always feared he would escape.",
+   "b": {
+    "q": "The last man had an iron collar round his neck and his hands manacled to a belt at his waist. Why was he singled out like that?",
+    "opts": [
+     "He was the only one condemned to death instead of the galleys.",
+     "He had got out of the galleys twice before this journey began.",
+     "He had insulted the chief guard on the road that morning.",
+     "More crimes than all the others together, and violent with it."
+    ],
+    "a": 3,
+    "hint": "The officer said he was so desperate a ruffian that despite his shackles they always feared he would escape, and that he was going for ten years.",
+    "why": "An officer answered that he was guilty of more crimes than all the rest put together, and was so desperate and violent a ruffian that despite his shackles they always feared he would escape. The guard said the man was going for ten years, which is like being condemned to death, and named him as Gines de Pasamonte, also called Ginesillo de Parapilla."
+   }
   },
   {
    "page": 68,
@@ -147,7 +267,19 @@
    ],
    "a": 2,
    "hint": "Don Quixote asked him whether it was finished, and Gines said it could not be while he was still alive.",
-   "why": "Gines had written a clever history of his own life and left the book in pawn at the prison for two hundred reals. It told everything from his birth up to this latest sentence."
+   "why": "Gines had written a clever history of his own life and left the book in pawn at the prison for two hundred reals. It told everything from his birth up to this latest sentence.",
+   "b": {
+    "q": "The guard mentioned something Gines de Pasamonte had left behind at the prison for two hundred reals. What was it?",
+    "opts": [
+     "A clever history of his own life, written by himself.",
+     "A fine sword he had taken off one of the officers.",
+     "Two hundred reals he had won off the other prisoners.",
+     "The iron collar he had worn through an earlier sentence."
+    ],
+    "a": 0,
+    "hint": "He said he could not finish it while he was still alive, and that so far it tells everything from his birth up to this sentence.",
+    "why": "The guard said Gines had written a clever history of his own life and had left the book in pawn at the prison for two hundred reals. Gines answered for himself that he could not finish it while he was still alive, and that so far it told everything about him, from his birth up to this latest sentence to the galleys."
+   }
   },
   {
    "page": 69,
@@ -160,7 +292,19 @@
    ],
    "a": 3,
    "hint": "He said he had sworn to help the wretched and defend those oppressed by the strong. He said who had given him that job.",
-   "why": "He said Heaven had sent him into the world to be a professor of chivalry, and that he had sworn to help the wretched and defend those oppressed by the strong."
+   "why": "He said Heaven had sent him into the world to be a professor of chivalry, and that he had sworn to help the wretched and defend those oppressed by the strong.",
+   "b": {
+    "q": "Don Quixote turned round and addressed the whole chain gang. What did he say was urging him, even forcing him, to act?",
+    "opts": [
+     "That he had been a prisoner himself once and knew their suffering.",
+     "Why Heaven had sent him into the world: to profess chivalry.",
+     "That the enchanter had put them all in chains.",
+     "That they could carry word of his deeds to Dulcinea in Toboso."
+    ],
+    "a": 1,
+    "hint": "He had sworn to help the wretched and to defend those oppressed by the strong, and said that what can be done by fair means should not be done by force.",
+    "why": "He said all this was urging him, even forcing him, to make clear through them why Heaven had sent him into the world to be a professor of chivalry. He said he had sworn to help the wretched and to defend those who are oppressed by the strong, and that what can be done by fair means should not be done by force."
+   }
   },
   {
    "page": 70,
@@ -173,7 +317,19 @@
    ],
    "a": 2,
    "hint": "The guard was mocking him. He called the request pleasant foolery and brought a mouse into it.",
-   "why": "The chief guard told him to go on his way in peace, to mind the barber's bowl on his head, and not to go looking for five legs on a cat."
+   "why": "The chief guard told him to go on his way in peace, to mind the barber's bowl on his head, and not to go looking for five legs on a cat.",
+   "b": {
+    "q": "The chief guard called the whole speech pleasant foolery. What advice did he give the knight?",
+    "opts": [
+     "To ride ahead to the next town and fetch out a magistrate.",
+     "To hand over his lance and sword before anybody got hurt.",
+     "To pay over the twenty ducats he had promised to one of them.",
+     "To be off in peace and mind the barber's bowl on his head."
+    ],
+    "a": 3,
+    "hint": "He also said the silly mouse had popped his head out of his hole at last, and told him not to go looking for five legs on a cat.",
+    "why": "The chief guard called this pleasant foolery, and said the silly mouse had popped his head out of his hole at last. He told Don Quixote to go on his way in peace, to mind the barber's bowl he wore on his head, and not to go looking for five legs on a cat."
+   }
   },
   {
    "page": 70,
@@ -186,7 +342,19 @@
    ],
    "a": 1,
    "hint": "Don Quixote had said that what can be done by fair means should not be done by force. Look at what he did a moment later.",
-   "why": "He answered that the guard was a mouse and a cat himself, then attacked the officer, who had no chance to defend himself, and drove him to the ground with a lance thrust that wounded him badly."
+   "why": "He answered that the guard was a mouse and a cat himself, then attacked the officer, who had no chance to defend himself, and drove him to the ground with a lance thrust that wounded him badly.",
+   "b": {
+    "q": "How did the exchange with the chief guard finish?",
+    "opts": [
+     "The knight attacked and drove him to the ground, badly wounded.",
+     "The guard read the records out aloud to settle the argument.",
+     "The guard gave in, freed the prisoners and rode off.",
+     "Don Quixote begged his pardon and left the men in their chains."
+    ],
+    "a": 0,
+    "hint": "Don Quixote's reply was that the guard was a mouse and a cat himself, and the officer had no chance to defend himself at all.",
+    "why": "Don Quixote answered that the guard was a mouse and a cat himself. He immediately attacked the officer, who had no chance to defend himself, and drove him to the ground with a lance thrust that wounded him badly. For a moment the other guards were stunned by the unexpected attack, but they soon advanced on Don Quixote, who calmly waited for them."
+   }
   }
  ]
 }

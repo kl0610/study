@@ -3,7 +3,7 @@
  "blurb": "Toboso by night, the trick Sancho plays with three girls on donkeys, and the strange knight singing badly in the dark. All of Chapter 8, and the start of Chapter 9.",
  "sub": "Fourteen questions on tonight's reading, about six minutes. Just the story: what happened, and who it happened to.",
  "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
- "note": "Questions and answers are shuffled every time, so running it twice is not the same quiz twice. Get one wrong and a hint names the page.",
+ "note": "The questions follow the book, page by page, so you study them in the order you read them. The four answers are shuffled every time. Get one wrong and a hint names the page — and at the end you can go back over just the ones you missed, then retake those asked another way.",
  "from": "dq_pages_98_111.json",
  "items": [
   {
@@ -17,7 +17,19 @@
    ],
    "a": 3,
    "hint": "Their pouches were well-supplied and their purses were full of money. What he wanted from her was not help of that kind.",
-   "why": "He said he must have all the blessings of her ladyship in order to have good fortune in the perilous adventures that await them."
+   "why": "He said he must have all the blessings of her ladyship in order to have good fortune in the perilous adventures that await them.",
+   "b": {
+    "q": "Chapter 8 starts them out with full pouches and full purses, and they set their course straight for Toboso. What reason did Don Quixote give for going there before anything else?",
+    "opts": [
+     "He had sworn to the freed convicts that he would do it.",
+     "He needed her blessings for the perilous adventures ahead.",
+     "Sancho had offered to show him the lady's palace there.",
+     "The great festival at Saragossa had not got under way yet."
+    ],
+    "a": 1,
+    "hint": "Toboso is the home of the imaginary Lady Dulcinea, and he wanted good fortune in hand before anything dangerous.",
+    "why": "Don Quixote gave his reason for going there first: he must have all the blessings of her ladyship in order to have good fortune in the perilous adventures that await them."
+   }
   },
   {
    "page": 99,
@@ -30,7 +42,19 @@
    ],
    "a": 1,
    "hint": "They had waited outside under some oak trees on purpose, having decided not to enter the town before nightfall.",
-   "why": "It was much later when they got into the city and all the inhabitants seemed to be in bed. Except for the barking of dogs, the whole town was hushed in silence."
+   "why": "It was much later when they got into the city and all the inhabitants seemed to be in bed. Except for the barking of dogs, the whole town was hushed in silence.",
+   "b": {
+    "q": "They waited for nightfall before going in, and it was much later still when they got into the city. What was Toboso like when they did?",
+    "opts": [
+     "The gates were shut, so they had to wait for daybreak outside.",
+     "The square was full of people waiting for a festival to start.",
+     "A watchman offered to take them to her house.",
+     "Everybody in bed, and silence except for dogs barking."
+    ],
+    "a": 3,
+    "hint": "Don Quixote told Sancho to lead on to the palace, saying it was possible she was still awake. Sancho asked what palace.",
+    "why": "It was much later when they got into the city and all the inhabitants seemed to be in bed. Except for the barking of dogs, the whole town was hushed in silence. Don Quixote told Sancho to lead on to the palace, for it is possible she is still awake, and Sancho asked what palace, saying it was a small, ordinary house when he saw it."
+   }
   },
   {
    "page": 100,
@@ -43,7 +67,19 @@
    ],
    "a": 2,
    "hint": "He had already told his worship once where she lives, and it was not on a grand street. The knight called him a blockhead for saying it.",
-   "why": "Sancho said that is clearly a church, and that he had already told his worship the lady lives down an alley. The knight cried Blockhead and asked whether palaces exist on alleys."
+   "why": "Sancho said that is clearly a church, and that he had already told his worship the lady lives down an alley. The knight cried Blockhead and asked whether palaces exist on alleys.",
+   "b": {
+    "q": "Don Quixote picked out a vast building in the dark and declared it must be his lady's palace. What did Sancho tell him it really was?",
+    "opts": [
+     "A church — and he had already said she lives down an alley.",
+     "A barn, with her father's wheat still stacked up inside it.",
+     "A pavilion where the great ladies retire to amuse themselves.",
+     "The very inn where the two of them were tossed in a blanket."
+    ],
+    "a": 0,
+    "hint": "The knight cried Blockhead and asked whether palaces exist on alleys. Sancho said every country has its own customs.",
+    "why": "Don Quixote pointed out a vast building that must be his lady's palace, and Sancho said that is clearly a church, and that he had already told his worship the lady lives down an alley. The knight cried Blockhead, and asked whether palaces exist on alleys, and Sancho answered that he knows not, that every country has its own customs."
+   }
   },
   {
    "page": 101,
@@ -56,7 +92,19 @@
    ],
    "a": 0,
    "hint": "He had been thinking that any country girl would serve, if only he could persuade his master she was in disguise.",
-   "why": "Just as he was about to return to his master he saw three peasant girls mounted on donkeys coming from the direction of the city, which was the very thing he wanted. He rode back and announced that Lady Dulcinea and two of her damsels were coming to pay a visit."
+   "why": "Just as he was about to return to his master he saw three peasant girls mounted on donkeys coming from the direction of the city, which was the very thing he wanted. He rode back and announced that Lady Dulcinea and two of her damsels were coming to pay a visit.",
+   "b": {
+    "q": "Sancho turned off the road meaning to hide till evening, and sat there a long while without working out what to do. What got him out of it?",
+    "opts": [
+     "Remembering that his master had never once seen her face.",
+     "A laborer went past who claimed to know the lady's house.",
+     "Three peasant girls came out of the city, riding donkeys.",
+     "His master came looking for him and abandoned the search."
+    ],
+    "a": 2,
+    "hint": "He had been thinking that any country girl would do, since he could pass her off as Lady Dulcinea in disguise — and here came the very thing.",
+    "why": "He had been thinking that if only he could get hold of some country girl, he could persuade his master that she was Lady Dulcinea in disguise, and just as he was about to return to his master he saw three peasant girls mounted on donkeys coming from the direction of the city: the very thing he wanted."
+   }
   },
   {
    "page": 102,
@@ -69,7 +117,19 @@
    ],
    "a": 3,
    "hint": "He said it plainly, and said it more than once. Sancho pretended to be amazed that his master could see only donkeys.",
-   "why": "Don Quixote said he saw only three plain-looking country girls riding on donkeys, and insisted they are donkeys, at least as they appear to him. Sancho told him to clear his eyes and come pay reverence to her anyway."
+   "why": "Don Quixote said he saw only three plain-looking country girls riding on donkeys, and insisted they are donkeys, at least as they appear to him. Sancho told him to clear his eyes and come pay reverence to her anyway.",
+   "b": {
+    "q": "Sancho whispered that there they were, shining like the sun. What did Don Quixote say was in front of him?",
+    "opts": [
+     "The same shining ladies, and he thanked Sancho for the news.",
+     "Nothing but three plain country girls up on donkeys.",
+     "Three ladies, with their faces hidden from him by magic.",
+     "An empty road, which frightened him."
+    ],
+    "a": 1,
+    "hint": "Sancho pretended to be amazed and asked how it was possible he saw only donkeys where there were three belfrys, as white as pure snow.",
+    "why": "Don Quixote said he saw only three plain-looking country girls riding on donkeys. Sancho, pretending to be amazed, asked whether it was possible he saw only donkeys where there are three belfrys, as white as pure snow, and Don Quixote insisted they are donkeys, or at least they appear so to him."
+   }
   },
   {
    "page": 103,
@@ -82,7 +142,19 @@
    ],
    "a": 1,
    "hint": "He got down on his knees as well. What stopped him was what he could see of her, and it left him with nothing at all to say.",
-   "why": "By this time Don Quixote was also on his knees in front of the girl, but he could see only her wide, homely face and flat nose, and felt so confused that he could not say a word."
+   "why": "By this time Don Quixote was also on his knees in front of the girl, but he could see only her wide, homely face and flat nose, and felt so confused that he could not say a word.",
+   "b": {
+    "q": "Sancho was down in the dust calling one of the girls Queen and Princess. What was his master doing by this time?",
+    "opts": [
+     "On his knees too, struck dumb by a wide, homely face.",
+     "Reciting the letter he had written to her up in the mountains.",
+     "Still on Rocinante, unwilling to kneel before a country girl.",
+     "Drawing his sword at the enchanters."
+    ],
+    "a": 0,
+    "hint": "He could see only a wide, homely face and a flat nose, and felt so confused that he could not say a word.",
+    "why": "By this time Don Quixote was also on his knees in front of the girl. But he could see only her wide, homely face and flat nose, and he felt so confused that he could not say a word. For their part, the girls were astonished and bewildered both at being stopped and at being addressed in such a fashion."
+   }
   },
   {
    "page": 104,
@@ -95,7 +167,19 @@
    ],
    "a": 0,
    "hint": "He told Sancho to rise, and said that fate had shot her last cruel arrow into his wretched heart.",
-   "why": "He said the enchanters have doomed him never to see the matchless Lady Dulcinea in her own person, that they have degraded her beauty into the coarse looks of a country girl, and that they may even turn her into a goblin just to increase his suffering."
+   "why": "He said the enchanters have doomed him never to see the matchless Lady Dulcinea in her own person, that they have degraded her beauty into the coarse looks of a country girl, and that they may even turn her into a goblin just to increase his suffering.",
+   "b": {
+    "q": "One girl called them a couple of fools and another told Sancho to shut up. What account did Don Quixote give himself of what he was looking at?",
+    "opts": [
+     "That the real Dulcinea had sent a servant to test him with.",
+     "That Sancho had led him to the wrong girl by honest mistake.",
+     "That he had fasted too long.",
+     "Enchanters had dragged her beauty down to country looks."
+    ],
+    "a": 3,
+    "hint": "He whispered to Sancho to rise, and said fate had shot her last cruel arrow into his wretched heart, and that they might even turn her into a goblin.",
+    "why": "Don Quixote sadly whispered to Sancho to rise, saying he sees now that fate has shot her last cruel arrow into his wretched heart, and that the enchanters have doomed him never to see the matchless Lady Dulcinea in her own person. He said they have degraded her beauty into the coarse looks of a country girl, and may even turn her into a goblin just to increase his suffering."
+   }
   },
   {
    "page": 105,
@@ -108,7 +192,19 @@
    ],
    "a": 2,
    "hint": "It was something he said he distinctly noticed. Sancho agreed, and said the enchanters might at least have left her breath alone.",
-   "why": "He said the enchanters make her condition as unattractive to him as possible, so that instead of the fragrant scent she has from living among flowers they give her the smell of garlic, which he distinctly noticed."
+   "why": "He said the enchanters make her condition as unattractive to him as possible, so that instead of the fragrant scent she has from living among flowers they give her the smell of garlic, which he distinctly noticed.",
+   "b": {
+    "q": "Watching the girl ride away, Don Quixote said the enchanters make her condition as unattractive to him as they possibly can. What did he give as his evidence?",
+    "opts": [
+     "That her own donkey had thrown her the moment she moved.",
+     "Garlic where a lady living among flowers should be fragrant.",
+     "That she answered him rudely, which his own lady never would.",
+     "That she got into the saddle the way a man would do it."
+    ],
+    "a": 1,
+    "hint": "Sancho agreed they are vile creatures, and said they might at least have left her breath alone.",
+    "why": "He said that instead of the fragrant scent she has from living among flowers, they give her the smell of garlic, which he distinctly noticed. Sancho agreed they are vile creatures, said he should like to see them all strung up by the gills like smoked fish, and that they might at least have left her breath alone."
+   }
   },
   {
    "page": 106,
@@ -121,7 +217,19 @@
    ],
    "a": 1,
    "hint": "Sancho was struggling not to laugh at how well his trick had gone. After a little more talk they mounted their beasts and took a road.",
-   "why": "After some more conversation of the same sort, they mounted their beasts and took the road to Saragossa, where a great annual festival was about to take place."
+   "why": "After some more conversation of the same sort, they mounted their beasts and took the road to Saragossa, where a great annual festival was about to take place.",
+   "b": {
+    "q": "After some more talk of the same sort they mounted their beasts and took the road. Where were they going, and why there?",
+    "opts": [
+     "Into the Sierra Morena again, to sit out the enchanters there.",
+     "Back into the city, to try the alley Sancho had spoken of.",
+     "To Saragossa, where a great annual festival was coming up.",
+     "Home to the village, with the search given up as hopeless."
+    ],
+    "a": 2,
+    "hint": "Sancho was struggling not to laugh at the success of his trick, and the chapter ends on this page.",
+    "why": "After some more conversation of the same sort, they mounted their beasts and took the road to Saragossa, where a great annual festival was about to take place. Sancho struggled to keep from laughing at the success of his trick. Chapter 8 ends here."
+   }
   },
   {
    "page": 107,
@@ -134,7 +242,19 @@
    ],
    "a": 3,
    "hint": "Sancho slept soundly straight through it. His master's slumber was the lighter of the two.",
-   "why": "Don Quixote's lighter slumber was disturbed by the sound of voices. Sitting up, he saw two men on horseback, and heard one say to stop and attend to the horses, since the place offered pasture and the silence and solitude his thoughts of love require."
+   "why": "Don Quixote's lighter slumber was disturbed by the sound of voices. Sitting up, he saw two men on horseback, and heard one say to stop and attend to the horses, since the place offered pasture and the silence and solitude his thoughts of love require.",
+   "b": {
+    "q": "Chapter 9 has them bedded down under wide-spreading oaks, Sancho sound asleep and his master in a lighter slumber. What woke the knight?",
+    "opts": [
+     "Voices. Two men on horseback had stopped there for the night.",
+     "Rocinante hauling at his tether to get at the pasture.",
+     "A guitar being played badly somewhere further down the valley.",
+     "Sancho crying out about the island in his sleep again."
+    ],
+    "a": 0,
+    "hint": "One of them said to stop and attend to the horses, since the place offered pasture and the silence and solitude his thoughts of love require.",
+    "why": "Sancho slept soundly, but before long Don Quixote's lighter slumber was disturbed by the sound of voices. Sitting up, he saw two men on horseback, and heard one say to the other to stop and attend to the horses, for the place seemed to offer not only pasture but the silence and solitude his thoughts of love require."
+   }
   },
   {
    "page": 108,
@@ -147,7 +267,19 @@
    ],
    "a": 0,
    "hint": "He counted himself among the men the stranger claimed to have won over, and said he had never made any such acknowledgement.",
-   "why": "The stranger claimed he had caused her superior beauty to be admitted by all the knights of Navarre, Leon, Castile, and all the knights of La Mancha. Don Quixote said that is not true, for he is a knight of La Mancha and has never made such an acknowledgement, and said the man is raving."
+   "why": "The stranger claimed he had caused her superior beauty to be admitted by all the knights of Navarre, Leon, Castile, and all the knights of La Mancha. Don Quixote said that is not true, for he is a knight of La Mancha and has never made such an acknowledgement, and said the man is raving.",
+   "b": {
+    "q": "The stranger finished his song with a complaint addressed to divine Casildea de Vandalia. Which part of it did Don Quixote flatly deny?",
+    "opts": [
+     "That he had ridden further for her than any knight living.",
+     "That she had set him tasks which he had already carried out.",
+     "That the knights of La Mancha had admitted her beauty.",
+     "That no other knight-errant was in love."
+    ],
+    "a": 2,
+    "hint": "He said he is himself a knight of La Mancha and has never made such an acknowledgement, and concluded that the stranger is raving.",
+    "why": "The stranger asked whether it is not enough that he has caused her superior beauty to be admitted by all the knights of Navarre, Leon, Castile, and all the knights of La Mancha. Don Quixote said to Sancho that this is not true, for he is a knight of La Mancha and he has never made such an acknowledgement, nor will he ever make one so unfavorable to his lady. He concluded that the stranger is raving."
+   }
   },
   {
    "page": 109,
@@ -160,7 +292,19 @@
    ],
    "a": 2,
    "hint": "He had just invited the knight to sit down beside him and behold the very model of sorrow and misery.",
-   "why": "The mournful stranger took Don Quixote by the arm and invited him to sit down, and when Don Quixote said he took it the woes were due to an unrequited passion for a fair lady, the stranger nodded and asked if Don Quixote was also suffering so."
+   "why": "The mournful stranger took Don Quixote by the arm and invited him to sit down, and when Don Quixote said he took it the woes were due to an unrequited passion for a fair lady, the stranger nodded and asked if Don Quixote was also suffering so.",
+   "b": {
+    "q": "The mournful stranger took Don Quixote by the arm and sat him down, and Don Quixote said he took it the trouble was an unreturned love for a fair lady. What did the stranger do?",
+    "opts": [
+     "Denied it, and said his trouble was a debt of honor instead.",
+     "Got up and challenged Don Quixote on the spot, there and then.",
+     "Laughed, and said knights never speak of it.",
+     "Nodded, and asked whether his guest was suffering the same."
+    ],
+    "a": 3,
+    "hint": "He had already invited the knight to come over and behold the very model of sorrow and misery.",
+    "why": "The mournful stranger took Don Quixote by the arm and invited him to sit down. Don Quixote said that from what he had just heard, he took it the stranger's woes are due to love, an unrequited passion for a fair lady. The stranger nodded, and asked if Don Quixote was also suffering so."
+   }
   },
   {
    "page": 110,
@@ -173,7 +317,19 @@
    ],
    "a": 3,
    "hint": "One of the two rewards belonged to the church, which made Sancho say the other master must be a knight of the church in some sort.",
-   "why": "Sancho answered that his master has promised him the governorship of an island, and the stranger's squire said his own master is offering him a fat canonry."
+   "why": "Sancho answered that his master has promised him the governorship of an island, and the stranger's squire said his own master is offering him a fat canonry.",
+   "b": {
+    "q": "The two squires got talking about what each of them had been promised. What were the two rewards on offer?",
+    "opts": [
+     "A share of the spoils, and nothing else.",
+     "An earldom for Sancho, and a bishopric for the other.",
+     "A fat canonry for one squire, an island for Sancho.",
+     "Nothing for Sancho, and a canonry for the other squire."
+    ],
+    "a": 2,
+    "hint": "Sancho said that made the other man's master a knight of the church, in some sort, and that his own master had been advised to be an archbishop.",
+    "why": "The stranger's squire said his own master is offering him a fat canonry, and Sancho said that then his master is a knight of the church, in some sort. Sancho said his own master was advised to be an archbishop, but he would be nothing less than the emperor, and that he is always afraid his master will turn to the church and leave him in the lurch, for he has no learning that way."
+   }
   },
   {
    "page": 111,
@@ -186,7 +342,19 @@
    ],
    "a": 1,
    "hint": "He granted the madness at once. What he would not grant was that his master tells lies.",
-   "why": "Sancho said his master is certainly mad, but he is not a liar, and is as honest and innocent as a babe. You can persuade him of anything, and that is why Sancho loves him and cannot leave him in spite of all his follies."
+   "why": "Sancho said his master is certainly mad, but he is not a liar, and is as honest and innocent as a babe. You can persuade him of anything, and that is why Sancho loves him and cannot leave him in spite of all his follies.",
+   "b": {
+    "q": "The other squire called his own master a scoundrel as well as crazy and brave. How did Sancho answer for his?",
+    "opts": [
+     "That he had honestly never thought about it before.",
+     "That he agreed, and would leave him at the very next town.",
+     "That his master is neither mad nor a scoundrel, only unlucky.",
+     "Mad certainly, but no liar — honest and innocent as a babe."
+    ],
+    "a": 3,
+    "hint": "He said you can persuade his master of anything, and that is why he loves him and cannot leave him in spite of all his follies.",
+    "why": "Sancho answered that his own master is certainly mad, but he is not a liar. He said his master is as honest and innocent as a babe, that you can persuade him of anything, and that is why he loves him and cannot leave him in spite of all his follies. The other said it is the blind leading the blind and they will all end up in a ditch."
+   }
   }
  ]
 }

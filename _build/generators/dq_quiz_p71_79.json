@@ -3,7 +3,7 @@
  "blurb": "How the rescue went wrong, what Pasamonte took in the night, and the new idea Don Quixote had in the mountains. About six minutes.",
  "sub": "Fourteen questions on tonight's reading, about six minutes. Just the story: what happened, and who it happened to.",
  "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
- "note": "Questions and answers are shuffled every time, so running it twice is not the same quiz twice. Get one wrong and a hint names the page.",
+ "note": "The questions follow the book, page by page, so you study them in the order you read them. The four answers are shuffled every time. Get one wrong and a hint names the page — and at the end you can go back over just the ones you missed, then retake those asked another way.",
  "from": "dq_pages_71_79.json",
  "items": [
   {
@@ -17,7 +17,19 @@
    ],
    "a": 0,
    "hint": "He helped one convict in particular, and that convict was the first of the whole gang to get loose.",
-   "why": "Sancho gave Gines de Pasamonte a hand at removing his shackles, and Gines was the first in the gang to get free. He then seized the wounded guard's sword and pistol."
+   "why": "Sancho gave Gines de Pasamonte a hand at removing his shackles, and Gines was the first in the gang to get free. He then seized the wounded guard's sword and pistol.",
+   "b": {
+    "q": "The guards could not decide whether to fight the knight or hold on to the prisoners, and ended up doing nothing of use. What was Sancho busy with meanwhile?",
+    "opts": [
+     "Pulling his master back from the wounded officer on the ground.",
+     "Gathering up the stones they threw.",
+     "Getting Pasamonte's shackles off, so he was free first.",
+     "Riding off to the mountains to wait for his master there."
+    ],
+    "a": 2,
+    "hint": "Once free, that man threw himself on the wounded guard and seized his sword and pistol.",
+    "why": "Sancho gave Gines de Pasamonte a hand at removing his shackles, and Gines was the first in the gang to get free. He at once threw himself on the wounded guard and seized his sword and pistol, and threatened the other guards with them until they scurried away."
+   }
   },
   {
    "page": 71,
@@ -30,7 +42,19 @@
    ],
    "a": 3,
    "hint": "He reminded them how much they owed him first. The errand he gave them was about telling someone what he had done.",
-   "why": "He commanded them to go to Toboso, lay the chain that had bound them at the feet of Lady Dulcinea, and tell how they were freed by his heroic feats. After that they could go where they pleased."
+   "why": "He commanded them to go to Toboso, lay the chain that had bound them at the feet of Lady Dulcinea, and tell how they were freed by his heroic feats. After that they could go where they pleased.",
+   "b": {
+    "q": "Don Quixote called the freed men together and reminded them how much they owed him. What did he command them to do?",
+    "opts": [
+     "Carry the wounded guard to the nearest inn and get help for him.",
+     "Take the chain to Toboso and lay it at Lady Dulcinea's feet.",
+     "Scatter into the mountains and keep clear of the officers.",
+     "Return to the galleys once the guards had all gone home."
+    ],
+    "a": 1,
+    "hint": "They were also to tell her how they had been freed by his heroic feats, and after that they could go where they pleased.",
+    "why": "He called them together and reminded them of what he had done for them and how much they owed him. He commanded them to go to Toboso and there lay the chain that had bound them together at the feet of Lady Dulcinea, and to tell how they were freed by his heroic feats. After that, he said, they could go where they pleased."
+   }
   },
   {
    "page": 72,
@@ -43,7 +67,19 @@
    ],
    "a": 1,
    "hint": "They were escaped prisoners on an open road. Gines was thinking about what would happen next, not about Toboso.",
-   "why": "He said they must scatter and hide from the pursuit of justice. He offered instead that each of them would say prayers for their rescuer, since they could do that as they ran and hid."
+   "why": "He said they must scatter and hide from the pursuit of justice. He offered instead that each of them would say prayers for their rescuer, since they could do that as they ran and hid.",
+   "b": {
+    "q": "Gines answered for the whole gang and turned the order down. What did he say they had to do instead?",
+    "opts": [
+     "Take the guards' weapons and lie in wait for the next gang.",
+     "Follow the knight about and serve him as his own men.",
+     "Go home and beg for shelter.",
+     "Break up and hide from the pursuit of justice."
+    ],
+    "a": 3,
+    "hint": "What he offered instead was that each of them say prayers for their rescuer, since they could do that while running and hiding.",
+    "why": "Gines finished his refusal: instead of going to Toboso they must scatter and hide from the pursuit of justice. He proposed that they should each say prayers for their rescuer, since they could do that as they ran and hid."
+   }
   },
   {
    "page": 72,
@@ -56,7 +92,19 @@
    ],
    "a": 2,
    "hint": "Pasamonte had worked out by now what sort of man he was arguing with, and stopped arguing.",
-   "why": "Seeing the mental state of the man he was dealing with, Pasamonte motioned the convicts to step back a few paces, and from there they began throwing a hurricane of stones."
+   "why": "Seeing the mental state of the man he was dealing with, Pasamonte motioned the convicts to step back a few paces, and from there they began throwing a hurricane of stones.",
+   "b": {
+    "q": "Pasamonte had now worked out the mental state of the man he was dealing with. What did he do about the demand that he carry the chain himself?",
+    "opts": [
+     "Waved the convicts back a few paces, and the stones started.",
+     "Drew the pistol and fired a shot over the knight's head.",
+     "Agreed to it, and then slipped away as soon as it got dark enough.",
+     "Laughed, and told the others to say their prayers for him."
+    ],
+    "a": 0,
+    "hint": "From where they were standing, the convicts began throwing a hurricane of stones at the knight and his squire.",
+    "why": "Pasamonte, seeing now the mental state of the man he was dealing with, motioned to the convicts to step back a few paces. From there the convicts began throwing a hurricane of stones at the knight and his squire."
+   }
   },
   {
    "page": 73,
@@ -69,7 +117,19 @@
    ],
    "a": 0,
    "hint": "Both he and Rocinante were already flat on the ground, badly bruised. What came next was the thing he wore on his head.",
-   "why": "Pasamonte beat him repeatedly with the brass barber's basin, then banged the basin on the ground until it was almost smashed to pieces."
+   "why": "Pasamonte beat him repeatedly with the brass barber's basin, then banged the basin on the ground until it was almost smashed to pieces.",
+   "b": {
+    "q": "Pasamonte went for Don Quixote once the stones had put him flat on the ground. What was the weapon?",
+    "opts": [
+     "The chain that had bound the whole gang of convicts together.",
+     "The flat of the wounded guard's sword.",
+     "His own brass basin, which was nearly smashed by the end.",
+     "The lance he had used on the officer earlier."
+    ],
+    "a": 2,
+    "hint": "After beating him with it repeatedly, he banged it on the ground until it was almost in pieces.",
+    "why": "Pasamonte then ruthlessly attacked Don Quixote, beating him repeatedly with the brass barber's basin, and then banged the basin on the ground until it was almost smashed to pieces."
+   }
   },
   {
    "page": 73,
@@ -82,7 +142,19 @@
    ],
    "a": 3,
    "hint": "They took clothes. Sancho lost something too, even though he had hidden behind his donkey.",
-   "why": "They stripped off Don Quixote's jacket and trousers, and took Sancho's cloak as well, then hurriedly divided the spoils and made off in different directions."
+   "why": "They stripped off Don Quixote's jacket and trousers, and took Sancho's cloak as well, then hurriedly divided the spoils and made off in different directions.",
+   "b": {
+    "q": "The convicts divided the spoils in a hurry before making off in different directions. What had they taken?",
+    "opts": [
+     "Sancho's cloak, and the jacket and trousers off the knight.",
+     "The food they had carried off from the funeral procession.",
+     "The lance and the shield, leaving him nothing to fight with.",
+     "Rocinante's saddle and bridle, along with Sancho's donkey."
+    ],
+    "a": 0,
+    "hint": "They divided the spoils hurriedly and made off in different directions, quickly out of sight. The chapter ends there.",
+    "why": "Next the convicts stripped off Don Quixote's jacket and trousers, and Sancho's cloak was taken as well. After hurriedly dividing the spoils they made off in different directions and were quickly out of sight. The chapter ends here."
+   }
   },
   {
    "page": 74,
@@ -95,7 +167,19 @@
    ],
    "a": 2,
    "hint": "They rode until night, talking about how ungrateful some people are, and stopped among two rocks and some cork trees.",
-   "why": "They made for the mountains and by night time arrived at the gorges of the Sierra Morena, choosing a resting place between two rocks in a grove of cork trees."
+   "why": "They made for the mountains and by night time arrived at the gorges of the Sierra Morena, choosing a resting place between two rocks in a grove of cork trees.",
+   "b": {
+    "q": "Chapter 6 opens with the two of them taking the road as soon as they were able. Where were they heading, and when did they get there?",
+    "opts": [
+     "Back to the inn where the blanket-tossing had happened, by noon.",
+     "Home to their village, to sit out the search.",
+     "To Toboso, to carry the chain to Lady Dulcinea themselves.",
+     "Into the Sierra Morena gorges, arriving by night time."
+    ],
+    "a": 3,
+    "hint": "They talked on the way about the ingratitude of some people, and then picked a resting place between two rocks in a grove of cork trees.",
+    "why": "As soon as Don Quixote and Sancho were able to take the road again they made for the mountains to hide for a time, talking as they went about the ingratitude of some people. By night time they arrived at the gorges of the Sierra Morena, and after searching a little they chose a resting place between two rocks in a grove of cork trees."
+   }
   },
   {
    "page": 74,
@@ -108,7 +192,19 @@
    ],
    "a": 1,
    "hint": "They had just settled between two rocks in a grove of cork trees. Fate brought somebody else along in the same direction.",
-   "why": "Fate had it that the villain Pasamonte wandered in the same direction and arrived at the very spot where master and man were resting."
+   "why": "Fate had it that the villain Pasamonte wandered in the same direction and arrived at the very spot where master and man were resting.",
+   "b": {
+    "q": "Fate had somebody wander into the very spot where master and man had settled down. Who was it?",
+    "opts": [
+     "A party of brothers in white, carrying a black litter.",
+     "The chief guard, who had followed them into the mountains.",
+     "The villain Pasamonte, who had come the same way.",
+     "The old goatherd who knew the paths."
+    ],
+    "a": 2,
+    "hint": "They had picked a place between two rocks in a grove of cork trees, and fate had it that he arrived at the very spot.",
+    "why": "But fate had it that the villain Pasamonte wandered in the same direction and arrived at the very spot where master and man were resting, between two rocks in a grove of cork trees."
+   }
   },
   {
    "page": 75,
@@ -121,7 +217,19 @@
    ],
    "a": 3,
    "hint": "He cast a covetous eye over both animals while they slept, and judged which of the two was worth having.",
-   "why": "He judged the horse to be of little use and of no cash value, but the donkey was sturdy. Taking it was the hard part, because Sancho was asleep on her back."
+   "why": "He judged the horse to be of little use and of no cash value, but the donkey was sturdy. Taking it was the hard part, because Sancho was asleep on her back.",
+   "b": {
+    "q": "Pasamonte cast covetous eyes over the horse and the donkey both. What made him settle on the donkey?",
+    "opts": [
+     "He judged the horse of little use and no cash value.",
+     "Sancho had been asleep on the horse and would have woken.",
+     "Don Quixote had already promised him the donkey anyway.",
+     "The horse was lame and would not carry him far."
+    ],
+    "a": 0,
+    "hint": "He had recognized the pair of them and saw how soundly they slept. The donkey, he reckoned, was sturdy.",
+    "why": "Pasamonte recognized them, and seeing how soundly they slept, cast covetous eyes on the knight's horse and the squire's donkey. He judged the horse to be of little use and no cash value, but the donkey was sturdy."
+   }
   },
   {
    "page": 75,
@@ -134,7 +242,19 @@
    ],
    "a": 2,
    "hint": "Sancho never woke up. He only found out at daybreak, when he stretched and fell.",
-   "why": "He cut four stakes of wood, propped them under the four corners of the saddle, gently loosened it and led the donkey out, leaving Sancho still mounted and undisturbed."
+   "why": "He cut four stakes of wood, propped them under the four corners of the saddle, gently loosened it and led the donkey out, leaving Sancho still mounted and undisturbed.",
+   "b": {
+    "q": "Sancho had arranged himself to sleep on Dapple's own back, crouched on the wooden saddle. How was the donkey got out from under him?",
+    "opts": [
+     "He was woken and told to get down off the animal.",
+     "Four stakes under the saddle corners, then she was led out.",
+     "He was lifted off and laid down on the ground asleep.",
+     "Pasamonte waited for him to roll off the saddle in his sleep."
+    ],
+    "a": 1,
+    "hint": "He cut four stakes of wood and propped them under the four corners, then gently loosened the saddle. Sancho fell straight to the ground at daybreak.",
+    "why": "After a while Pasamonte cut four stakes of wood and quietly propped them under the four corners of the saddle. Then, gently loosening the saddle, he led the donkey out from under it and made off with the beast, leaving Sancho still mounted and undisturbed. At the break of day Sancho awoke, yawned and stretched, and instantly fell to the ground in a heap."
+   }
   },
   {
    "page": 77,
@@ -147,7 +267,19 @@
    ],
    "a": 0,
    "hint": "His master did not get the donkey back. He offered him something to make up for it instead.",
-   "why": "Sancho calmed down at last after Don Quixote promised him three of the donkeys he had at home. They then ate what was left of their food and rode on."
+   "why": "Sancho calmed down at last after Don Quixote promised him three of the donkeys he had at home. They then ate what was left of their food and rode on.",
+   "b": {
+    "q": "Sancho's wailing over Dapple echoed off all the rocks around. What did his master say that finally quieted him?",
+    "opts": [
+     "That he could ride Rocinante.",
+     "That the gold coins out of the case were his to keep.",
+     "That he could have three of the donkeys from home.",
+     "That Pasamonte would be hunted down for the theft."
+    ],
+    "a": 2,
+    "hint": "They ate what was left of their food for breakfast and went back to wandering the glens and ravines.",
+    "why": "Don Quixote tried to comfort his grieving squire, and Sancho at last calmed down after Don Quixote promised him three of the donkeys he had at home. After eating what was left of their food for breakfast, the knight and squire resumed their aimless wanderings through the glens and ravines of the country."
+   }
   },
   {
    "page": 77,
@@ -160,7 +292,19 @@
    ],
    "a": 1,
    "hint": "Don Quixote was taken with one thing in it and Sancho was taken with another.",
-   "why": "The case held linen underwear, a pocket-book and more than a hundred gold coins. The pocket-book had sad love poems in it, which Don Quixote read with deep interest, while Sancho pocketed the money."
+   "why": "The case held linen underwear, a pocket-book and more than a hundred gold coins. The pocket-book had sad love poems in it, which Don Quixote read with deep interest, while Sancho pocketed the money.",
+   "b": {
+    "q": "The rotten leather case was strapped to a saddle cushion that had clearly lain there a long time. What did it hold?",
+    "opts": [
+     "A chain, and the official papers belonging to the freed convicts.",
+     "Bread and wine, and a map of the Sierra Morena.",
+     "A letter addressed to the Lady Dulcinea del Toboso.",
+     "Underwear, a pocket-book of sad love poems, and gold coins."
+    ],
+    "a": 3,
+    "hint": "There were more than a hundred gold coins in it, and Don Quixote read what was in the pocket-book with deep interest and sympathy.",
+    "why": "The case contained linen underwear, a pocket-book and more than a hundred gold coins. In the pocket-book were some sad love poems, which Don Quixote read with deep interest and sympathy. Sancho, with the permission of his master, stuffed the money in a pouch."
+   }
   },
   {
    "page": 79,
@@ -173,7 +317,19 @@
    ],
    "a": 3,
    "hint": "Not anybody he had met. He remembered it out of a book, from a knight in a wilderness like this one.",
-   "why": "He remembered that Amadis of Gaul had gone mad in a similar wilderness to act out his love for Angelica the Fair, who had rejected him, and decided to imitate his example."
+   "why": "He remembered that Amadis of Gaul had gone mad in a similar wilderness to act out his love for Angelica the Fair, who had rejected him, and decided to imitate his example.",
+   "b": {
+    "q": "The new idea that came to Don Quixote in the mountains was to go mad deliberately. Where had he got the idea from?",
+    "opts": [
+     "From Gines de Pasamonte, who had written his own life story.",
+     "From Amadis of Gaul, who did it for Angelica the Fair.",
+     "From the goatherd who told them about the madman.",
+     "From the lovesick shepherd haunting those same mountains."
+    ],
+    "a": 1,
+    "hint": "That man had stripped naked and run about tearing up rocks and trees, to prove the depth of his affection after he was rejected.",
+    "why": "He remembered that Amadis of Gaul had once, in a similar wilderness, decided to go mad and act out his desperate love for Angelica the Fair, who had rejected him, in order to prove the depth of his affection for her. Amadis had stripped naked and run about tearing up rocks and trees, and done a thousand other things worthy of eternal fame, and Don Quixote decided to imitate his example."
+   }
   },
   {
    "page": 79,
@@ -186,7 +342,19 @@
    ],
    "a": 0,
    "hint": "He agreed with Sancho that he had no cause, and said that was exactly the point of it.",
-   "why": "He said there is nothing much in a knight-errant going mad for a good reason, and that the thing is to do it for no reason whatever. He would stay mad until Sancho carried a letter to her and brought an answer back."
+   "why": "He said there is nothing much in a knight-errant going mad for a good reason, and that the thing is to do it for no reason whatever. He would stay mad until Sancho carried a letter to her and brought an answer back.",
+   "b": {
+    "q": "Sancho pointed out that Lady Dulcinea had never scorned him or taken up with anybody else. What was his master's reply?",
+    "opts": [
+     "That Sancho could not be expected to follow a knight's heart.",
+     "That Dulcinea had in fact turned him down long ago.",
+     "That madness with no cause at all is the whole point of it.",
+     "That he had given Amadis of Gaul his word that he would."
+    ],
+    "a": 2,
+    "hint": "He said there is nothing much in a knight-errant going mad for a good reason, and added that his long absence from her was cause enough anyway.",
+    "why": "Don Quixote answered that this was the point: there is nothing much in a knight-errant going mad for a good reason, and the thing is to do it for no reason whatever. He added that his long absence from Lady Dulcinea was cause enough, and said he would go mad until Sancho had taken a letter from him to her and returned with an answer."
+   }
   }
  ]
 }

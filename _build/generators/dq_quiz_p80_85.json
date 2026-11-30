@@ -3,7 +3,7 @@
  "blurb": "The letter to Dulcinea, who Dulcinea really is, and the mad tricks Sancho had to stay and watch. The short one of tonight's three.",
  "sub": "Eight questions on tonight's reading, about four minutes. Just the story: what happened, and who it happened to.",
  "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
- "note": "Questions and answers are shuffled every time, so running it twice is not the same quiz twice. Get one wrong and a hint names the page.",
+ "note": "The questions follow the book, page by page, so you study them in the order you read them. The four answers are shuffled every time. Get one wrong and a hint names the page — and at the end you can go back over just the ones you missed, then retake those asked another way.",
  "from": "dq_pages_80_85.json",
  "items": [
   {
@@ -17,7 +17,19 @@
    ],
    "a": 1,
    "hint": "He did not argue with Sancho at all. He asked whether Sancho had been with him all this time without being sure of it.",
-   "why": "He said of course the affairs of knights are mostly delusions, and asked whether it was possible Sancho had been with him all this time without being sure of that."
+   "why": "He said of course the affairs of knights are mostly delusions, and asked whether it was possible Sancho had been with him all this time without being sure of that.",
+   "b": {
+    "q": "Sancho owned that there were things about his master he could not make out: knight-errantry looked to him like make-believe, and he thought Don Quixote knew it. What did his master say to that?",
+    "opts": [
+     "That a squire who talks in that way has understood nothing at all of it.",
+     "That Sancho should keep such thoughts to himself in company.",
+     "That he would hear no more about it, and rode on in silence.",
+     "He was surprised Sancho was not sure of it, and called them delusions."
+    ],
+    "a": 3,
+    "hint": "He asked whether it was possible his squire had been with him all this time without being sure of it, and the blame he goes on to put on the sorcerers starts here.",
+    "why": "Don Quixote asked whether it was possible Sancho had been with him all this time without being sure of that, and answered that of course the affairs of knights are mostly delusions. The reason he gave begins here, with the sorcerers, and finishes on the next page."
+   }
   },
   {
    "page": 81,
@@ -30,7 +42,19 @@
    ],
    "a": 3,
    "hint": "He said knights see windmills and barber's basins as plainly as anybody else does. The trouble is what those plain things can be disguises for.",
-   "why": "He said there are many wicked sorcerers who transform everything in order to frustrate and mislead knights, so that windmills and barber's basins can be disguises for giants or magic helmets."
+   "why": "He said there are many wicked sorcerers who transform everything in order to frustrate and mislead knights, so that windmills and barber's basins can be disguises for giants or magic helmets.",
+   "b": {
+    "q": "Don Quixote finished his explanation of how a windmill comes to be a giant. Who did he lay it at the door of?",
+    "opts": [
+     "The books of chivalry, which he said describe things wrongly.",
+     "Sorcerers, many and wicked, who transform everything to mislead.",
+     "The bad light in the valleys where knights do most of their riding.",
+     "A squire's eyes, which cannot see what a knight's eyes can."
+    ],
+    "a": 1,
+    "hint": "His point was that anybody can see a windmill or a barber's basin plainly, and also see that it might be a disguise for a giant or a magic helmet.",
+    "why": "Don Quixote finished his answer: there are many wicked sorcerers who transform everything in order to frustrate and mislead knights. He said they can see things like windmills and barber's basins as plainly as anybody else, but they can also see that those can be disguises for giants or magic helmets."
+   }
   },
   {
    "page": 81,
@@ -43,7 +67,19 @@
    ],
    "a": 0,
    "hint": "Sancho was afraid of a sharp point of rock, and said so for the love of heaven. He also offered to report whatever his master pleased to Lady Dulcinea.",
-   "why": "Sancho suggested he ram his head against water, or something soft like cotton, and let Sancho report what he pleased, since it was all make-believe anyway. Don Quixote refused, saying his madness must be no mere mockery."
+   "why": "Sancho suggested he ram his head against water, or something soft like cotton, and let Sancho report what he pleased, since it was all make-believe anyway. Don Quixote refused, saying his madness must be no mere mockery.",
+   "b": {
+    "q": "Sancho begged his master to be careful how he trifled with his head on those rocks. What did he propose instead?",
+    "opts": [
+     "That he leave his clothes on and only pretend.",
+     "That he wait until Sancho was out of sight and do as he liked.",
+     "Butt it against water, or cotton, or something else soft.",
+     "That Rocinante do the tumbling while he looked on from a rock."
+    ],
+    "a": 2,
+    "hint": "He was afraid of a sharp point of rock putting an end to his master, and said Sancho could report whatever he pleased to Lady Dulcinea anyway.",
+    "why": "Sancho begged him for the love of heaven to be careful how he trifled with his head, since he might hit it against a sharp point of rock and put an end to himself. He suggested instead that he ram his head against water, or something soft like cotton, and let Sancho report what he pleased to Lady Dulcinea, since it was all make-believe anyway. Don Quixote refused: his madness must be no mere mockery."
+   }
   },
   {
    "page": 82,
@@ -56,7 +92,19 @@
    ],
    "a": 2,
    "hint": "In twelve years of loving her he had only seen her three times, and she had never once cast her eyes on him.",
-   "why": "He said she does not know his handwriting, so it would not matter. During the twelve years he has been in love with her he has only seen her three times, and she has never bothered to cast her eyes on him."
+   "why": "He said she does not know his handwriting, so it would not matter. During the twelve years he has been in love with her he has only seen her three times, and she has never bothered to cast her eyes on him.",
+   "b": {
+    "q": "The letter was to be copied out in a better hand before it reached her. Why was Don Quixote untroubled that the copy would not be in his own writing?",
+    "opts": [
+     "She has never seen his handwriting, so she could not tell.",
+     "A parish clerk would swear on oath that the words were his.",
+     "Sancho would read it out, not hand it over.",
+     "A knight's letters are always written out by his squire anyway."
+    ],
+    "a": 0,
+    "hint": "He had seen her three times in twelve years and she had never cast her eyes on him, because of the seclusion her father Lorenzo Corchuelo keeps her in.",
+    "why": "He told Sancho to have it recopied in good handwriting before giving it to Lady Dulcinea, and said she does not know his handwriting, so it would not matter. He added that during the twelve years he has been in love with her he has only seen her three times, and she has never bothered to cast her eyes on him."
+   }
   },
   {
    "page": 82,
@@ -69,7 +117,19 @@
    ],
    "a": 1,
    "hint": "It was the name of her father that gave her away. Sancho knew the family, and called her a fine strapping girl.",
-   "why": "Don Quixote named her father as Lorenzo Corchuelo, and Sancho exclaimed that his daughter Aldonza is the Lady Dulcinea del Toboso. He said he knows her very well."
+   "why": "Don Quixote named her father as Lorenzo Corchuelo, and Sancho exclaimed that his daughter Aldonza is the Lady Dulcinea del Toboso. He said he knows her very well.",
+   "b": {
+    "q": "Something Don Quixote let slip about her father made Sancho cry out in astonishment. What had he just worked out?",
+    "opts": [
+     "That she had been married off to a farmer the winter before.",
+     "That she had left Toboso and gone up into the mountains.",
+     "That Lady Dulcinea is Aldonza, Lorenzo Corchuelo's daughter.",
+     "That she was the one who sent his master out as a knight."
+    ],
+    "a": 2,
+    "hint": "Sancho said he knows her very well: a fine strapping girl who can lift as much as the strongest man in the parish.",
+    "why": "Sancho exclaimed in astonishment: the daughter of Lorenzo Corchuelo, who is named Aldonza, is the Lady Dulcinea del Toboso? Don Quixote answered that it is she. Sancho said he knows her very well, and a fine strapping girl she is too, who can lift as much as the strongest man in the parish, with a splendid voice that carried a mile from the church tower."
+   }
   },
   {
    "page": 83,
@@ -82,7 +142,19 @@
    ],
    "a": 3,
    "hint": "He asked whether Sancho thought the famous ladies in books and ballads were really made of flesh and blood.",
-   "why": "He called Sancho an eternal babbler, said the famous ladies in books and ballads are mostly imaginary persons, and said it is enough for him if he imagines Aldonza to be the most beautiful, most gracious princess in the world."
+   "why": "He called Sancho an eternal babbler, said the famous ladies in books and ballads are mostly imaginary persons, and said it is enough for him if he imagines Aldonza to be the most beautiful, most gracious princess in the world.",
+   "b": {
+    "q": "Sancho's worry was that a beaten knight kneeling to Aldonza in a barn would only be laughed at. What was his master's reply to that?",
+    "opts": [
+     "That the knights he sends are under strict orders not to laugh.",
+     "That imagining her the fairest princess in the world is enough.",
+     "That he would send word ahead so she knew they were coming.",
+     "That Sancho had plainly never set eyes on the real lady."
+    ],
+    "a": 1,
+    "hint": "He called his squire an eternal babbler, and asked whether he thought the famous ladies in books and ballads were really flesh and blood.",
+    "why": "Don Quixote called Sancho an eternal babbler who lacks understanding, and said the lady in question serves his purpose admirably. He asked whether Sancho thought the famous ladies in books and ballads are really ladies of flesh and blood, answered himself that they are mostly imaginary persons, and said it is enough for him if he imagines Aldonza to be the most beautiful, most gracious princess in the world."
+   }
   },
   {
    "page": 85,
@@ -95,7 +167,19 @@
    ],
    "a": 2,
    "hint": "He did not use his own name. The letter closes with a title he had taken for himself, and it is about his face.",
-   "why": "The letter was addressed to a High and Sovereign Lady, and it was signed The Knight of the Sorrowful Face."
+   "why": "The letter was addressed to a High and Sovereign Lady, and it was signed The Knight of the Sorrowful Face.",
+   "b": {
+    "q": "He read the letter out loud to Sancho in case it got lost on the road. What name went at the bottom of it?",
+    "opts": [
+     "The Knight of the Sorrowful Face.",
+     "Alonso Quixano.",
+     "Nothing at all, so no enchanter could trace it.",
+     "Don Quixote de la Mancha, Knight of the Lions."
+    ],
+    "a": 0,
+    "hint": "The letter was addressed to a High and Sovereign Lady, and signed with the title he had taken for himself rather than with his own name.",
+    "why": "The letter was addressed to a High and Sovereign Lady, and greeted sweet Dulcinea del Toboso from one who is stabbed by the point of absence and pierced by arrows of love. It was signed The Knight of the Sorrowful Face."
+   }
   },
   {
    "page": 85,
@@ -108,7 +192,19 @@
    ],
    "a": 0,
    "hint": "His master tore off his clothes, danced in the air, and tumbled himself over a few times while the squire watched.",
-   "why": "Don Quixote ordered him to stay and watch some mad tricks, then tore off his clothes, danced in the air and tumbled himself over a few times, so that when Sancho left he felt he could honestly swear that his master was crazy."
+   "why": "Don Quixote ordered him to stay and watch some mad tricks, then tore off his clothes, danced in the air and tumbled himself over a few times, so that when Sancho left he felt he could honestly swear that his master was crazy.",
+   "b": {
+    "q": "Sancho was up on Rocinante and ready to go when his master ordered him to stay for the mad tricks. What came of watching them?",
+    "opts": [
+     "He would not go until his master had put his clothes back on again.",
+     "He changed his mind about delivering the letter at all.",
+     "He rode off able to swear in good faith that his master was crazy.",
+     "He was so alarmed that he went to fetch the priest instead."
+    ],
+    "a": 2,
+    "hint": "What his master did was tear off his clothes, dance in the air and tumble himself over a few times. Chapter 6 ends there.",
+    "why": "Don Quixote ordered him to stay and watch some mad tricks, and then tore off his clothes, danced in the air and tumbled himself over a few times. The result was that when Sancho left he felt he could honestly swear that his master was crazy. Chapter 6 ends here."
+   }
   }
  ]
 }

@@ -3,7 +3,7 @@
  "blurb": "The stranger's boast, the description that fits Don Quixote exactly, and two squires working out how to fight without swords.",
  "sub": "Eight questions on tonight's reading, about four minutes. Just the story: what happened, and who it happened to.",
  "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
- "note": "Questions and answers are shuffled every time, so running it twice is not the same quiz twice. Get one wrong and a hint names the page.",
+ "note": "The questions follow the book, page by page, so you study them in the order you read them. The four answers are shuffled every time. Get one wrong and a hint names the page — and at the end you can go back over just the ones you missed, then retake those asked another way.",
  "from": "dq_pages_112_115.json",
  "items": [
   {
@@ -17,7 +17,19 @@
    ],
    "a": 1,
    "hint": "He called her stout and strong as brass, and the most changeable, fickle woman in the world, though she never moves from where she is.",
-   "why": "He said he came, saw and conquered, and made La Giralda stay still for a week even though the wind blew constantly. The joke is that La Giralda is a weathervane."
+   "why": "He said he came, saw and conquered, and made La Giralda stay still for a week even though the wind blew constantly. The joke is that La Giralda is a weathervane.",
+   "b": {
+    "q": "Casildea sent the stranger against La Giralda, the giant-woman of Seville. What did he boast of having managed with her?",
+    "opts": [
+     "He hauled her bodily out of Seville and left her standing in open country.",
+     "He threw her down and carried off her crown as a trophy.",
+     "He waited a week at her feet and she never once came down.",
+     "He held her still a whole week, though the wind blew all the time."
+    ],
+    "a": 3,
+    "hint": "He borrowed a line about coming, seeing and conquering — and the thing he conquered never moves from where it is anyway.",
+    "why": "He boasted that he came, saw and conquered, and made her stay still for a week even though the wind blew constantly. He had described her as stout and strong as brass, and the most changeable and fickle woman in the world, though she never moves from where she is."
+   }
   },
   {
    "page": 112,
@@ -30,7 +42,19 @@
    ],
    "a": 2,
    "hint": "Cabra is a deep cave in the province of Cordoba. The order was to go down and report back.",
-   "why": "Another time she required him to plunge into the abyss of Cabra and tell her what was there. He said he has done all these things and still his hopes are unfulfilled."
+   "why": "Another time she required him to plunge into the abyss of Cabra and tell her what was there. He said he has done all these things and still his hopes are unfulfilled.",
+   "b": {
+    "q": "One of Casildea's errands sent him down into the abyss of Cabra. What was he to do once he was in there?",
+    "opts": [
+     "Report back to her on what lay at the bottom of that abyss.",
+     "Weigh the great antique bulls of Guisando that stand near the place.",
+     "Cut her name into the rock over the mouth of the cave.",
+     "Hold the mouth of it against every knight-errant for a whole month."
+    ],
+    "a": 0,
+    "hint": "The place is a deep cave in the province of Cordoba, and the errand was about what it held, not about guarding it.",
+    "why": "Another time Casildea required him to plunge into the abyss of Cabra and tell her what was down there. The book's own note says Cabra is a deep cave in the province of Cordoba."
+   }
   },
   {
    "page": 113,
@@ -43,7 +67,19 @@
    ],
    "a": 0,
    "hint": "He reasoned that if a man has defeated all the knights of the world, then whoever defeats him reaps all his glory and fame.",
-   "why": "He named Don Quixote de la Mancha especially, saying he compelled him to confess that Casildea is more beautiful than Dulcinea, and considered that conquest equal to the defeat of all the knights of the world."
+   "why": "He named Don Quixote de la Mancha especially, saying he compelled him to confess that Casildea is more beautiful than Dulcinea, and considered that conquest equal to the defeat of all the knights of the world.",
+   "b": {
+    "q": "The stranger reckoned one of his wins was worth every other win put together. Why that one in particular?",
+    "opts": [
+     "Because the lady Casildea had watched that fight from a window.",
+     "Because it was won without a sword, which no other knight had done.",
+     "Because the man he beat had beaten all the knights of the world.",
+     "Because it took him three days and nights of fighting to win it."
+    ],
+    "a": 2,
+    "hint": "He named the man: the one he claims he forced to admit Casildea is more beautiful than Dulcinea. Beating him meant reaping all of his glory and fame.",
+    "why": "He considered his conquest of Don Quixote equal to the defeat of all the knights of the world, since Don Quixote had defeated them all, so that he reaps all of Don Quixote's glory and fame."
+   }
   },
   {
    "page": 113,
@@ -56,7 +92,19 @@
    ],
    "a": 3,
    "hint": "He answered quietly. He let the stranger keep all his other victories and disputed only the one.",
-   "why": "Don Quixote said quietly that he says nothing about the other victories, but does not admit that the stranger has vanquished Don Quixote de la Mancha. He may have overcome someone resembling him, but certainly not the man himself."
+   "why": "Don Quixote said quietly that he says nothing about the other victories, but does not admit that the stranger has vanquished Don Quixote de la Mancha. He may have overcome someone resembling him, but certainly not the man himself.",
+   "b": {
+    "q": "The man being boasted about was sitting right there in the dark, listening. What did Don Quixote allow, and what did he deny?",
+    "opts": [
+     "He allowed it all, asking only to be left out of it.",
+     "He let the other victories stand, but denied he himself was beaten.",
+     "He denied the whole account and called the stranger a liar to his face.",
+     "He said nothing at all until the stranger had finished the whole list."
+    ],
+    "a": 1,
+    "hint": "He spoke quietly rather than drawing. His point was that somebody resembling him may have been overcome, but not the man himself.",
+    "why": "Don Quixote answered quietly that he says nothing about the other victories, but does not admit that the stranger has vanquished Don Quixote de la Mancha. He said the stranger may have overcome someone resembling him, but certainly not the man himself."
+   }
   },
   {
    "page": 114,
@@ -69,7 +117,19 @@
    ],
    "a": 0,
    "hint": "He admitted the description was fairly accurate on the whole, and still said it was not the man in question. His reason was an enemy who wanted the reputation damaged.",
-   "why": "He said the man has many enemies among the enchanters, and that one of these may have impersonated him and allowed himself to be defeated in order to damage Don Quixote's reputation. As proof that enchanters were busy, he offered the recent transformation of Dulcinea into a lowly peasant girl."
+   "why": "He said the man has many enemies among the enchanters, and that one of these may have impersonated him and allowed himself to be defeated in order to damage Don Quixote's reputation. As proof that enchanters were busy, he offered the recent transformation of Dulcinea into a lowly peasant girl.",
+   "b": {
+    "q": "The stranger's description got the face, the horse and the squire all right. What account did Don Quixote give of that?",
+    "opts": [
+     "That the two of them had met years before and he had forgotten it.",
+     "That every knight-errant in Spain looks much the same on the road.",
+     "That one of his enchanters took his shape and lost on purpose.",
+     "That someone had told the stranger all of it beforehand."
+    ],
+    "a": 2,
+    "hint": "He said the man described is a particular friend of his, and that this friend has many enemies among the enchanters, one of them in particular.",
+    "why": "He said the man the stranger speaks of is a particular friend of his, with many enemies among the enchanters, and suggested one of these enchanters may have impersonated him and allowed himself to be defeated in order to damage Don Quixote's reputation. As proof he offered that evil enchanters had lately transformed Dulcinea del Toboso into a lowly peasant girl."
+   }
   },
   {
    "page": 114,
@@ -82,7 +142,19 @@
    ],
    "a": 3,
    "hint": "He said it is not becoming for knight-errants to perform feats of arms in the dark, like highwaymen.",
-   "why": "The strange knight proposed they wait for daylight, and that the conditions of battle be that the defeated shall obey the command of the victor, so long as the command is something a knight can obey without dishonoring himself."
+   "why": "The strange knight proposed they wait for daylight, and that the conditions of battle be that the defeated shall obey the command of the victor, so long as the command is something a knight can obey without dishonoring himself.",
+   "b": {
+    "q": "Don Quixote was on his feet with his hand round the hilt of his sword. What did the stranger say about fighting there and then?",
+    "opts": [
+     "That knights fight by daylight, not in the dark like highwaymen.",
+     "That he would not fight a man who had just called him a liar.",
+     "That the matter should go to the Duke to be judged instead.",
+     "That they should both ride to Saragossa and settle it at the festival."
+    ],
+    "a": 0,
+    "hint": "He said feats of arms in the dark are for highwaymen, and he set out conditions for the loser as well as a time.",
+    "why": "The strange knight replied quietly that it is not becoming for knight-errants to perform feats of arms in the dark, like highwaymen, and proposed that they wait for daylight. The conditions were that the defeated shall obey the command of the victor, so long as it is something a knight can obey without dishonoring himself."
+   }
   },
   {
    "page": 115,
@@ -95,7 +167,19 @@
    ],
    "a": 1,
    "hint": "The other squire took the whole business coolly, and told Sancho what was customary in that part of Spain.",
-   "why": "The other squire informed him that in this part of Spain it is customary for the squires of combating knights to fight each other also. Sancho said he had never heard of that custom and was not going by it."
+   "why": "The other squire informed him that in this part of Spain it is customary for the squires of combating knights to fight each other also. Sancho said he had never heard of that custom and was not going by it.",
+   "b": {
+    "q": "Both knights went to wake their squires. The stranger's squire took it coolly; Sancho was in a worse state about his own skin than about his master's. What had he just been told?",
+    "opts": [
+     "That the loser's squire is strung up alongside the loser himself.",
+     "That he would have to carry the challenge across alone, in the dark.",
+     "That his master had already agreed to fight without armour.",
+     "That in this part of Spain the squires fight each other too."
+    ],
+    "a": 3,
+    "hint": "The other squire told him it was the custom hereabouts. Sancho's objection was that he had never heard of it, and had no sword either.",
+    "why": "The other squire informed him that in this part of Spain it is customary for the squires of combating knights to fight each other also. Sancho said he has never heard of that custom before and is not going by it, and that he has no sword and has never had one in his life."
+   }
   },
   {
    "page": 115,
@@ -108,7 +192,19 @@
    ],
    "a": 2,
    "hint": "He said the difficulty could be got over, because they happened to have a couple of things to put something heavy into.",
-   "why": "The other squire said they have a couple of linen sacks, and that with half a dozen good-sized stones in them the two of them could pound each other quite handsomely."
+   "why": "The other squire said they have a couple of linen sacks, and that with half a dozen good-sized stones in them the two of them could pound each other quite handsomely.",
+   "b": {
+    "q": "Sancho's objection was that he owned no sword and never had owned one. What did the other squire offer as a way round that?",
+    "opts": [
+     "Fists, which he called the older way of settling it.",
+     "A couple of linen sacks, weighted with half a dozen stones.",
+     "The two cudgels they were both carrying about with them already.",
+     "Whatever they could pull out of the hedge when the time came."
+    ],
+    "a": 1,
+    "hint": "His plan needed two linen sacks and half a dozen good-sized stones, so the pair of them could pound each other handsomely.",
+    "why": "The other squire said they can get over that difficulty, since they have a couple of linen sacks: the plan was to put half a dozen good-sized stones in them, so the two of them could pound each other quite handsomely. Sancho objected that it was unchristian, and said that if the man tried knocking him down he knows how to stop him with his cudgel."
+   }
   }
  ]
 }

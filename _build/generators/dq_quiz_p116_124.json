@@ -3,7 +3,7 @@
  "blurb": "Daylight shows Sancho the nose he has to fight, a stubborn horse decides the duel, and the fallen knight turns out to be somebody from home.",
  "sub": "Twelve questions on tonight's reading, about five minutes. Just the story: what happened, and who it happened to.",
  "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
- "note": "Questions and answers are shuffled every time, so running it twice is not the same quiz twice. Get one wrong and a hint names the page.",
+ "note": "The questions follow the book, page by page, so you study them in the order you read them. The four answers are shuffled every time. Get one wrong and a hint names the page — and at the end you can go back over just the ones you missed, then retake those asked another way.",
  "from": "dq_pages_116_124.json",
  "items": [
   {
@@ -17,7 +17,19 @@
    ],
    "a": 2,
    "hint": "He was trembling from head to foot by then. What he had seen was a snout like the hooked beak of a bird of prey.",
-   "why": "Instead of an ordinary nose the man had a monstrous snout covered with warts and purple boils, hanging down past his mouth. Sancho, trembling from head to foot, made up his mind that he would endure anything rather than fight such a monster."
+   "why": "Instead of an ordinary nose the man had a monstrous snout covered with warts and purple boils, hanging down past his mouth. Sancho, trembling from head to foot, made up his mind that he would endure anything rather than fight such a monster.",
+   "b": {
+    "q": "First light showed Sancho exactly what he was supposed to fight. What did he settle on then and there?",
+    "opts": [
+     "That he would bear anything sooner than fight that monster.",
+     "That he would wake his master and stop the duel.",
+     "That he would get to the horses and put some road behind him.",
+     "That he would feign sleep until the knights had done with it."
+    ],
+    "a": 0,
+    "hint": "Instead of a nose the man had a snout like the hooked beak of a bird of prey, warts and purple boils on it, hanging down past his mouth.",
+    "why": "When day broke and there was enough light to see by, Sancho beheld to his terror and amazement what his brother squire's face was like: instead of an ordinary nose, a monstrous snout like the hooked beak of a bird of prey, covered with warts and purple boils and hanging down past his mouth. Sancho trembled from head to foot and made up his mind that he would endure anything rather than fight such a monster."
+   }
   },
   {
    "page": 117,
@@ -30,7 +42,19 @@
    ],
    "a": 0,
    "hint": "He clung to his master's stirrup first. What frightened him was not the strange knight at all.",
-   "why": "Sancho ran up and clung to his master's stirrup, begging not to be left alone with the nose-monster. Rather than that, he asked Don Quixote to help lift him up into one of the trees, where he could observe the combat in safety."
+   "why": "Sancho ran up and clung to his master's stirrup, begging not to be left alone with the nose-monster. Rather than that, he asked Don Quixote to help lift him up into one of the trees, where he could observe the combat in safety.",
+   "b": {
+    "q": "The two knights rode off a little way to prepare their charges, and Sancho grabbed at his master's stirrup. What was he asking for?",
+    "opts": [
+     "To be sent back down the road to wait at the inn they had passed.",
+     "To be tied to the saddle, so that he could not run for it.",
+     "A hand up into one of the trees, where he could watch in safety.",
+     "To hold the horse's head, with his back to the fighting."
+    ],
+    "a": 2,
+    "hint": "He ran up and clung to the stirrup, begging not to be left alone on the ground with the nose-monster.",
+    "why": "At the moment the two knights rode off to prepare their charges, Sancho ran up and clung to his master's stirrup, begging him not to leave him alone with the nose-monster, and asking instead to be helped up into one of the trees, where he could observe the combat in safety."
+   }
   },
   {
    "page": 118,
@@ -43,7 +67,19 @@
    ],
    "a": 3,
    "hint": "He was the one who had encouraged this third sally in the first place, and he figured on an easy victory.",
-   "why": "The stranger was none other than Sampson Carrasco, the scholar of the University of Salamanca, masquerading as a knight-errant, who figured on having an easy victory over Don Quixote."
+   "why": "The stranger was none other than Sampson Carrasco, the scholar of the University of Salamanca, masquerading as a knight-errant, who figured on having an easy victory over Don Quixote.",
+   "b": {
+    "q": "Behind the visor and the gold tunic covered in little moons was a face Don Quixote knew. Whose was it?",
+    "opts": [
+     "Thomas Cecial, the neighbour, wearing his master's armor.",
+     "The Salamanca scholar Sampson Carrasco, playing knight-errant.",
+     "Gines de Pasamonte the galley slave, in one more disguise.",
+     "Their village barber, who had tried a trick much like it before."
+    ],
+    "a": 1,
+    "hint": "He was masquerading as a knight-errant and counting on an easy victory, which is why he had added something to the conditions.",
+    "why": "The stranger was none other than Sampson Carrasco, the scholar of the University of Salamanca, masquerading as a knight-errant. Carrasco figured on having an easy victory over Don Quixote, and had therefore added to the conditions of the combat that the loser must return home."
+   }
   },
   {
    "page": 118,
@@ -56,7 +92,19 @@
    ],
    "a": 1,
    "hint": "He expected to win easily, so the conditions he added were really about where his opponent would end up.",
-   "why": "Carrasco figured on having an easy victory, and had therefore added to the conditions of the combat that the loser must return home."
+   "why": "Carrasco figured on having an easy victory, and had therefore added to the conditions of the combat that the loser must return home.",
+   "b": {
+    "q": "Expecting to win easily, Carrasco had slipped an extra term into the rules of the fight. What was it?",
+    "opts": [
+     "That the loser handed over his armor and weapons to the winner.",
+     "That the beaten man confess in public at the next town they reached.",
+     "That neither man was to carry a lance.",
+     "That the loser had to go home, which was the whole point of it."
+    ],
+    "a": 3,
+    "hint": "He was counting on an easy win, so what he added to the conditions was the one thing that would get his friend off the road.",
+    "why": "Carrasco figured on having an easy victory over Don Quixote, and had therefore added to the conditions of the combat that the loser must return home. But Sampson had made a great mistake in selecting his horse."
+   }
   },
   {
    "page": 119,
@@ -69,7 +117,19 @@
    ],
    "a": 3,
    "hint": "The horse was an even worse hack than Rocinante, which is saying a good deal.",
-   "why": "Sampson's horse stubbornly came to a complete standstill just at the moment when the most speed was needed to withstand the force of Don Quixote's charge. The shock sent Sampson flying over his horse's rear to land heavily on the ground, half stunned."
+   "why": "Sampson's horse stubbornly came to a complete standstill just at the moment when the most speed was needed to withstand the force of Don Quixote's charge. The shock sent Sampson flying over his horse's rear to land heavily on the ground, half stunned.",
+   "b": {
+    "q": "The horse Sampson picked was an even worse hack than Rocinante. What did it do as the two knights closed on each other?",
+    "opts": [
+     "Came to a standstill exactly when speed was wanted most.",
+     "Shied off and bolted among the trees.",
+     "Went lame on the stony ground a few steps into the charge.",
+     "Threw up its head so that he could not see past it at all."
+    ],
+    "a": 0,
+    "hint": "The shock of the charge was irresistible, and Sampson went over his horse's rear and landed half stunned.",
+    "why": "The horse Sampson had chosen was an even worse hack than Rocinante. As the knights rode toward each other, it stubbornly came to a complete standstill, just at the moment when the most speed was needed to withstand the force of Don Quixote's charge. That shock was irresistible to Sampson, who flew over his horse's rear and landed heavily on the ground, half stunned."
+   }
   },
   {
    "page": 119,
@@ -82,7 +142,19 @@
    ],
    "a": 0,
    "hint": "He had already opened the visor and found a familiar face. Sancho's advice was to run the sword through the throat anyway.",
-   "why": "The squire of the fallen knight ran up and called out to take care, that this man is his friend Sampson Carrasco, and that he himself is Thomas Cecial from Don Quixote's own village, whom he knows very well."
+   "why": "The squire of the fallen knight ran up and called out to take care, that this man is his friend Sampson Carrasco, and that he himself is Thomas Cecial from Don Quixote's own village, whom he knows very well.",
+   "b": {
+    "q": "Sancho's advice was to run the fallen man through the throat and be rid of an enchanter, and the sword was already coming out. Why did it stop?",
+    "opts": [
+     "The fallen man begged mercy and offered to confess on the spot.",
+     "He recalled a vow never to strike a man who was already down.",
+     "A shout from the other squire, naming himself and his master.",
+     "Sancho caught his arm and said it had gone quite far enough."
+    ],
+    "a": 2,
+    "hint": "The man who called out gave two names: his own, Thomas Cecial from Don Quixote's own village, and the fallen knight's.",
+    "why": "The squire of the fallen knight ran up and called out to take care, that this man is his friend Sampson Carrasco, and that he himself is Thomas Cecial, from Don Quixote's own village, whom he knows very well. Sancho shouted Blessed Virgin, that it truly is Thomas Cecial, and asked him where his nose was."
+   }
   },
   {
    "page": 120,
@@ -95,7 +167,19 @@
    ],
    "a": 2,
    "hint": "He produced it on the spot, and then said they must see to Master Sampson first.",
-   "why": "Thomas Cecial said here it is and drew a cardboard mask out of his pocket, saying he would tell them about it, but that first they must see to Master Sampson."
+   "why": "Thomas Cecial said here it is and drew a cardboard mask out of his pocket, saying he would tell them about it, but that first they must see to Master Sampson.",
+   "b": {
+    "q": "Sancho wanted to know what had become of that frightful nose. What did Thomas Cecial produce?",
+    "opts": [
+     "Nothing: he said it was his own, swollen by the cold night air.",
+     "Nothing: he had thrown it in the bushes before anyone looked.",
+     "A story about borrowing it from a player.",
+     "A cardboard mask, which he took out of his own pocket."
+    ],
+    "a": 3,
+    "hint": "He said here it is — and then said Master Sampson had better be seen to first.",
+    "why": "Thomas Cecial said here it is, and drew a cardboard mask out of his pocket. He said he would tell them about it, but that first they must see to Master Sampson."
+   }
   },
   {
    "page": 120,
@@ -108,7 +192,19 @@
    ],
    "a": 1,
    "hint": "He was also ordered to go to Toboso and put himself at the lady's disposal, or accept death that instant.",
-   "why": "Don Quixote put his sword point on Sampson's throat, and the knight answered that he confesses the dirty shoe of Lady Dulcinea del Toboso is superior to Casildea, and promised to do all he is commanded to do."
+   "why": "Don Quixote put his sword point on Sampson's throat, and the knight answered that he confesses the dirty shoe of Lady Dulcinea del Toboso is superior to Casildea, and promised to do all he is commanded to do.",
+   "b": {
+    "q": "Don Quixote put the sword point to his throat and made him say which of two ladies was the lovelier. What form did the confession take?",
+    "opts": [
+     "That Lady Dulcinea's dirty shoe is above Casildea herself.",
+     "That the two were equal, and he would not choose between them.",
+     "That he had never set eyes on either lady in his life.",
+     "That Casildea was the fairer, and he would not unsay it."
+    ],
+    "a": 0,
+    "hint": "He was also required to go to the city of Toboso and put himself at her disposal, or take death that instant.",
+    "why": "Don Quixote put his sword point on Sampson's throat and demanded that he admit Dulcinea del Toboso surpassed Casildea de Vandalia in beauty, and that he go to the city of Toboso and put himself at her disposal, or accept death that instant. The knight answered that he confesses the dirty shoe of Lady Dulcinea del Toboso is superior to Casildea, and promised to do all he is commanded to do."
+   }
   },
   {
    "page": 120,
@@ -121,7 +217,19 @@
    ],
    "a": 0,
    "hint": "His plan had been to cure his friend of his folly, and the bad luck that fell on it left him cursing and moaning.",
-   "why": "Sampson lay there and cursed and moaned and regretted the bad luck that had fallen on his plan to cure Don Quixote of his folly. He swore to himself that he would get even with him yet and satisfy his feeling for revenge."
+   "why": "Sampson lay there and cursed and moaned and regretted the bad luck that had fallen on his plan to cure Don Quixote of his folly. He swore to himself that he would get even with him yet and satisfy his feeling for revenge.",
+   "b": {
+    "q": "His squire helped him away to a shady spot so his bruises could be tended. What was Sampson doing while he lay there?",
+    "opts": [
+     "Explaining to his squire that the cure had worked after all.",
+     "Working out what he would tell the housekeeper back home.",
+     "Cursing his bad luck and swearing to get his revenge yet.",
+     "Praying his friend would never find out who it had been."
+    ],
+    "a": 2,
+    "hint": "He cursed and moaned and regretted the bad luck that had wrecked his plan to cure Don Quixote of his folly.",
+    "why": "Sampson lay there and cursed and moaned and regretted the bad luck that had fallen on his plan to cure Don Quixote of his folly. He swore to himself that he would get even with Don Quixote yet and satisfy his feeling for revenge."
+   }
   },
   {
    "page": 121,
@@ -134,7 +242,19 @@
    ],
    "a": 3,
    "hint": "The answer began with their devilish minds understanding that he might be victorious in spite of all their power.",
-   "why": "Don Quixote said their devilish minds allowed them to understand that he might be victorious in spite of all their power, so the enchanter cunningly assumed the appearance of his friend in order that he might escape with his life if that happened."
+   "why": "Don Quixote said their devilish minds allowed them to understand that he might be victorious in spite of all their power, so the enchanter cunningly assumed the appearance of his friend in order that he might escape with his life if that happened.",
+   "b": {
+    "q": "On the road to Saragossa, Sancho could not let go of how like their own neighbours those two had looked. What reason did his master give for an enchanter borrowing a friend's face?",
+    "opts": [
+     "That a friend's face is the one face a man will never strike at.",
+     "The enchanter could then escape with his life if he lost.",
+     "That they had used up all the other faces in the world.",
+     "That it would leave Sancho doubting his own eyes for good."
+    ],
+    "a": 1,
+    "hint": "His explanation was that their devilish minds understood he might be victorious in spite of all their power, so the enchanter cunningly took his friend's appearance.",
+    "why": "Don Quixote said their devilish minds allowed them to understand he might be victorious in spite of all their power, so the enchanter cunningly assumed the appearance of his friend, in order that he might escape with his life if that happened. He said this trick of transformation is one of their favorites."
+   }
   },
   {
    "page": 122,
@@ -147,7 +267,19 @@
    ],
    "a": 1,
    "hint": "He had to keep silent about it, and comforted himself instead with a thought about who knows the truth.",
-   "why": "That example did not resolve the doubts in Sancho's mind in favor of the magicians, because he knew how little magic was at work in that particular transformation. He had to keep silent about that, and contented himself with the thought that God knows the truth about everything."
+   "why": "That example did not resolve the doubts in Sancho's mind in favor of the magicians, because he knew how little magic was at work in that particular transformation. He had to keep silent about that, and contented himself with the thought that God knows the truth about everything.",
+   "b": {
+    "q": "His master's clinching example was the visit of Lady Dulcinea and her handmaidens outside Toboso. Why did that example fail to convince Sancho?",
+    "opts": [
+     "He had watched the three girls ride off laughing and not come back.",
+     "He believed the priest, who said a face cannot be changed.",
+     "He thought his master had invented the visit from start to finish.",
+     "He knew exactly how little magic went into that transformation."
+    ],
+    "a": 3,
+    "hint": "He had to keep silent about it, and contented himself with the thought that God knows the truth about everything. Chapter 9 ends here.",
+    "why": "That example did not resolve the doubts in Sancho's mind in favor of the magicians, because he knew how little magic was at work in that particular transformation. Sancho had to keep silent about that, and contented himself with the thought that God knows the truth about everything. Chapter 9 ends here."
+   }
   },
   {
    "page": 124,
@@ -160,7 +292,19 @@
    ],
    "a": 2,
    "hint": "His whole outfit gave the impression of a country gentleman of taste and importance.",
-   "why": "By and by they were overtaken by a gentleman mounted on a very fine mare, wearing a long green riding coat, whose whole outfit gave the impression of a country gentleman of taste and importance."
+   "why": "By and by they were overtaken by a gentleman mounted on a very fine mare, wearing a long green riding coat, whose whole outfit gave the impression of a country gentleman of taste and importance.",
+   "b": {
+    "q": "Chapter 10 opens with a rider catching them up on the road. What did he look like?",
+    "opts": [
+     "A country gentleman in a long green riding coat, on a fine mare.",
+     "A priest on a mule, bound for the Saragossa festival as well.",
+     "A young man on foot with a bundle over his shoulder, singing.",
+     "A muleteer with a string of animals who would not give the road."
+    ],
+    "a": 0,
+    "hint": "His whole outfit gave the impression of a country gentleman of taste and importance, and his courteous greeting was courteously returned.",
+    "why": "Chapter 10 begins, titled The Gentleman in Green, Adventure with the Lions, and Astonished Friends. By and by Don Quixote and Sancho were overtaken by a gentleman mounted on a very fine mare, wearing a long green riding coat, whose whole outfit gave the impression of a country gentleman of taste and importance."
+   }
   }
  ]
 }

@@ -3,7 +3,7 @@
  "blurb": "The priest and the barber lay a trap, Sancho invents an errand he never went on, a giant turns out to be full of wine, and both men get home. All of Chapter 7.",
  "sub": "Thirteen questions on tonight's reading, about six minutes. Just the story: what happened, and who it happened to.",
  "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
- "note": "Questions and answers are shuffled every time, so running it twice is not the same quiz twice. Get one wrong and a hint names the page.",
+ "note": "The questions follow the book, page by page, so you study them in the order you read them. The four answers are shuffled every time. Get one wrong and a hint names the page — and at the end you can go back over just the ones you missed, then retake those asked another way.",
  "from": "dq_pages_86_97.json",
  "items": [
   {
@@ -17,7 +17,19 @@
    ],
    "a": 2,
    "hint": "They were friends of his master, and they were already out searching for him. They wanted to know whose horse Sancho was riding.",
-   "why": "He recognized at once the priest and the barber from his native village, two friends of Don Quixote who were in fact searching for the poor gentleman. Seeing Sancho on his master's horse, they demanded an account of him."
+   "why": "He recognized at once the priest and the barber from his native village, two friends of Don Quixote who were in fact searching for the poor gentleman. Seeing Sancho on his master's horse, they demanded an account of him.",
+   "b": {
+    "q": "Sancho was heading for Toboso and had just caught sight of the blanket inn when two men walked out of it. Who were they?",
+    "opts": [
+     "Two officers of justice, out hunting the escaped galley slaves.",
+     "Two friends from his own village: the priest and the barber.",
+     "The innkeeper and his wife, after the money from the last visit.",
+     "Gines de Pasamonte, in his gypsy disguise."
+    ],
+    "a": 1,
+    "hint": "They were already out searching for the poor gentleman, and they demanded an account of the master whose horse Sancho was riding.",
+    "why": "As he looked at the inn fearfully, Sancho saw two men come out whom he recognized at once as the priest and the barber from his native village. These two friends of Don Quixote were in fact searching for the poor gentleman, and when they saw Sancho they demanded an account of his master, whose horse he was riding."
+   }
   },
   {
    "page": 87,
@@ -30,7 +42,19 @@
    ],
    "a": 0,
    "hint": "They wanted the knight back in his own house, and they needed something he would obey without a fight. Sancho was carefully coached in the part he had to play.",
-   "why": "They concluded the most promising plan was to lure him away by pretending that the Lady Dulcinea had commanded his presence at Toboso, and they instructed Sancho carefully in the part he was to play in carrying it out."
+   "why": "They concluded the most promising plan was to lure him away by pretending that the Lady Dulcinea had commanded his presence at Toboso, and they instructed Sancho carefully in the part he was to play in carrying it out.",
+   "b": {
+    "q": "The priest and the barber spent that night at the inn working out how to get the knight back to his own house. What did they decide to try?",
+    "opts": [
+     "Burning what was left of his books while he was in the mountains.",
+     "Tying him across his horse and leading him home by force.",
+     "Sending Sancho home and going up into the mountains themselves.",
+     "Luring him away with a summons from Lady Dulcinea to Toboso."
+    ],
+    "a": 3,
+    "hint": "They coached Sancho carefully in the part he had to play, then let him go on ahead while they followed at a leisurely pace.",
+    "why": "They came to the conclusion that the most promising plan was to lure him away by pretending that the Lady Dulcinea had commanded his presence at Toboso, and they instructed Sancho carefully in the part he was to play in carrying it out. The next day Sancho started off to return to his knight, while the priest and the barber followed at a more leisurely pace."
+   }
   },
   {
    "page": 88,
@@ -43,7 +67,19 @@
    ],
    "a": 3,
    "hint": "His master guessed something far grander. What Sancho described was farm work, and he said he helped her move sacks while he waited.",
-   "why": "Don Quixote supposed he had found his Queen of Beauty stringing pearls on gold thread, but Sancho said he found her winnowing bushels of wheat in her father's backyard, and that he helped move sacks while her hands were full."
+   "why": "Don Quixote supposed he had found his Queen of Beauty stringing pearls on gold thread, but Sancho said he found her winnowing bushels of wheat in her father's backyard, and that he helped move sacks while her hands were full.",
+   "b": {
+    "q": "His master guessed that Sancho had found the Queen of Beauty in a stately apartment, stringing pearls on gold thread. What did Sancho say she was really doing?",
+    "opts": [
+     "Tossing bushels of wheat about in her father's back yard.",
+     "Waiting at her fence for word of the knight.",
+     "Coming out of the city gate with two of her damsels beside her.",
+     "Shifting sacks in the yard, which Sancho had to help her with."
+    ],
+    "a": 0,
+    "hint": "The book's own note explains the word: separating the kernels of wheat from the chaff by tossing it in the air.",
+    "why": "Don Quixote said he had no doubt Sancho found his Queen of Beauty in a stately apartment stringing pearls on gold thread. Sancho answered no, that he found her winnowing bushels of wheat in her father's backyard, and that when he offered her the letter she told him to put it down until her hands were free, and while he waited he helped her move sacks."
+   }
   },
   {
    "page": 89,
@@ -56,7 +92,19 @@
    ],
    "a": 1,
    "hint": "He explained it by a secret of hers that she did not want anybody in Toboso to find out about her.",
-   "why": "Sancho said that when she stopped working she picked up the letter and ripped it up, because she can neither read nor write and did not want her secret to become known by asking anybody to read it to her."
+   "why": "Sancho said that when she stopped working she picked up the letter and ripped it up, because she can neither read nor write and did not want her secret to become known by asking anybody to read it to her.",
+   "b": {
+    "q": "According to Sancho, what happened to the letter once she had her hands free?",
+    "opts": [
+     "She had the parish clerk read the whole of it out to her.",
+     "She kissed it and put it away unopened.",
+     "She ripped it up, since she can neither read nor write.",
+     "She sent it back with a message Sancho was to learn by heart."
+    ],
+    "a": 2,
+    "hint": "Sancho's explanation was that she did not want her secret known by asking anybody to read it to her.",
+    "why": "Sancho said that when she stopped working she picked up the letter and ripped it up. His explanation was that she can neither read nor write and did not want her secret to become known by asking anybody to read the letter to her. He said he told her all about his master's love for her, and that she said she would a thousand times rather see him than read the letter."
+   }
   },
   {
    "page": 89,
@@ -69,7 +117,19 @@
    ],
    "a": 0,
    "hint": "She gave him no jewel at all. What he came away with was something plain to eat on the road.",
-   "why": "Don Quixote supposed she had given him a jewel when he departed, and Sancho answered that all she gave him was a piece of bread and cheese."
+   "why": "Don Quixote supposed she had given him a jewel when he departed, and Sancho answered that all she gave him was a piece of bread and cheese.",
+   "b": {
+    "q": "His master took it for granted that she had given Sancho a jewel on parting. What had she actually handed over?",
+    "opts": [
+     "A lock of her hair, folded up in a square of white linen.",
+     "A ring, which Sancho had lost on the road.",
+     "Nothing whatever, since she had already gone back indoors.",
+     "Bread and cheese, which was all she had to give him."
+    ],
+    "a": 3,
+    "hint": "Sancho also claimed she had ordered the knight to leave off his pranks among the rocks and briars.",
+    "why": "Don Quixote supposed she had given him a jewel when he departed, and Sancho answered that all she gave him was a piece of bread and cheese. He also reported her order that Don Quixote leave off his pranks among the rocks and briars."
+   }
   },
   {
    "page": 90,
@@ -82,7 +142,19 @@
    ],
    "a": 2,
    "hint": "Sancho blamed magic, blushing as he said it, and his master took the idea up and improved on it. The fat squire trudged along on foot while he talked.",
-   "why": "Don Quixote said that is it, and that it often happens that a friendly magician will enable a knight to get over a thousand leagues in a day."
+   "why": "Don Quixote said that is it, and that it often happens that a friendly magician will enable a knight to get over a thousand leagues in a day.",
+   "b": {
+    "q": "Thirty leagues each way in three days was the one part of the story Don Quixote could not make fit. What did he conclude?",
+    "opts": [
+     "That Sancho had counted the days wrong.",
+     "That a friendly magician had done it, as often happens.",
+     "That Toboso must be closer than the maps had led him to think.",
+     "That Lady Dulcinea had enchanted Rocinante for the errand."
+    ],
+    "a": 1,
+    "hint": "He said it often happens that such a magician will get a knight over a thousand leagues in a single day.",
+    "why": "Don Quixote said that was it, and that it often happens that a friendly magician will enable a knight to get over a thousand leagues in a day. The knight rode on Rocinante, talking about this subject, while the fat squire unhappily trudged alongside on foot."
+   }
   },
   {
    "page": 91,
@@ -95,7 +167,19 @@
    ],
    "a": 1,
    "hint": "He said they were robbed on the way to Seville to collect an inheritance. He described the thieves as a pack of wolves let loose by somebody valiant and mad.",
-   "why": "The priest said four highwaymen stripped them of everything worth taking, and that the thieves were part of a gang of galley slaves set free by a man valiant enough to overcome their guards and mad enough to let loose such a pack of wolves. Sancho cried out that it was his master who did that job."
+   "why": "The priest said four highwaymen stripped them of everything worth taking, and that the thieves were part of a gang of galley slaves set free by a man valiant enough to overcome their guards and mad enough to let loose such a pack of wolves. Sancho cried out that it was his master who did that job.",
+   "b": {
+    "q": "The priest's tale was about an inheritance waiting in Seville and four highwaymen on the road. What was the barb hidden in it?",
+    "opts": [
+     "The thieves were the galley slaves somebody had set free.",
+     "The inheritance had been left to Don Quixote and not to him.",
+     "It was the niece who had paid them to come out.",
+     "Sancho was named as the man who had told them where to look."
+    ],
+    "a": 0,
+    "hint": "Don Quixote hung his head at the words, and Sancho cried out that it was his own master who did that job.",
+    "why": "The priest said the thieves were said to be part of a gang of galley slaves set free in that region by a man valiant enough to overcome their guards, and mad enough to let loose such a pack of wolves. Don Quixote hung down his head at these words, and Sancho cried out that in truth it was his master who did that job."
+   }
   },
   {
    "page": 92,
@@ -108,7 +192,19 @@
    ],
    "a": 3,
    "hint": "He was plodding along full of regrets about her when a man on a gray donkey came toward them. Two looks were all he needed.",
-   "why": "A single glance convinced Sancho the man was riding his donkey, and a second look satisfied him the rider was Gines de Pasamonte disguised as a gypsy. The thief jumped down and ran off at a speed that made pursuit hopeless, and Sancho ran to Dapple and hugged her neck."
+   "why": "A single glance convinced Sancho the man was riding his donkey, and a second look satisfied him the rider was Gines de Pasamonte disguised as a gypsy. The thief jumped down and ran off at a speed that made pursuit hopeless, and Sancho ran to Dapple and hugged her neck.",
+   "b": {
+    "q": "Sancho was still grieving over Dapple when a man on a gray donkey came toward them. How did the donkey end up back under him?",
+    "opts": [
+     "She had wandered into the inn yard by herself in the night.",
+     "The priest bought her back from a gypsy at the next village.",
+     "The rider was Pasamonte, who jumped down and ran for it.",
+     "Don Quixote fought the man who had her and won her back."
+    ],
+    "a": 2,
+    "hint": "The rider was dressed as a gypsy, and he saw his danger as fast as Sancho saw the donkey, going off at a speed that made pursuit hopeless.",
+    "why": "A single glance convinced Sancho that the man was riding the donkey he had just been thinking about, and a second look satisfied him that the rider was no other than the bandit Gines de Pasamonte, disguised as a gypsy. The thief was just as quick to perceive the danger, and he jumped down and ran off at a speed that made pursuit hopeless. Sancho ran to Dapple and, with many endearing words, kissed her and hugged her neck as if she had been a lost child."
+   }
   },
   {
    "page": 93,
@@ -121,7 +217,19 @@
    ],
    "a": 0,
    "hint": "He was standing in his shirt with a little red nightcap on his head. The innkeeper guessed what had happened before anyone opened the door.",
-   "why": "The room was flooded with wine from the gashed wine-bags. Don Quixote stood in his shirt with a little red nightcap on his head and a blanket over his left arm, slashing with his sword all around him and seeming to be sleepwalking."
+   "why": "The room was flooded with wine from the gashed wine-bags. Don Quixote stood in his shirt with a little red nightcap on his head and a blanket over his left arm, slashing with his sword all around him and seeming to be sleepwalking.",
+   "b": {
+    "q": "The whole company ran up to the knight's room after Sancho's announcement. What did they find him doing?",
+    "opts": [
+     "Fighting the landlord, who had come up for the bill at last.",
+     "Standing in his shirt and red nightcap, slashing the wine-bags.",
+     "Beating the blanket they had once tossed him in, round the room.",
+     "Wrestling the barber for the basin he wore for a helmet."
+    ],
+    "a": 1,
+    "hint": "The innkeeper's first fears were for the wine-bags hanging near the bed, and the room turned out to be flooded.",
+    "why": "The first thing they saw was Don Quixote standing in his shirt, with a little red nightcap on his head and a blanket over his left arm, slashing with his sword all around him. The landlord's fears proved true: the room was flooded with wine from the gashed wine-bags. The barber threw a bucket of water on Don Quixote to awaken him, but it hardly seemed to bring him to his senses."
+   }
   },
   {
    "page": 94,
@@ -134,7 +242,19 @@
    ],
    "a": 2,
    "hint": "He was too ill to set out for several days, and when the party did go he was not sitting up at all.",
-   "why": "It was several days before the knight was well enough to resume the homeward journey, which he now made stretched out in an ox cart hired for that purpose. The party reached the village at noon on Sunday."
+   "why": "It was several days before the knight was well enough to resume the homeward journey, which he now made stretched out in an ox cart hired for that purpose. The party reached the village at noon on Sunday.",
+   "b": {
+    "q": "It was several days before the knight could travel at all. What carried him the rest of the way to the village?",
+    "opts": [
+     "Rocinante, with the priest leading the horse by the bridle.",
+     "His own feet, with Sancho and the barber holding him up.",
+     "A cage the barber knocked together, since he would not go willingly.",
+     "An ox cart, hired for the job, with him stretched out in it."
+    ],
+    "a": 3,
+    "hint": "It was noon on a Sunday when the party got there, and the niece and housekeeper were shocked at how pale and thin and weak he was.",
+    "why": "It was several days before the knight was well enough to resume the homeward journey, and he now made that journey stretched out in an ox cart hired for the purpose. It was noon on Sunday when the party reached the village, and everybody, especially the niece and housekeeper, was shocked to see how pale and thin and weak the knight was."
+   }
   },
   {
    "page": 95,
@@ -147,7 +267,19 @@
    ],
    "a": 3,
    "hint": "The glory he claimed did not impress her. She thought as little of that as of the prospect of being the governor of an island.",
-   "why": "Her ruffled temper was smoothed when she learned he had come home with a hundred gold crowns, plus the wages he earned from the trip. As for the glory, she thought as little of that as of being the governor of an island."
+   "why": "Her ruffled temper was smoothed when she learned he had come home with a hundred gold crowns, plus the wages he earned from the trip. As for the glory, she thought as little of that as of being the governor of an island.",
+   "b": {
+    "q": "Teresa asked what profit there was to show for deserting his family. What took the edge off her temper?",
+    "opts": [
+     "Hearing Dapple had come home sound.",
+     "His promise that their daughter Mary would be made a countess.",
+     "A hundred gold crowns, besides the wages he had earned.",
+     "His word that this journey was going to be the last one."
+    ],
+    "a": 2,
+    "hint": "She had asked about Dapple's health first, and looked the donkey over, before she turned to her husband at all.",
+    "why": "Her ruffled temper was smoothed when she learned that he had come home with a hundred gold crowns, plus the wages he earned from the trip. As for the glory he claimed from it, she thought as little of that as she did of the prospect of being the governor of an island."
+   }
   },
   {
    "page": 96,
@@ -160,7 +292,19 @@
    ],
    "a": 1,
    "hint": "Her suggestion was about one of the children. It was the boy she had in mind, not their daughter.",
-   "why": "Teresa said that if he is determined to be a governor he should take their son Sancho with him and bring him up to the business. Sancho said he would send for the boy with plenty of money for his expenses."
+   "why": "Teresa said that if he is determined to be a governor he should take their son Sancho with him and bring him up to the business. Sancho said he would send for the boy with plenty of money for his expenses.",
+   "b": {
+    "q": "Teresa told him to do as he pleased and stop bothering her with speeches. What did she add about the governing, if he really meant to go through with it?",
+    "opts": [
+     "Take their son Sancho along and bring him up to govern.",
+     "Ask Don Quixote for the money up front this time.",
+     "Take Dapple along, since the pack saddle is in good order.",
+     "Write home every week, so the family would know."
+    ],
+    "a": 0,
+    "hint": "About their daughter Mary Sancho she was blunter: she would think of her as good as dead the day she became a countess.",
+    "why": "Teresa asked why he cannot do without an island, and told him to do what he pleases and not bother her with his speeches. She added that if he is determined to be a governor, he should take their son Sancho with him and bring him up to the business. As for their daughter Mary Sancho, Teresa said she shall think of her as being as good as dead the day she becomes a countess."
+   }
   },
   {
    "page": 97,
@@ -173,7 +317,19 @@
    ],
    "a": 2,
    "hint": "He had just finished his studies at the University of Salamanca. What he wanted was the knight weaned from his delusions, or at least kept safe at home.",
-   "why": "Carrasco's idea was weaning Don Quixote from his delusions, or at least keeping him safe at home, and he could think of no better treatment than one based on the very folly of the knight. Three days later the pair sallied forth, the knight in a new helmet Carrasco supplied."
+   "why": "Carrasco's idea was weaning Don Quixote from his delusions, or at least keeping him safe at home, and he could think of no better treatment than one based on the very folly of the knight. Three days later the pair sallied forth, the knight in a new helmet Carrasco supplied.",
+   "b": {
+    "q": "Sampson Carrasco pushed the knight toward a third journey instead of talking him out of it, which astonished the niece and the housekeeper. What was he up to?",
+    "opts": [
+     "He had read the book of their adventures and believed all of it.",
+     "He wanted to come along and see the adventures for himself.",
+     "The niece had paid him to get the knight out of the house.",
+     "A cure built on the knight's own folly was his best idea."
+    ],
+    "a": 3,
+    "hint": "His aim was weaning the knight from his delusions, or at least keeping him safe at home, and he could think of no better treatment.",
+    "why": "Carrasco's idea in all this was weaning Don Quixote from his delusions, or at least keeping him safe at home, and he could think of no better treatment than one based on the very folly of the knight. So, far from opposing the plan for a new expedition, he was encouraging it. Three days later Don Quixote and Sancho sallied forth again."
+   }
   }
  ]
 }

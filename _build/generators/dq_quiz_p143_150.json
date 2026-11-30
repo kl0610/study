@@ -3,7 +3,7 @@
  "blurb": "A grand welcome at the Duke's castle, an island promised at the dinner table, and a private talk in which Sancho tells the truth about Toboso.",
  "sub": "Twelve questions on tonight's reading, about five minutes. Just the story: what happened, and who it happened to.",
  "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
- "note": "Questions and answers are shuffled every time, so running it twice is not the same quiz twice. Get one wrong and a hint names the page.",
+ "note": "The questions follow the book, page by page, so you study them in the order you read them. The four answers are shuffled every time. Get one wrong and a hint names the page — and at the end you can go back over just the ones you missed, then retake those asked another way.",
  "from": "dq_pages_143_150.json",
  "items": [
   {
@@ -17,7 +17,19 @@
    ],
    "a": 1,
    "hint": "Sancho never reached the stirrup at all — a rope caught him first. His master did not know it and dismounted anyway.",
-   "why": "Sancho's foot was tangled in the rope from his saddle, so he hung with his feet upwards and his face on the ground. Don Quixote, unaware of the catastrophe and assuming his squire was at his proper post, began to dismount, and his saddle turned under his weight and threw him down."
+   "why": "Sancho's foot was tangled in the rope from his saddle, so he hung with his feet upwards and his face on the ground. Don Quixote, unaware of the catastrophe and assuming his squire was at his proper post, began to dismount, and his saddle turned under his weight and threw him down.",
+   "b": {
+    "q": "Don Quixote began to dismount in the most graceful manner he could manage, believing his squire was at the stirrup. How did it turn out?",
+    "opts": [
+     "Sancho held the stirrup and his master came down in fine style.",
+     "The Duke's own servants got there first and lifted the knight down.",
+     "He thought better of it and greeted the Duchess from the saddle instead.",
+     "His saddle turned and threw him, and Sancho was already hanging."
+    ],
+    "a": 3,
+    "hint": "His foot was caught in the rope from his own saddle, which is why he was not at the stirrup — and the knight, lying there, muttered curses on him.",
+    "why": "Sancho, his foot caught in the rope from his saddle, ended up hanging with his feet upwards and his face on the ground. Don Quixote, unaware of it, assumed his squire was at his proper post holding the stirrup, began to dismount, and his saddle turned under his weight and threw him to the ground. Lying there, he vented his sense of shame by muttering curses on his squire."
+   }
   },
   {
    "page": 143,
@@ -30,7 +42,19 @@
    ],
    "a": 3,
    "hint": "She had just been told to take no notice of him. She did the opposite.",
-   "why": "The Duchess replied that if Sancho is talkative she shall like him better, for he may use original expressions which will interest her — the very thing his master was apologizing for."
+   "why": "The Duchess replied that if Sancho is talkative she shall like him better, for he may use original expressions which will interest her — the very thing his master was apologizing for.",
+   "b": {
+    "q": "Sancho had just told the Duke that her highness was quite as good-looking as Lady Dulcinea, and his master apologised for him. What was the Duchess's own view of a talkative squire?",
+    "opts": [
+     "She would like him better for his original expressions.",
+     "She said nothing, which the knight took for agreement with him.",
+     "She had him moved to the far end of the table.",
+     "She laughed, then warned her husband quietly about the squire."
+    ],
+    "a": 0,
+    "hint": "The Duke had already corrected the knight over the word incomparable, and the Duchess's answer to the apology was the opposite of what he expected.",
+    "why": "The Duchess replied that if Sancho is talkative she shall like him better, for he may use original expressions which will interest her. Don Quixote had just said that no knight-errant in the world has ever had such a babbling squire as he is plagued with, and had begged her ladyship to take no notice of him."
+   }
   },
   {
    "page": 144,
@@ -43,7 +67,19 @@
    ],
    "a": 0,
    "hint": "A crowd of attentive servants met him, and one of the things they did was throw a fine scarlet cape over his shoulders.",
-   "why": "A crowd of attentive servants called him the Prince of Knights, sprinkled him with perfumes, threw a fine scarlet cape over his shoulders and escorted him into the mansion with music."
+   "why": "A crowd of attentive servants called him the Prince of Knights, sprinkled him with perfumes, threw a fine scarlet cape over his shoulders and escorted him into the mansion with music.",
+   "b": {
+    "q": "What sort of reception had the Duke arranged for his guest by the time the knight reached the castle?",
+    "opts": [
+     "A silent one: the household knelt until the Duke came out himself.",
+     "None at all. His horse was taken and he found his own way in.",
+     "Servants calling him Prince of Knights, with perfumes and music.",
+     "A crowd of gawpers the Duke had to order back out of the way."
+    ],
+    "a": 2,
+    "hint": "They also threw a fine scarlet cape over his shoulders and took him into a hall hung with tapestries.",
+    "why": "When Don Quixote arrived he was met by a crowd of attentive servants who called him the Prince of Knights. They sprinkled him with perfumes, threw a fine scarlet cape over his shoulders and escorted him into the mansion with music, into a large hall hung with tapestries."
+   }
   },
   {
    "page": 144,
@@ -56,7 +92,19 @@
    ],
    "a": 2,
    "hint": "They would have undressed him completely. Something about the knight himself opposed them.",
-   "why": "The six maidens would have completely undressed him in order to change him into finer clothes, if his modesty had not opposed them. He escaped to the apartments assigned to him and Sancho and put on the splendid clothes there."
+   "why": "The six maidens would have completely undressed him in order to change him into finer clothes, if his modesty had not opposed them. He escaped to the apartments assigned to him and Sancho and put on the splendid clothes there.",
+   "b": {
+    "q": "The six maidens who unbuckled his armor would have gone further and changed him into finer clothes. What stopped them?",
+    "opts": [
+     "Sancho chased them off: the work belonged to a squire, he said.",
+     "He was too shy to be seen, and dressed in his own apartments.",
+     "The buckles were rusted shut and they could not work them loose.",
+     "The Duke sent for them to go and see to the dinner table."
+    ],
+    "a": 1,
+    "hint": "The book's own note on this page calls it being shy about being seen undressed. He escaped to the apartments assigned to him and Sancho.",
+    "why": "Six maidens took off his armor and would have completely undressed him, in order to change him into finer clothes, if his modesty had not opposed them. He was finally allowed to escape to the apartments assigned to him and Sancho, where he put on the splendid clothes the Duke had given him."
+   }
   },
   {
    "page": 146,
@@ -69,7 +117,19 @@
    ],
    "a": 0,
    "hint": "He made the promise in Don Quixote's name, and Don Quixote immediately told Sancho to kneel.",
-   "why": "The Duke declared that Sancho shall not be disappointed, and in the name of Don Quixote promised him the governorship of one of his islands, which was now vacant. Don Quixote then ordered Sancho to kneel and kiss his excellency's feet for the great favor."
+   "why": "The Duke declared that Sancho shall not be disappointed, and in the name of Don Quixote promised him the governorship of one of his islands, which was now vacant. Don Quixote then ordered Sancho to kneel and kiss his excellency's feet for the great favor.",
+   "b": {
+    "q": "Sancho's complaint at the table was that there were no prospects of the island ever arriving. What came of saying so out loud?",
+    "opts": [
+     "He was told islands are not a duke's to hand out to anybody.",
+     "He was offered work among the castle servants in the meantime.",
+     "He was told his master had better settle his own promises.",
+     "The Duke gave him one of his own islands, which was vacant."
+    ],
+    "a": 3,
+    "hint": "The Duke made the promise in Don Quixote's own name, and the knight at once told Sancho to kneel and kiss his excellency's feet.",
+    "why": "Hearing this, the Duke declared that Sancho shall not be disappointed, and in the name of Don Quixote promised him the governorship of one of his own islands, which was now vacant. Don Quixote ordered Sancho to kneel and kiss his excellency's feet for the great favor he had done him, and Sancho did so gratefully and with haste."
+   }
   },
   {
    "page": 146,
@@ -82,7 +142,19 @@
    ],
    "a": 3,
    "hint": "He had been murmuring to himself all through the meal, and the Duke and Duchess made light of whatever it was he did next.",
-   "why": "The priest stood up from the table saying he could no longer be a part of fooling with a couple of lunatics, and left the room with his dinner unfinished. The Duke and Duchess made light of his exit."
+   "why": "The priest stood up from the table saying he could no longer be a part of fooling with a couple of lunatics, and left the room with his dinner unfinished. The Duke and Duchess made light of his exit.",
+   "b": {
+    "q": "There had been a priest murmuring to himself all through the meal. What did the family chaplain do before dinner was over?",
+    "opts": [
+     "Stood up and left, saying he would not fool with two lunatics.",
+     "Argued about magic with the knight until the Duke told him to stop.",
+     "Said grace and heard out the knight's stories without a word.",
+     "Waited, then took Sancho aside to warn him off the promise."
+    ],
+    "a": 0,
+    "hint": "He left his dinner unfinished. The Duke and Duchess made light of it, and the knight put it down to narrow-minded people.",
+    "why": "The chaplain stood up from the table, saying he could no longer be a part of fooling with a couple of lunatics, and left the room with his dinner unfinished. The Duke and Duchess made light of his exit, and Don Quixote commented on the lack of understanding of some narrow-minded people."
+   }
   },
   {
    "page": 146,
@@ -95,7 +167,19 @@
    ],
    "a": 1,
    "hint": "She waited until the two of them were alone in her rooms, and what she asked him for was the plain truth rather than a polite answer.",
-   "why": "The Duchess challenged Sancho to tell his true opinion of his master's sanity, and the real facts about what had happened in the Dulcinea episode outside Toboso."
+   "why": "The Duchess challenged Sancho to tell his true opinion of his master's sanity, and the real facts about what had happened in the Dulcinea episode outside Toboso.",
+   "b": {
+    "q": "The knight went for a nap after dinner and the Duchess carried Sancho off to her own rooms for a private talk. What two things did she challenge him for?",
+    "opts": [
+     "Who had paid for the knight's armor and his fine new clothes.",
+     "A promise to keep the island quiet from his master for now.",
+     "His true opinion of his master's wits, and the Toboso facts.",
+     "The knight's route, so that the Duke could join him on the road."
+    ],
+    "a": 2,
+    "hint": "She wanted his real view of whether his master is sane, and what actually happened in the Dulcinea business outside Toboso.",
+    "why": "The Duchess took Sancho to her rooms for a private conversation and challenged him to tell his true opinion of his master's sanity, and the real facts about what had happened in the Dulcinea episode outside Toboso."
+   }
   },
   {
    "page": 148,
@@ -108,7 +192,19 @@
    ],
    "a": 2,
    "hint": "His answer was not all one way. He praised his master in the same breath.",
-   "why": "Sancho said his master was one of the noblest men in the world, and was indeed crazy where some matters were concerned, but wise on some others. He then confessed that he had tricked his master over the Toboso affair, and told her all the details."
+   "why": "Sancho said his master was one of the noblest men in the world, and was indeed crazy where some matters were concerned, but wise on some others. He then confessed that he had tricked his master over the Toboso affair, and told her all the details.",
+   "b": {
+    "q": "Sancho gave the Duchess a straight answer rather than a loyal one. How did he describe the state of his master's mind?",
+    "opts": [
+     "Mad in some things and wise in others, and one of the best men living.",
+     "Mad past all curing, and a danger to anybody who followed him.",
+     "Sound enough in himself, but too poor to live as anything but a knight.",
+     "A thoroughly good man, and the talk of his madness quite unfair."
+    ],
+    "a": 0,
+    "hint": "He also confessed the Toboso trick to her, and told her all the details of that business.",
+    "why": "Sancho finished the sentence begun on page 146: his master, one of the noblest men in the world, was indeed crazy where some matters were concerned, but wise on some others. As to the Toboso affair, Sancho confessed that he had tricked his master, and he told her ladyship all the details of the business."
+   }
   },
   {
    "page": 148,
@@ -121,7 +217,19 @@
    ],
    "a": 3,
    "hint": "He admitted he was a greater fool for following the knight-errant nonsense at all. It made no difference to him.",
-   "why": "Sancho said he has lived without an island since he was born, and that if he does not get it because he is a fool, he has enough wisdom not to care about it — it will be easier for Sancho the squire to get into heaven than Sancho the governor. He added that he knows his master means honestly by him, loves him well, and will stick with him through thick and thin."
+   "why": "Sancho said he has lived without an island since he was born, and that if he does not get it because he is a fool, he has enough wisdom not to care about it — it will be easier for Sancho the squire to get into heaven than Sancho the governor. He added that he knows his master means honestly by him, loves him well, and will stick with him through thick and thin.",
+   "b": {
+    "q": "The Duchess suggested that a man who believes such promises is as mad as the man making them, and that an island would be wasted on him. How did Sancho take that?",
+    "opts": [
+     "He said the Duke had given his word and the castle would hear of it.",
+     "He agreed he was a fool, and said he would stay either way.",
+     "He said he had wages put by to buy a small island himself.",
+     "He said he would leave his master's service if it did not come."
+    ],
+    "a": 1,
+    "hint": "He said he has lived without an island since he was born, and that Sancho the squire will get into heaven more easily than Sancho the governor.",
+    "why": "Sancho answered that he is as mad as his master in many ways, and that if he has been a fool to believe his master about the island, he has been a greater fool to follow him around the country on this knight-errant nonsense. He said he knows his master means honestly by him and he loves him well, and will stick with him through thick and thin. He has lived without an island since he was born, and when he dies it will be easier for Sancho the squire to get into heaven than Sancho the governor."
+   }
   },
   {
    "page": 149,
@@ -134,7 +242,19 @@
    ],
    "a": 1,
    "hint": "Her point was that Sancho was a tool in the hands of the magicians, not the author of the trick.",
-   "why": "The Duchess said she has reason to suspect Sancho was a mere tool in the hands of the magicians and as deceived by their illusions as his master was, and that the country girl on the mule was likely no other than Lady Dulcinea herself."
+   "why": "The Duchess said she has reason to suspect Sancho was a mere tool in the hands of the magicians and as deceived by their illusions as his master was, and that the country girl on the mule was likely no other than Lady Dulcinea herself.",
+   "b": {
+    "q": "The Duchess came back to the country girl who had vaulted so nimbly onto the mule. What did she say was likely about her?",
+    "opts": [
+     "That the Duke's servants had dressed a village girl up for a joke.",
+     "That Sancho invented her so well the magicians were impressed.",
+     "That there is no Dulcinea, and his master imagined her.",
+     "That she was Lady Dulcinea, and Sancho was taken in as well."
+    ],
+    "a": 3,
+    "hint": "Her suspicion was that Sancho had been a mere tool in the hands of the magicians, and as deceived by their illusions as his master was.",
+    "why": "The Duchess said she has reason to suspect that Sancho was a mere tool in the hands of the magicians, and as deceived by their illusions as was his master. She said it appears likely that the country girl who vaulted so nimbly onto the back of her mule was no other than Lady Dulcinea herself, and that Dulcinea may yet turn up in her true shape."
+   }
   },
   {
    "page": 149,
@@ -147,7 +267,19 @@
    ],
    "a": 2,
    "hint": "It was a story he had refused to believe when his master first told it. Now the details matched something of his own.",
-   "why": "Sancho said he now begins to see that his master spoke truly when he said he saw Lady Dulcinea in the cave of Montesinos exactly as Sancho had pretended she appeared to him on the road outside Toboso — and he asked how his stupid head could have invented so many details of her appearance on the spur of the moment unless the enchanters had been at work on him."
+   "why": "Sancho said he now begins to see that his master spoke truly when he said he saw Lady Dulcinea in the cave of Montesinos exactly as Sancho had pretended she appeared to him on the road outside Toboso — and he asked how his stupid head could have invented so many details of her appearance on the spur of the moment unless the enchanters had been at work on him.",
+   "b": {
+    "q": "Sancho's answer to that began with Lord bless us, and he said he had never once thought of it. What did he now accept?",
+    "opts": [
+     "That his master spoke truly about seeing Dulcinea in the cave.",
+     "That the Duchess had been in with the magicians the whole time.",
+     "That Dulcinea had never been under any enchantment at all.",
+     "That the cave of Montesinos was a story his master made up."
+    ],
+    "a": 0,
+    "hint": "His own question was how his stupid head could have thought up so many details of her appearance on the spur of the moment, unless the magicians were at work on him.",
+    "why": "Sancho said he now begins to see that his master spoke truly when he said he saw Lady Dulcinea in the cave of Montesinos exactly as Sancho had pretended she appeared to him on the road outside Toboso. He asked how his stupid head could have thought up, on the spur of the moment, so many details of her appearance unless the magicians had been at work on him."
+   }
   },
   {
    "page": 150,
@@ -160,7 +292,19 @@
    ],
    "a": 0,
    "hint": "She had just heard the cave mentioned for the first time, and she wanted the whole of it.",
-   "why": "She reassured Sancho that she did not blame him under the circumstances, then got him to tell what happened at the cave of Montesinos, which was a new story to her. Afterward she sent him away for a nap and went to tell the Duke what she had learned, so that more entertainment could be arranged for the knight and squire."
+   "why": "She reassured Sancho that she did not blame him under the circumstances, then got him to tell what happened at the cave of Montesinos, which was a new story to her. Afterward she sent him away for a nap and went to tell the Duke what she had learned, so that more entertainment could be arranged for the knight and squire.",
+   "b": {
+    "q": "The Duchess told him she did not blame him, under the circumstances. What did she get out of him before packing him off to sleep?",
+    "opts": [
+     "A promise not to repeat a word of their talk to anybody.",
+     "A letter to carry home to his wife in the village.",
+     "The whole cave of Montesinos story, which she had not heard.",
+     "An agreement to fetch Don Quixote so all three could settle it."
+    ],
+    "a": 2,
+    "hint": "Afterwards she sent him off for a nap, and went to tell the Duke what she had learned and arrange more entertainment. The chapter ends a third of the way down the page.",
+    "why": "The Duchess reassured Sancho that she did not blame him, under the circumstances, and then got him to tell what happened at the cave of Montesinos, which was a new story to her. Afterward she sent him away to take a nap, and went to tell the Duke what she had learned and to arrange more entertainment for the knight and squire."
+   }
   }
  ]
 }

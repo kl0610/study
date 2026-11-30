@@ -466,6 +466,55 @@ half of hers that asked what Don Quixote said his duty was — but ask it as
 multiple choice with one defensible answer rather than copying her wording, and
 keep the distractors to things the book contradicts.
 
+### Page order, and the second wording
+
+Two rules, asked for on 29 November 2026 and enforced by `gen_dq.py` rather
+than trusted.
+
+**The questions run in page order, lowest page first, and the app no longer
+shuffles them.** It used to. The effect was that studying a stretch of a novel
+started with working out where in the plot each card had landed, which is work
+that teaches nothing about the reading -- and a question whose answer an
+earlier page has already given away stops being a question when the two arrive
+back to front. The app asks them in the order the spec lists them and does not
+quietly re-sort a spec that is out of order, so **the order is checked at build
+time**, where it can still be fixed. The four options are still shuffled at
+render; it is only the questions that stand still. Say so in the `note`: a note
+that still promises shuffled questions is a page telling him something untrue
+about itself, and the build refuses that too.
+
+Gaps are fine. The series skips 13-48 and 125-142 because he has not been set
+them; the order is still lowest page first, with the gaps simply absent.
+
+**Every question is written twice.** `q`/`opts`/`a` is form A; `b` holds form
+B, the same question asked another way, with its own four options and its own
+wording of the right answer. Form B is what the retest asks. A retest he can
+pass by remembering which sentence was true last time tests his memory of the
+quiz instead of his memory of the book, so form B is held to every rule form A
+is held to -- on-page vocabulary, not the longest, not habitually the shortest,
+answers spread across the indices -- and then to three more: a different stem,
+a differently worded right answer, and at most one of form A's distractors
+carried over. The miss ledger is keyed on form A's stem whichever form is
+being asked, so putting a question right in form B settles the miss form A
+recorded.
+
+**What the app does with a miss.** The run ends with the misses named: the
+question, the answer he should have given, what he actually put, and the page
+to read again. From there he can study them -- one card per miss with the
+answer, the reason and that page's own notes, nothing to tap and no score --
+and then retake just those in form B. The whole set can be retaken in form B
+too. Both retests go through `MC.begin({partial:true})`, so they are practice:
+they never overwrite a best score or hand out the big rewards. The open misses
+are written to `localStorage` under `dq-miss:<title>` as indices into
+`DATA.items`, because the evening he finishes is not always the evening he
+wants to go back over four questions; the home screen holds them for him until
+he puts them right.
+
+**The hub groups Reading by book**, the way History and Science already group
+by book: a `{ book, of }` row with no `href` starts a section, and the ranges
+sit under it lowest page first. Sherlock Holmes is finished; Don Quixote is
+current.
+
 ### Ten minutes a section, and what that buys
 
 **A section is one night's homework and has to be answerable in ten minutes end

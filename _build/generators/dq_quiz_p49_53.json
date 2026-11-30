@@ -3,7 +3,7 @@
  "blurb": "What happened in the funeral procession, and what is making the noise in the dark. About four minutes.",
  "sub": "Eight questions on tonight's reading, about four minutes. Just the story: what happened, and who it happened to.",
  "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
- "note": "Questions and answers are shuffled every time, so running it twice is not the same quiz twice. Get one wrong and a hint names the page.",
+ "note": "The questions follow the book, page by page, so you study them in the order you read them. The four answers are shuffled every time. Get one wrong and a hint names the page — and at the end you can go back over just the ones you missed, then retake those asked another way.",
  "from": "dq_pages_49_53.json",
  "items": [
   {
@@ -17,7 +17,19 @@
    ],
    "a": 0,
    "hint": "Sancho went to the pouches on his donkey for something to clean his master's mouth, and got a shock instead.",
-   "why": "He went to the pouches to clean his master's mouth and found the bags gone. The innkeeper had taken them as payment, and Sancho never noticed during his hasty exit."
+   "why": "He went to the pouches to clean his master's mouth and found the bags gone. The innkeeper had taken them as payment, and Sancho never noticed during his hasty exit.",
+   "b": {
+    "q": "Sancho went back to his donkey for something to clean his master's mouth with. What did he discover instead?",
+    "opts": [
+     "That the shepherds had driven his donkey off along with their flock.",
+     "That the balsam bottle had smashed in the fall from Rocinante.",
+     "That the bags were gone — the innkeeper had taken them as payment.",
+     "That the water skin had split and soaked the whole of the bread."
+    ],
+    "a": 2,
+    "hint": "He had not noticed the loss on the way out of the inn, and the discovery made him vow to go home and give up the island.",
+    "why": "Sancho went back to his donkey to get something from the pouches to clean his master's mouth, and discovered to his sadness that the bags were missing. The innkeeper had taken them as payment, and Sancho had not noticed the loss during his hasty exit from the inn. He vowed he would return home, abandoning his master, the wages he was owed, and his hopes of governing an island."
+   }
   },
   {
    "page": 49,
@@ -30,7 +42,19 @@
    ],
    "a": 2,
    "hint": "Sancho scolded him for meddling with what were only sheep. Don Quixote blamed the same person he always blames.",
-   "why": "He told Sancho that the thief of an enchanter, his mortal enemy, envies the glory he would gain from battle, and so transforms armies into flocks."
+   "why": "He told Sancho that the thief of an enchanter, his mortal enemy, envies the glory he would gain from battle, and so transforms armies into flocks.",
+   "b": {
+    "q": "Sancho scolded him: they were only sheep, as he had been saying all along. What reason did Don Quixote give for the mistake?",
+    "opts": [
+     "That the shepherds were enchanters hired at the inn.",
+     "An enchanter who envies his glory turns armies into flocks.",
+     "That the dust on the plain had made two flocks look like one army.",
+     "That he had never said armies, and that Sancho had misheard him."
+    ],
+    "a": 1,
+    "hint": "He blamed his mortal enemy, who he says can transform things or make them invisible, and who grudges him the glory of a battle.",
+    "why": "Don Quixote answered that the thief of an enchanter, his mortal enemy, can transform things or make them invisible, and that the enchanter envies the glory he would gain from battle so much that he transforms armies into flocks."
+   }
   },
   {
    "page": 50,
@@ -43,7 +67,19 @@
    ],
    "a": 1,
    "hint": "Look again at what the figures were wearing on page 50, and at what they carried between them.",
-   "why": "A vast throng dressed in white carried a black litter in their midst. Sancho hid at the side of the road while Don Quixote held his ground."
+   "why": "A vast throng dressed in white carried a black litter in their midst. Sancho hid at the side of the road while Don Quixote held his ground.",
+   "b": {
+    "q": "Night had fallen and they were still out on the high road when a great many lights came toward them. Who was carrying them?",
+    "opts": [
+     "Enchanted Moors, which Sancho had been dreading all along.",
+     "Mule drivers with lanterns, going down to the inn for the night.",
+     "Shepherds out with torches, hunting the sheep that had scattered.",
+     "A crowd in white, with a black litter carried in the middle."
+    ],
+    "a": 3,
+    "hint": "Sancho got off the road and hid; his master stayed where he was and called out to them. The book's own note explains what the thing they carried was.",
+    "why": "They saw a great number of moving lights coming in their direction, carried by a vast throng of figures dressed in white, who carried a black litter in their midst. Sancho immediately hid along the side of the road, but Don Quixote held his ground, determined to confront the spectral crowd."
+   }
   },
   {
    "page": 51,
@@ -56,7 +92,19 @@
    ],
    "a": 3,
    "hint": "The lance never touched him. Look at what Don Quixote grabbed when the man tried to push past.",
-   "why": "The man tried to push past, so Don Quixote grabbed the bridle; the mule reared on its hind legs and threw its rider to the ground."
+   "why": "The man tried to push past, so Don Quixote grabbed the bridle; the mule reared on its hind legs and threw its rider to the ground.",
+   "b": {
+    "q": "One of the white figures tried to ride on past without answering him. What happened to the man?",
+    "opts": [
+     "His mule reared when its bridle was grabbed, and dropped him.",
+     "The lance went through him as he came level with the knight.",
+     "He slipped getting the black litter down from off its poles.",
+     "Sancho came out of the roadside and hauled him off by his robe."
+    ],
+    "a": 0,
+    "hint": "Don Quixote told him to stand and show some civility, and then took hold of something on the animal rather than on the man.",
+    "why": "As the man tried to push past him, Don Quixote grabbed the bridle of the mule, which immediately caused the mule to rear on its hind legs and threw the rider over to the ground. The man later said his leg was broken and that he was in Holy Orders."
+   }
   },
   {
    "page": 52,
@@ -69,7 +117,19 @@
    ],
    "a": 2,
    "hint": "The man Don Quixote knocked down told him where they had set out from and where the casket was going.",
-   "why": "They had come from Baeza to escort a casket holding the body of a gentleman they were taking to Segovia, his birthplace, for burial."
+   "why": "They had come from Baeza to escort a casket holding the body of a gentleman they were taking to Segovia, his birthplace, for burial.",
+   "b": {
+    "q": "The man on the ground explained who the twelve of them were and what the casket held. What was the errand?",
+    "opts": [
+     "Taking a saint's bones from Baeza back to a church in La Mancha.",
+     "Carrying a dead gentleman from Baeza to Segovia, where he was born.",
+     "Walking the body of a knight killed in a duel out to the coast.",
+     "Bringing a bishop home to Segovia for a burial at his own cathedral."
+    ],
+    "a": 1,
+    "hint": "Eleven other brothers were with him, and the casket held a gentleman being taken to the town where he was born, for burial.",
+    "why": "He and eleven other brothers had come from Baeza to escort that casket, which contains the body of a gentleman they were taking to Segovia, his birthplace, for burial."
+   }
   },
   {
    "page": 52,
@@ -82,7 +142,19 @@
    ],
    "a": 0,
    "hint": "He asked who had killed the man. The answer left him nothing to avenge.",
-   "why": "He asked who killed the gentleman and was told: God, by a fever. Nobody had done a wrong, and righting wrongs is his business."
+   "why": "He asked who killed the gentleman and was told: God, by a fever. Nobody had done a wrong, and righting wrongs is his business.",
+   "b": {
+    "q": "Don Quixote asked who had killed the man in the casket. Why did the answer leave him flat?",
+    "opts": [
+     "Because the brothers would not give him the killer's name.",
+     "Because the man had been dead for a year and the trail was cold.",
+     "Because he had hoped to be told it was one of his own enchanters.",
+     "God, by a fever — so there was no wrong for him to put right."
+    ],
+    "a": 3,
+    "hint": "His business, as he told the man, is going about the world righting wrongs, and a fever leaves a knight-errant nothing to do.",
+    "why": "Don Quixote asked who killed him, and the man answered: God, by a fever. Don Quixote said in a disappointed tone that there was nothing for him to set right, and told the man that he is Don Quixote de la Mancha and it is his business to go about the world righting wrongs."
+   }
   },
   {
    "page": 53,
@@ -95,7 +167,19 @@
    ],
    "a": 3,
    "hint": "They set out looking for water. They found the sound of it, and something else sounding underneath it.",
-   "why": "Hunting for a spring, they heard falling waters, and then heavy blows at regular intervals with the clanging of iron and the rattling of chains. They could not understand the noise."
+   "why": "Hunting for a spring, they heard falling waters, and then heavy blows at regular intervals with the clanging of iron and the rattling of chains. They could not understand the noise.",
+   "b": {
+    "q": "They went looking for water because the grass was so green. What did they hear besides the water, once they got closer to it?",
+    "opts": [
+     "Regular heavy blows, with iron clanging and chains rattling.",
+     "Sheep bleating somewhere up among the lofty trees above them.",
+     "Trumpets and drums, the same as out on the dusty plain earlier.",
+     "Voices whispering together, which Sancho took for the dead."
+    ],
+    "a": 0,
+    "hint": "The night was pitch black and the high leaves of the lofty trees were making strange whisperings, which is what set Sancho trembling.",
+    "why": "They heard the sound of falling waters and hurried in its direction, but as they went farther they also heard other sounds: heavy blows at regular intervals, with the clanging of iron and the rattling of chains. They stopped to listen, but could not understand the noise."
+   }
   },
   {
    "page": 53,
@@ -108,7 +192,19 @@
    ],
    "a": 1,
    "hint": "He gave Sancho a number of days to wait, and two places to go to if he never came back.",
-   "why": "His final instruction was to wait three days; if he had not returned by then, Sancho was to go home to their village and then to Toboso."
+   "why": "His final instruction was to wait three days; if he had not returned by then, Sancho was to go home to their village and then to Toboso.",
+   "b": {
+    "q": "Don Quixote took up his lance and shield to go into the haunted glen alone. What were his final instructions to his squire?",
+    "opts": [
+     "To come in behind him at a distance, carrying the shield for him.",
+     "To ride for the inn and be back with help before midnight.",
+     "To give him three days, then go to the village and on to Toboso.",
+     "To go back to the brothers and beg them for wine and some water."
+    ],
+    "a": 2,
+    "hint": "First he was to tighten the saddle. Then came an instruction with a number of days in it, and a village, and Toboso.",
+    "why": "Don Quixote, mounted on Rocinante, took up his lance and shield and announced that he was going on to explore the haunted glen. He told Sancho to tighten the saddle and then gave him his final instruction: wait here three days, and if at the end of that time I do not return, go home to our village and then to Toboso."
+   }
   }
  ]
 }
