@@ -1,0 +1,449 @@
+{
+ "id": "dq-151-158",
+ "book": "Don Quixote (Core Classics, abridged)",
+ "pages": "151-158",
+ "title": "The Boar-Hunt and Merlin's Price",
+ "h1": "Don Quixote, pages 151–158",
+ "mode": "mastery",
+ "note": "Printed book page numbers. Page 158 ends mid-speech; Sancho's final answer is on page 159 (not part of this section).",
+ "sub": "Three Stop and Think cards, then ten questions. Eight right passes it — and every one you miss sends you back to the book before it is asked again.",
+ "blurb": "A boar-hunt that leaves Sancho hanging in a tree, a procession of enchanters out of the dark woods, and a price set on Dulcinea's freedom that Sancho flatly refuses to pay.",
+ "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
+ "pinSalt": "dqm:dq-151-158",
+ "pinHash": "109d083028427095",
+ "rules": {
+  "questionsPerAttempt": 10,
+  "passScore": 8,
+  "answerDelaySeconds": 10,
+  "rereadSeconds": 120,
+  "maxFailedAttemptsBeforeParent": 2
+ },
+ "ideas": [
+  {
+   "id": "show",
+   "page": 151,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Why did the Duke and Duchess plan the big event in the mountains?",
+     "answer": "To put on a show based on Don Quixote's adventure in the cave of Montesinos",
+     "wrong": [
+      "To catch a real dragon",
+      "To celebrate Sancho becoming a governor",
+      "To search for Dulcinea's lost castle"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Don Quixote thinks the Devil, Merlin, and Dulcinea really appear in the forest. What are they really?",
+     "answer": "Part of a show the Duke and Duchess planned",
+     "wrong": [
+      "Real enchanters from his books",
+      "Ghosts that live in the mountains",
+      "Soldiers sent by the king"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: The magic in the forest was a real spell cast by enchanters.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How long did the Duke and Duchess spend getting their \"performance\" ready?",
+     "answer": "Five or six days",
+     "wrong": [
+      "One afternoon",
+      "Two months",
+      "A whole year"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tree",
+   "page": 152,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What happened to Sancho when the huge boar came near?",
+     "answer": "He climbed a tree, slipped, and got stuck hanging by his clothes",
+     "wrong": [
+      "He killed the boar with a spear",
+      "He rode away on his donkey",
+      "He hid behind Don Quixote's shield"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "While the Duke attacked the boar with a long spear, what did Sancho do?",
+     "answer": "Ran and climbed a tree",
+     "wrong": [
+      "Drew his sword",
+      "Blew a hunting horn",
+      "Held back the dogs"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Sancho bravely helped kill the boar.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Who finally killed the boar?",
+     "answer": "The hunters, with their spears",
+     "wrong": [
+      "Sancho",
+      "Don Quixote, with his sword",
+      "The Duchess"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "devil",
+   "page": 153,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "After sunset, a figure in a demon costume rides out of the woods. Who does it say it is looking for?",
+     "answer": "Don Quixote de la Mancha",
+     "wrong": [
+      "Sancho Panza",
+      "The Duke",
+      "Merlin the Magician"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What message does the \"Devil\" bring?",
+     "answer": "Magicians are bringing Dulcinea, and Montesinos will tell how she can be freed from her enchantment",
+     "wrong": [
+      "The castle is under attack",
+      "Sancho has been made a governor",
+      "The boar hunt must stop at once"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Who said, \"I am the Devil, and I am seeking Don Quixote de la Mancha\"?",
+     "answer": "A figure dressed as a demon",
+     "wrong": [
+      "The Duke",
+      "Sancho",
+      "The Duchess"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "calm",
+   "page": 154,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How does Don Quixote react when the \"Devil\" appears?",
+     "answer": "He steps forward calmly and tells the Devil who he is",
+     "wrong": [
+      "He runs and climbs a tree",
+      "He faints from fear",
+      "He rides back to the castle"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Don Quixote says, \"I shall wait and hold this ground, even if all hell attacks me.\" What does this show about him?",
+     "answer": "He is brave, and he believes the magic is real",
+     "wrong": [
+      "He is scared and wants to leave",
+      "He is tired and wants to sleep",
+      "He wants Sancho to fight instead"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Quixote was afraid of the Devil and refused to stay.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "merlin",
+   "page": 155,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "The veiled figure throws off his robe and shows an image of death. Who does he say he is?",
+     "answer": "Merlin the Magician",
+     "wrong": [
+      "Arcalaus the enchanter",
+      "The wise man Lirgandeo",
+      "Montesinos"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Who rides in the stately carriage pulled by six pale mules?",
+     "answer": "A beautiful woman, and a veiled figure who turns out to be Merlin",
+     "wrong": [
+      "The Duke and Duchess",
+      "Sancho and his donkey",
+      "The hunters and the boar"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Which of these was NOT one of the figures who arrived in the wagons?",
+     "answer": "The Knight of the Mirrors",
+     "wrong": [
+      "Lirgandeo",
+      "Alguife",
+      "Arcalaus the enchanter"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "page": 155,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "According to Merlin, how can the spell on Dulcinea be broken?",
+     "answer": "Sancho must receive 3,300 lashes",
+     "wrong": [
+      "Don Quixote must defeat 100 knights",
+      "Sancho must find a magic balsam",
+      "Don Quixote must fight the boar alone"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How many lashes does Merlin say are needed to free Dulcinea?",
+     "answer": "3,300",
+     "wrong": [
+      "33",
+      "300",
+      "6,600"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Whose skin does Merlin say must be whipped to break Dulcinea's spell?",
+     "answer": "Sancho's",
+     "wrong": [
+      "Don Quixote's",
+      "The Duke's",
+      "Dulcinea's"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "refuse",
+   "page": 157,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How does Sancho react to Merlin's plan?",
+     "answer": "He refuses and asks what his skin has to do with Dulcinea",
+     "wrong": [
+      "He agrees right away",
+      "He laughs and says it is only a game",
+      "He runs off to find a doctor"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Who said, \"What has my flesh got to do with her ladyship?\"",
+     "answer": "Sancho",
+     "wrong": [
+      "Don Quixote",
+      "Merlin",
+      "The Duchess"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Sancho says the lashes should be Don Quixote's job, not his. Why?",
+     "answer": "Don Quixote calls Dulcinea his life and soul",
+     "wrong": [
+      "Don Quixote is younger and stronger",
+      "Don Quixote is the Duke's best friend",
+      "Don Quixote is wearing armor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "threat",
+   "page": 157,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How does Don Quixote respond when Sancho refuses?",
+     "answer": "He gets furious and threatens to give Sancho 6,600 lashes himself",
+     "wrong": [
+      "He agrees that Sancho is right",
+      "He offers to take the lashes instead",
+      "He pays Sancho to say yes"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Quixote offered to take the lashes himself to save Sancho.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Don Quixote call Sancho when he refuses?",
+     "answer": "An ungrateful, garlic-stinking wretch",
+     "wrong": [
+      "A brave and loyal squire",
+      "A wise governor",
+      "His best friend"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "page": 157,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Merlin says the lashes will only work if they are...",
+     "answer": "accepted freely",
+     "wrong": [
+      "finished in one day",
+      "given by Don Quixote",
+      "done in front of the king"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Which is one of Merlin's rules for the lashes?",
+     "answer": "Sancho may give half of them to himself with his own hand",
+     "wrong": [
+      "They must all be done before sunrise",
+      "Only the Duke may give them",
+      "They must be done inside the cave of Montesinos"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Merlin says there is no time limit for finishing the lashes.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dulcinea",
+   "page": 158,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How does the woman playing \"Dulcinea\" try to convince Sancho?",
+     "answer": "She scolds him and calls him rude names",
+     "wrong": [
+      "She gives him gold and presents",
+      "She sings him a song",
+      "She promises him an island"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Sancho complain about after \"Dulcinea\" speaks to him?",
+     "answer": "She only insults him, with no sweet words or presents",
+     "wrong": [
+      "She speaks too quietly to hear",
+      "She looks like a peasant girl",
+      "She took his donkey"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "\"Dulcinea\" says that if Sancho keeps refusing, she will be turned back into a...",
+     "answer": "coarse peasant girl",
+     "wrong": [
+      "wild boar",
+      "stone statue",
+      "giant"
+     ]
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "after": 152,
+   "pages": "151-152",
+   "questions": [
+    "Who or what were the pages I just read about?",
+    "What surprised me about the pages I read?",
+    "What do I think is going to happen next?"
+   ],
+   "hints": [
+    "(Hint: the boar hunt, and who got stuck)",
+    "(Hint: what happened to Sancho)",
+    "(Hint: the lights and figures in the woods)"
+   ]
+  },
+  {
+   "after": 155,
+   "pages": "153-155",
+   "questions": [
+    "Who or what were the pages I just read about?",
+    "What surprised me about the pages I read?",
+    "What do I think is going to happen next?"
+   ],
+   "hints": [
+    "(Hint: the visitors who came out of the woods)",
+    "(Hint: who the veiled figure turned out to be)",
+    "(Hint: how Sancho will feel about Merlin's plan)"
+   ]
+  },
+  {
+   "after": 158,
+   "pages": "156-158",
+   "questions": [
+    "Who or what were the pages I just read about?",
+    "What surprised me about the pages I read?",
+    "What do I think is going to happen next?"
+   ],
+   "hints": [
+    "(Hint: Sancho, Don Quixote, and \"Dulcinea\")",
+    "(Hint: how \"Dulcinea\" talks to Sancho)",
+    "(Hint: will Sancho agree to the lashes?)"
+   ]
+  }
+ ],
+ "checkpointRules": {
+  "minWordsPerAnswer": 5,
+  "graded": false,
+  "note": "Self-check, not validated. Answers are saved for the parent view."
+ },
+ "verbatim": {
+  "why": "The ten ideas and their 32 wordings arrived as a finished bank on 30 November 2026, with the instruction to use the questions exactly as written and not to rewrite, add or generate any. Two patterns in it would otherwise stop the build. They are counted here instead of fixed, and the build refuses again the moment a count stops matching -- so this is an exemption for one known bank, not a hole in the rule. Fixing either one means rewriting supplied distractors, which is a change to ask for rather than to make.",
+  "longestAnswer": 21,
+  "ofMc": 27,
+  "tfMajority": 4,
+  "ofTf": 5
+ }
+}

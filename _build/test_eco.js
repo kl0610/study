@@ -244,8 +244,19 @@ CH.forEach(c => {
 G("the hub groups the chapters under their book");
 {
   const hub = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
-  ok("a book heading is a row with no href, so nothing counts it as a chapter",
-     /if\(c\.book\) return `<li class="bookhead">/.test(hub));
+  /* What this check is about has not changed: a book heading is not a chapter,
+     so nothing counts it, links it or gives it a score. How it is drawn did
+     change on 30 November 2026 -- a heading used to be an <li> in the chapter
+     list and is now the button that folds its own group away -- so the shape
+     named here moved with it. */
+  ok("a book heading starts its own group instead of becoming a chapter row",
+     /if\(c\.book\)\{ if\(cur\.head \|\| cur\.rows\.length\) groups\.push\(cur\);/
+       .test(hub) &&
+     /else cur\.rows\.push\(c\);/.test(hub) &&
+     !/if\(c\.book\) return `<li/.test(hub));
+  ok("...and only the rows under it are drawn as chapters",
+     /g\.rows\.map\(c=>rowHTML\(s,c\)\)/.test(hub) &&
+     /<button type="button" class="bookhead"/.test(hub));
   /* The tally under the subject name counts the chapters. Adding the headings
      made it read "14 of 16": two book titles counted as chapters not yet
      built. */

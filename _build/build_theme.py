@@ -417,11 +417,17 @@ def dqp151(s):
     by his clothes from a stump, the woods lit up after sunset, a demon who
     says he is the Devil, a procession of enchanters in torchlit wagons,
     and Merlin setting the price of Dulcinea's freedom at three thousand
-    three hundred lashes on a squire who will not have them. Scan rendered
-    and read by eye into dq_pages_151_158.json, which every question is
-    checked against. Eight pages, one of them a full-page plate: 156. The
-    plates on 153 and 154 are half-page, with story printed under them, so
-    those two are asked about like any other page. Config only."""
+    three hundred lashes on a squire who will not have them.
+
+    The one section on this site in MASTERY MODE, rebuilt on 30 November 2026
+    from its own bank of ten ideas: three Stop and Think cards before the quiz
+    opens, ten seconds before the answers can be tapped, one tap each with no
+    reveal, eight of ten to pass, and every miss owing two minutes with the
+    real book and an unseen wording until it is right. Two attempts under
+    eight and it locks behind a parent's four digits -- the only place on this
+    site where anything blocks. Built by dq_mastery.py from
+    dqm_quiz_p151_158.json; the old dq_quiz_p151_158.json is retired in place
+    as the record of what these pages asked before. Config only."""
     return Patcher(s, "dqp151")
 
 

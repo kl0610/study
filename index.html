@@ -235,6 +235,27 @@ summary:focus-visible{outline:2px solid var(--c);outline-offset:-3px}
 
 @keyframes drop{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
 
+/* ---- a book group, folded or open ----
+   The heading is a button. Shut, it keeps the book's name and says how far
+   through it he got; open, it says whatever the heading's own line says. */
+.bookgrp{margin:16px 0 6px}
+.bookgrp:first-child{margin-top:2px}
+.bookgrp>button.bookhead{width:100%;margin:0 0 6px;padding:0;background:none;
+  border:none;font:inherit;color:inherit;cursor:pointer;text-align:left}
+.bookgrp>button.bookhead:focus-visible{outline:2px solid var(--c);outline-offset:3px}
+.bcaret{flex:none;width:13px;height:13px;color:var(--dim);margin-left:auto;
+  transition:transform .22s ease}
+.bookgrp[data-open="1"] .bcaret{transform:rotate(90deg)}
+.bookgrp[data-open="1"] .bprog{display:none}
+.bookgrp[data-open="0"] .bof{display:none}
+.bookgrp[data-open="0"]>ol{display:none}
+
+/* The one section that holds him to it, marked as such wherever it appears. */
+.mtag{display:inline-block;margin-left:7px;vertical-align:1px;
+  font:800 9.5px var(--mono);letter-spacing:.1em;background:#5F5190;color:#F1ECFA;
+  border-radius:999px;padding:2px 6px}
+.stat.locked b{color:var(--rust,#C7705A)}
+
 ol{list-style:none;margin:0;padding:0}
 
 li{border-top:2px solid #303036}
@@ -2082,7 +2103,7 @@ const SUBJECTS = [
     chapters:[
 
       { book:"Don Quixote \u2014 Core Classics, abridged",
-        of:"11 page ranges \u00b7 asked in page order \u00b7 retest after each" },
+        of:"11 page ranges \u00b7 asked in page order \u00b7 151\u2013158 is mastery mode" },
 
       { key:"dq-1-12", story:"Don Quixote \u2014 An Old-School Gentleman Gone Mad", pages:"1\u201312",
         note:"16 questions, about 7 minutes",
@@ -2125,7 +2146,8 @@ const SUBJECTS = [
         href:"reading/dq-p143-150/", app:"dqp143", ids:["all"] },
 
       { key:"dq-151-158", story:"Don Quixote \u2014 The Boar-Hunt and Merlin's Price", pages:"151\u2013158",
-        note:"12 questions, about 5 minutes",
+        note:"10 questions, about 8 minutes \u00b7 8 of 10 to pass",
+        mode:"mastery",
         href:"reading/dq-p151-158/", app:"dqp151", ids:["all"] },
 
       { book:"Sherlock Holmes \u2014 Core Classics, abridged",
@@ -2503,6 +2525,122 @@ const initial = (() => {
 
 
 
+/* ---------- a book group, open or shut ----------
+   Reading is on its second book and the first one is finished; Science is on
+   its third. A finished book is a screenful of rows he will not open again
+   this year, and it was sitting above the one he is actually reading. So a
+   book heading folds its sections away, remembers which way it was left, and
+   says how far through it he got while it is shut.
+
+   Which way it starts is read off the heading's own line, where "finished"
+   was already being written by hand: a finished book starts shut, the current
+   one starts open. What he taps overrides that from then on. Every read and
+   write of that memory is wrapped, because localStorage throws outright in a
+   private window and a hub that will not draw is worse than one that
+   forgets. */
+const GKEY = "mc.books.v1";
+function bookState(){
+  try{ const o = JSON.parse(localStorage.getItem(GKEY) || "{}");
+       return o && typeof o === "object" ? o : {}; }
+  catch(e){ return {}; }
+}
+function bookSave(o){ try{ localStorage.setItem(GKEY, JSON.stringify(o)); }catch(e){} }
+const bookKey = (s,c) => s.name + "/" + c.book;
+function bookOpen(s,c){
+  const was = bookState()[bookKey(s,c)];
+  if(was === 1 || was === 0) return was === 1;
+  return !/\bfinished\b/i.test(c.of || "");
+}
+
+/* ---------- a mastery section's state ----------
+   Mastery mode keeps its own record -- a half-written set of Stop and Think
+   cards, a review owed, a lock -- under its own localStorage key, beside the
+   engine's rather than inside it. The hub reads that key rather than guessing
+   from a score, because "passed" and "owes a review" can both sit on 80%. */
+function masteryStatus(id){
+  let m = null;
+  try{ m = JSON.parse(localStorage.getItem("dqm.v1:" + id) || "null"); }catch(e){ m = null; }
+  const none = {head:"&mdash;", note:"not started", cls:""};
+  if(!m || typeof m !== "object") return none;
+  const tries = Array.isArray(m.attempts) ? m.attempts : [];
+  const best = tries.reduce((n,a)=>Math.max(n, a.score||0), 0);
+  const of = tries.length ? (tries[tries.length-1].of || 10) : 10;
+  if(m.locked) return {head:"LOCKED", note:"ask a parent", cls:"locked"};
+  if(m.passed) return {head:"PASSED", note:`best ${best} of ${of}`, cls:"all"};
+  if(tries.length) return {head:"IN REVIEW", note:`best ${best} of ${of}`, cls:"part"};
+  const cards = Array.isArray(m.cp) ? m.cp.length : 0;
+  if(cards) return {head:"&mdash;", note:`stop and think, ${cards} of 3`, cls:""};
+  return none;
+}
+
+/* One row. Lifted out of the subject template unchanged except for the
+   mastery tag and status, because the template now builds several lists per
+   subject instead of one. */
+function rowHTML(s,c){
+  /* A story-unit subject has no chapter number: the badge carries the page
+     range instead, and the title is the story's name. */
+  const badge = s.unit==="story"
+    ? `<span class="n pages">${esc(c.pages||"\u2014")}</span>`
+    : `<span class="n">${c.n}</span>`;
+  const label = s.unit==="story" ? esc(c.story) : esc(c.t);
+  const tag = c.mode==="mastery" ? `<span class="mtag">MASTERY</span>` : "";
+  if(!c.href) return `<li><span class="ch">
+       ${badge}
+       <span class="t">${label}${tag}</span>
+       <span class="stat"><b>&mdash;</b><small>not built</small></span>
+       <span class="go">SOON</span></span></li>`;
+  const p = progress(c.app || s.app, c.ids);
+  const all = p && p.done===p.of;
+  const ms = c.mode==="mastery" ? masteryStatus(c.key) : null;
+  const stat = `<span class="stat${ms?(ms.cls?" "+ms.cls:""):(all?" all":(p&&p.done?" part":""))}">
+       <b>${ms?ms.head:(all?"CLEARED":(p?`${p.done} / ${p.of}`:"&mdash;"))}</b>
+       <small>${ms?esc(ms.note):(p&&p.best?`best ${p.best}%`:"not started")}</small></span>`;
+  /* Name the file rather than the folder. A web server turns a directory
+     href into its index.html; a file:// browser shows a directory listing
+     instead, which is what opening the hub by double-click would hit. */
+  const go = c.href.endsWith("/") ? c.href + "index.html" : c.href;
+  return `<li><a class="ch" href="${go}">
+       ${badge}
+       <span class="t">${label}${tag}${c.note?`<small>${esc(c.note)}</small>`:""}</span>
+       ${stat}
+       <span class="go">${p&&p.best?"AGAIN &rsaquo;":"START &rsaquo;"}</span></a></li>`;
+}
+
+/* The subject's rows, cut into the runs that sit under each book heading.
+   A heading is still a row with a `book` and no `href`, so every filter that
+   skips unbuilt rows skips these too -- progress, the totals and the miss log
+   all keep counting sections only. Rows before the first heading belong to no
+   book, which is most subjects, and they print as a plain list. */
+function chapterList(s){
+  const groups = [];
+  let cur = {head:null, rows:[]};
+  s.chapters.forEach(c=>{
+    if(c.book){ if(cur.head || cur.rows.length) groups.push(cur); cur = {head:c, rows:[]}; }
+    else cur.rows.push(c);
+  });
+  groups.push(cur);
+  return groups.map(g=>{
+    const rows = `<ol>${g.rows.map(c=>rowHTML(s,c)).join("")}</ol>`;
+    if(!g.head) return g.rows.length ? rows : "";
+    const done = g.rows.filter(c=>{
+      if(!(c.href && c.ids)) return false;
+      const p = progress(c.app || s.app, c.ids);
+      return p && p.done===p.of;
+    }).length;
+    const n = g.rows.length;
+    const open = bookOpen(s, g.head);
+    return `<div class="bookgrp" data-book="${esc(bookKey(s,g.head))}" data-open="${open?1:0}">
+      <button type="button" class="bookhead" aria-expanded="${open}">
+        <span>${esc(g.head.book)}</span>
+        ${g.head.of?`<small class="bof">${esc(g.head.of)}</small>`:""}
+        <small class="bprog">${n} section${n===1?"":"s"} · ${done} complete</small>
+        <svg class="bcaret" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+             stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+      ${rows}</div>`;
+  }).join("");
+}
+
 document.getElementById("subjects").innerHTML = SUBJECTS.map(s=>{
 
   const live = s.chapters.filter(c=>c.href);
@@ -2531,74 +2669,34 @@ document.getElementById("subjects").innerHTML = SUBJECTS.map(s=>{
 
     <div class="inner">
 
-    <ol>${s.chapters.map(c=>{
-
-      /* A book heading, not a chapter. Science is on its second book now and
-         will be on more, and chapter 1 of one book is not chapter 1 of the
-         next, so the chapters are grouped under the book they belong to.
-         A heading is a row with a `book` and no `href`, which means every
-         filter that already skips unbuilt rows skips these too — progress,
-         the totals and the miss log all keep counting chapters only. */
-      if(c.book) return `<li class="bookhead"><span>${esc(c.book)}</span>
-        ${c.of?`<small>${esc(c.of)}</small>`:""}</li>`;
-
-      /* A story-unit subject has no chapter number: the badge carries the page
-
-         range instead, and the title is the story's name. */
-
-      const badge = s.unit==="story"
-
-        ? `<span class="n pages">${esc(c.pages||"—")}</span>`
-
-        : `<span class="n">${c.n}</span>`;
-
-      const label = s.unit==="story" ? esc(c.story) : esc(c.t);
-
-      if(!c.href) return `<li><span class="ch">
-
-           ${badge}
-
-           <span class="t">${label}</span>
-
-           <span class="stat"><b>&mdash;</b><small>not built</small></span>
-
-           <span class="go">SOON</span></span></li>`;
-
-      const p = progress(c.app || s.app, c.ids);
-
-      const all = p && p.done===p.of;
-
-      const stat = `<span class="stat${all?" all":(p&&p.done?" part":"")}">
-
-           <b>${all?"CLEARED":(p?`${p.done} / ${p.of}`:"&mdash;")}</b>
-
-           <small>${p&&p.best?`best ${p.best}%`:"not started"}</small></span>`;
-
-      /* Name the file rather than the folder. A web server turns a directory
-
-         href into its index.html; a file:// browser shows a directory listing
-
-         instead, which is what opening the hub by double-click would hit. */
-
-      const go = c.href.endsWith("/") ? c.href + "index.html" : c.href;
-
-      return `<li><a class="ch" href="${go}">
-
-           ${badge}
-
-           <span class="t">${label}${c.note?`<small>${esc(c.note)}</small>`:""}</span>
-
-           ${stat}
-
-           <span class="go">${p&&p.best?"AGAIN &rsaquo;":"START &rsaquo;"}</span></a></li>`;
-
-    }).join("")}</ol>
+    ${chapterList(s)}
 
     </div>
 
   </details>`;
 
 }).join("");
+
+/* Fold a book away on tap, and remember it. Click only -- there is no drag
+   anywhere on this site and this does not need one. */
+/* "button.bookhead", not ".bookgrp > .bookhead": the child combinator is
+   one of the pieces of CSS the runnable suites' small DOM does not implement,
+   and a selector that silently matches nothing looks exactly like a page
+   failing to wire its own buttons. The heading is only ever a button inside a
+   group, so the plain form says the same thing. */
+[...document.querySelectorAll("button.bookhead")].forEach(h=>{
+  /* onclick, not addEventListener: every app on this site assigns handlers
+     this way, and it is the half of the DOM the runnable suites implement. */
+  h.onclick = ()=>{
+    const g = h.parentNode;
+    const open = g.getAttribute("data-open") !== "1";
+    g.setAttribute("data-open", open ? "1" : "0");
+    h.setAttribute("aria-expanded", String(open));
+    const o = bookState();
+    o[g.getAttribute("data-book")] = open ? 1 : 0;
+    bookSave(o);
+  };
+});
 
 
 

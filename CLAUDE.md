@@ -515,6 +515,92 @@ by book: a `{ book, of }` row with no `href` starts a section, and the ranges
 sit under it lowest page first. Sherlock Holmes is finished; Don Quixote is
 current.
 
+### Mastery mode, and the one section that blocks
+
+Asked for on 30 November 2026, for Don Quixote 151-158 and nothing else. It is
+opt-in per section: `"mode": "mastery"` in the spec sends `gen_dq.py` to
+`dq_mastery.py` and a different shell, and every section without the flag
+behaves exactly as it always has. Turning it on everywhere would turn a study
+aid into an exam every evening, which is not what it is for.
+
+**What it does.** Three Stop and Think cards first -- the same three questions
+he writes on sticky notes with the book, in order, five words a box, and
+nothing marks them or tells him they are wrong. The quiz does not open until
+all three are done. Then ten questions, one per idea. Ten seconds before the
+answers can be tapped at all, with the count on the card. One tap each: the
+card locks, and a wrong tap does **not** reveal the right answer -- it says
+"Check page 157." Eight of ten passes.
+
+**Any miss owes a review, pass or fail.** Two minutes with the real book on
+the page that holds the answer, nothing to tap until they are up, and then the
+same idea asked in words he has not seen. Wrong again and it is another two
+minutes and another wording. The section is not finished until every miss has
+a correct re-check, and a 9/10 is just as stuck as a 4/10 until it is.
+
+**Two attempts under eight and it locks** behind a parent's four digits. This
+is the only place on this site where anything blocks progress, and it is a
+deliberate exception to "hearts never block". It is not a punishment: it is
+the point at which going round again on his own has stopped teaching him
+anything, and the fix is a grown-up and the book. The same four digits open an
+Attempts panel -- every try, what was missed, how fast each answer came after
+the buttons woke up, anything answered inside two seconds flagged as fast, and
+his Stop and Think cards as he wrote them.
+
+**The questions ARE shuffled here**, which is the opposite of the rule above
+and the exception to it. Everywhere else, page order is what lets him study a
+stretch of a novel in the order he read it. Here the same ten ideas come round
+again and again until they are all right, so a fixed order would be learnt as
+an order; and every miss names its page out loud and sends him to it, so
+nothing depends on the cards arriving in sequence. The *bank* is still written
+in page order, and the build refuses one that is not.
+
+**A bank of ideas, not a list of questions.** Ten ideas, each written three or
+four ways. Attempt one asks version 1 of everything. After that: an idea he
+has missed before gets a wording he has never seen, an idea he had right gets
+anything but the one it was asked in last time, and nothing is ever asked
+twice running in the same words. When the wordings run out, the one he saw
+longest ago comes back. Three per idea is the floor, and it is arithmetic: the
+attempt spends one, the re-check spends a second, the retake needs a third.
+
+**Every clock is a deadline, never a count of seconds left.** Seconds left
+have to be counted down by something, and nothing counts while the tab is
+shut, so that design hands back a fresh two minutes to anyone who closes the
+page. A deadline sits on disk and expires. The whole of a half-finished
+attempt is on disk with it, down to the order the four options were shuffled
+into, because re-shuffling on reload would move the right answer under his
+hand while he was deciding.
+
+**No sound on a wrong answer.** It goes to `MC.note()`, which records the miss
+silently; `MC.wrong()` plays a note and shakes the card and is never called
+here. The chest is the ordinary Reading reward and only a pass gets it, after
+the review -- a failed attempt is still recorded and still paid for the work,
+but it does not get the reveal. The dragon rule is untouched: ten from ten
+with no heart lost, same as everywhere.
+
+**The lock is a speed bump, not a secret.** Four digits is ten thousand
+guesses and the function that checks them is in the page. What it buys is that
+the number itself is in neither the page nor this repository: the spec holds a
+hash, `--pin` recomputes it, and the plain digits are only ever typed at the
+command line. Anyone who reads the source can work it out, and the person it
+is meant to stop is ten and is looking at the screen.
+
+**One exemption, counted.** The 151-158 bank arrived finished, with "use the
+questions exactly as written". It does not meet the rule that an answer must
+not be findable from its shape: the correct option is the longest on 21 of its
+27 multiple-choice wordings, and four of its five true/false answers are
+False. Fixing that means rewriting what was handed over, so it is measured
+instead, in the spec's `verbatim` block -- and the build refuses the moment a
+count stops matching, so it is an exemption for one known bank rather than a
+hole in the rule.
+
+**The hub groups fold.** A book heading is a button now: it folds its sections
+away, remembers which way it was left in `mc.books.v1`, and says "11 sections
+. 3 complete" while it is shut. A book whose heading line says "finished"
+starts shut; the current one starts open. The mastery section carries a
+MASTERY tag and reads its status -- not started, in review, passed, locked --
+out of the app's own `dqm.v1:<id>` key rather than guessing it from a score,
+because "passed" and "still owes a review" can both sit on 80%.
+
 ### Ten minutes a section, and what that buys
 
 **A section is one night's homework and has to be answerable in ten minutes end

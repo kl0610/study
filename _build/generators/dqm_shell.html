@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TITLE_GOES_HERE</title>
+<meta name="theme-color" content="#1A2233">
+<style>
+:root{
+  --ink:#27313F; --soft:#6B7786; --line:#E2DED3; --card:#FFFDF8;
+  --rose:#E0709A; --lime:#63BE7B; --red:#E0685A; --amber:#E9B23C; --sky:#5AA9DB;
+  --hist:#C98A3C; --mast:#5F5190;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#141C2A;color:var(--ink);
+  font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:16px 16px 40px}
+.hide{display:none !important}
+.hublink{display:inline-block;color:#9FB0C6;text-decoration:none;font-size:14px;margin-bottom:6px}
+.pagehead{display:flex;align-items:center;gap:12px;margin:6px 0 12px}
+.back{width:42px;height:42px;flex:none;border:none;border-radius:13px;background:#243149;
+  color:#CBD6E6;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.back svg{width:22px;height:22px}
+.pagehead .t strong{display:block;color:#F2F5FA;font-size:18px;line-height:1.2}
+.pagehead .t span{display:block;color:#8FA0B6;font-size:12px;letter-spacing:1.4px;
+  text-transform:uppercase;margin-top:3px;font-family:ui-monospace,Menlo,Consolas,monospace}
+.eyebrow{color:#8FA0B6;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;
+  font-family:ui-monospace,Menlo,Consolas,monospace}
+h1{color:#F2F5FA;font-size:27px;margin:6px 0 8px;line-height:1.15}
+.sub{color:#A9B7C9;font-size:15px;margin:0 0 16px}
+.rule{background:#1E2940;border-left:4px solid var(--mast);border-radius:0 12px 12px 0;
+  padding:11px 14px;color:#C6D2E2;font-size:14.5px;margin:0 0 14px}
+.rule b{color:#E7DFF6}
+.masttag{display:inline-block;font:800 11px ui-monospace,Menlo,Consolas,monospace;
+  letter-spacing:1.5px;background:#5F5190;color:#F1ECFA;border-radius:999px;
+  padding:3px 10px;margin-bottom:4px}
+
+.qbtn{display:block;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);
+  border-left:6px solid var(--c,var(--mast));border-radius:15px;padding:13px 15px;margin-bottom:10px;
+  cursor:pointer;font:inherit;color:var(--ink)}
+.qbtn[disabled]{opacity:.55;cursor:default}
+.qbtn .tag{display:block;font-size:11.5px;letter-spacing:1.3px;text-transform:uppercase;
+  color:var(--soft);font-family:ui-monospace,Menlo,Consolas,monospace}
+.qbtn h3{margin:3px 0 3px;font-size:17px}
+.qbtn p{margin:0;font-size:13.5px;color:var(--soft)}
+.qbtn .go{display:block;margin-top:7px;font-size:13px;font-weight:700;color:var(--mast)}
+.badge{display:inline-block;margin-top:7px;font-size:11.5px;font-weight:800;letter-spacing:.6px;
+  background:#EFEAF7;color:#5F5190;border-radius:999px;padding:3px 9px}
+.badge.open{background:#FBECEA;color:#9A3B30}
+.badge.ok{background:#E8F5E6;color:#2F6B33}
+footer{color:#7E8DA2;font-size:13px;text-align:center;margin-top:18px}
+
+.dots{display:flex;gap:3px;margin-bottom:14px;flex-wrap:wrap}
+.dot{height:5px;flex:1 1 10px;border-radius:3px;background:#2C3A54}
+.dot.ok{background:var(--lime)} .dot.miss{background:var(--amber)} .dot.now{background:var(--rose)}
+
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px}
+.meta{display:flex;gap:9px;align-items:center;flex-wrap:wrap;margin-bottom:11px}
+.qn{font-size:11.5px;letter-spacing:1.3px;text-transform:uppercase;color:var(--soft);
+  font-family:ui-monospace,Menlo,Consolas,monospace}
+.qn.b{background:#EFEAF7;color:#5F5190;border-radius:999px;padding:2px 8px;font-weight:800}
+.q{font-size:18.5px;line-height:1.45;margin:0 0 6px}
+
+/* The ten-second hold. The point of it is that the question gets read before
+   the hand moves, so the countdown is the loudest thing on the card until it
+   runs out and then it gets out of the way. */
+.wait{display:flex;align-items:center;gap:9px;margin:0 0 12px;font:800 13px
+  ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;color:#8A5E24;
+  background:#FBF3E4;border-left:4px solid var(--amber);border-radius:0 11px 11px 0;
+  padding:9px 12px}
+.wait.open{color:#2F6B33;background:#E8F5E6;border-left-color:var(--lime)}
+.wait .num{font-size:20px;line-height:1}
+
+.opt{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;background:#FFF;
+  border:1.5px solid var(--line);border-radius:13px;padding:11px 13px;margin-bottom:8px;
+  font:inherit;color:var(--ink);cursor:pointer;line-height:1.35}
+.opt .k{flex:none;width:23px;height:23px;border-radius:7px;background:#EEE9DC;color:var(--soft);
+  font:800 12px ui-monospace,Menlo,Consolas,monospace;display:flex;align-items:center;justify-content:center}
+.opt.good{border-color:var(--lime);background:#E8F5E6}
+.opt.good .k{background:var(--lime);color:#FFF}
+.opt.bad{border-color:var(--red);background:#FBECEA}
+.opt.bad .k{background:var(--red);color:#FFF}
+.opt[disabled]{cursor:default}
+.opt[disabled]:not(.good):not(.bad){opacity:.62}
+
+.act{display:flex;flex-direction:column;gap:9px;margin-top:13px}
+.btn{width:100%;border:none;border-radius:14px;padding:14px;font:800 15.5px inherit;cursor:pointer}
+.btn.p{background:var(--hist);color:#FFF}
+.btn.g{background:var(--lime);color:#FFF}
+.btn.o{background:#FFF;color:var(--ink);border:1.5px solid var(--line)}
+.btn.v{background:var(--mast);color:#FFF}
+.btn[disabled]{opacity:.5;cursor:default}
+
+.fb{border-radius:13px;padding:11px 13px;margin-top:12px;font-size:14.5px;line-height:1.45}
+.fb strong{display:block;margin-bottom:3px}
+.fb.yes{background:#E8F5E6;color:#2F6B33;border-left:4px solid var(--lime)}
+.fb.no{background:#FBECEA;color:#9A3B30;border-left:4px solid var(--red)}
+
+.score{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:20px 16px;text-align:center}
+.ring{font-size:52px;font-weight:800;line-height:1}
+.band{font-size:17px;font-weight:800;margin-top:4px}
+.outof{color:var(--soft);font-size:15px;margin-top:6px}
+.review{background:#F3F0E7;border-radius:13px;padding:12px 14px;margin-top:14px;text-align:left;font-size:14.5px}
+.review b{display:block;margin-bottom:7px}
+
+/* The reread gate. Two minutes with the book, and nothing to tap until they
+   are up -- that is the whole of it, so the page says one thing and counts. */
+.gate{background:var(--card);border:1.5px solid var(--line);border-left:6px solid var(--amber);
+  border-radius:18px;padding:22px 18px;text-align:center}
+.gate h2{margin:0 0 6px;font-size:22px;line-height:1.25}
+.gate p{margin:0 0 4px;color:var(--soft);font-size:14.5px}
+.gate .pgbig{display:inline-block;margin:10px 0 4px;font:800 15px ui-monospace,Menlo,Consolas,monospace;
+  letter-spacing:.06em;color:#8A5E24;background:#F3E6D0;border-radius:999px;padding:5px 14px}
+.gate .clock{font:800 46px ui-monospace,Menlo,Consolas,monospace;line-height:1.1;margin:12px 0 2px}
+.gate .clock.done{color:#2F6B33}
+.gate small{display:block;color:var(--soft);font-size:13px;margin-top:2px}
+
+/* Stop and Think. Three boxes he writes in, nobody marks them, and the page
+   says so where he can read it. */
+.cpcard{background:var(--card);border:1.5px solid var(--line);border-left:6px solid var(--sky);
+  border-radius:16px;padding:15px 16px;margin-bottom:12px}
+.cpcard.done{border-left-color:var(--lime)}
+.cpcard .tag{display:block;font-size:11.5px;letter-spacing:1.3px;text-transform:uppercase;
+  color:var(--soft);font-family:ui-monospace,Menlo,Consolas,monospace;margin-bottom:6px}
+.cpcard h3{margin:0 0 12px;font-size:17px}
+.cpq{margin:0 0 14px}
+.cpq label{display:block;font-size:15.5px;font-weight:700;margin-bottom:3px}
+.cpq .chint{display:block;color:var(--soft);font-size:13px;margin-bottom:6px}
+.cpq textarea{width:100%;min-height:68px;border:1.5px solid var(--line);border-radius:12px;
+  padding:10px 12px;font:inherit;font-size:15.5px;color:var(--ink);background:#FFF;resize:vertical}
+.cpq .said{margin:0;font-size:15px;line-height:1.5;background:#F3F0E7;border-radius:11px;padding:9px 12px}
+.cpnote{font-size:13.5px;color:var(--soft);line-height:1.5;margin:0 0 12px}
+.cpwarn{background:#FBF3E4;border-left:4px solid var(--amber);border-radius:0 12px 12px 0;
+  padding:10px 12px;font-size:14px;color:#6E5424;margin-top:10px}
+
+/* The parent's side. A plain table of what happened, and a four-digit lock in
+   front of it -- a speed bump against a ten-year-old, and nothing more. */
+.plock{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px 16px}
+.plock h3{margin:0 0 6px;font-size:18px}
+.plock p{margin:0 0 12px;color:var(--soft);font-size:14px}
+.plock input{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px;
+  font:800 22px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.5em;text-align:center;
+  color:var(--ink);background:#FFF}
+.plock .no{color:#9A3B30;font-size:14px;font-weight:700;margin-top:9px}
+.att{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:4px 14px;margin-bottom:10px}
+.arow{border-top:1px solid var(--line);padding:12px 0}
+.arow:first-child{border-top:none}
+.arow .h{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap}
+.arow .h b{font-size:17px}
+.arow .c{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.5px;
+  background:#EFEAF7;color:#5F5190;border-radius:999px;padding:2px 8px}
+.arow .c.pass{background:#E8F5E6;color:#2F6B33}
+.arow .c.fail{background:#FBECEA;color:#9A3B30}
+.arow .c.fast{background:#FBF3E4;color:#8A5E24}
+.arow p{margin:5px 0 0;font-size:14px;color:var(--soft);line-height:1.5}
+.arow .stk{margin:7px 0 0;padding:9px 12px;background:#F3F0E7;border-radius:11px;font-size:14px;
+  color:var(--ink);line-height:1.5}
+.arow .stk b{display:block;font:800 11px ui-monospace,Menlo,Consolas,monospace;
+  letter-spacing:1.2px;text-transform:uppercase;color:var(--soft);margin:6px 0 2px}
+.arow .stk b:first-child{margin-top:0}
+</style>
+</head>
+<body>
+
+<div id="home" class="wrap">
+  <a class="hublink" href="../../index.html">&lsaquo; All subjects</a>
+  <div class="eyebrow" style="margin-top:14px">Reading &middot; Core Classics</div>
+  <h1>H1_GOES_HERE</h1>
+  <p class="sub" id="subline"></p>
+  <div class="rule" id="ruleline"></div>
+  <div id="quizzes"></div>
+  <footer id="foot"></footer>
+</div>
+
+<div id="cp" class="wrap hide">
+  <div class="pagehead">
+    <button class="back" id="cpback" aria-label="Back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <div class="t"><strong>Stop and Think</strong><span id="cpcount"></span></div>
+  </div>
+  <div id="cplist"></div>
+</div>
+
+<div id="play" class="wrap hide">
+  <div class="pagehead">
+    <button class="back" id="quit" aria-label="Back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <div class="t"><strong id="qname"></strong><span id="qclue"></span></div>
+  </div>
+  <div class="dots" id="dots"></div>
+  <div class="card" id="card"></div>
+</div>
+
+<div id="score" class="wrap hide">
+  <a class="hublink" href="../../index.html">&lsaquo; All subjects</a>
+  <div class="score" id="scorebox" style="margin-top:16px"></div>
+</div>
+
+<div id="gate" class="wrap hide">
+  <div class="pagehead">
+    <div class="t"><strong>Back to the book</strong><span id="gatecount"></span></div>
+  </div>
+  <div class="gate" id="gatebox"></div>
+</div>
+
+<div id="reward" class="wrap hide">
+  <a class="hublink" href="../../index.html">&lsaquo; All subjects</a>
+  <div class="score" id="rewardbox" style="margin-top:16px"></div>
+</div>
+
+<div id="parent" class="wrap hide">
+  <div class="pagehead">
+    <button class="back" id="pback" aria-label="Back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <div class="t"><strong>Attempts</strong><span id="pcount"></span></div>
+  </div>
+  <div id="pbody"></div>
+</div>
+
+<script>
+const DATA = DATA_GOES_HERE;
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ---------- what the bank says the rules are ----------
+   Every number the mode turns on comes out of the spec rather than being
+   written in here twice, so a future section can set its own and nothing in
+   this file has to be found and changed. */
+const R = DATA.rules;
+const IDEAS = DATA.ideas;
+const BY_ID = {};
+IDEAS.forEach(function (i) { BY_ID[i.id] = i; });
+const CPS = DATA.checkpoints || [];
+const CPR = DATA.checkpointRules || {};
+const MINW = CPR.minWordsPerAnswer || 5;
+const PASS = R.passScore;
+const DELAY = R.answerDelaySeconds * 1000;
+const REREAD = R.rereadSeconds * 1000;
+const MAXFAIL = R.maxFailedAttemptsBeforeParent;
+const FAST = 2000;                 /* answered this fast and it is flagged */
+const PAGES = DATA.pages;
+
+const SCREENS = ["home", "cp", "play", "score", "gate", "reward", "parent"];
+function show(w) {
+  SCREENS.forEach(function (x) { $(x).classList.toggle("hide", x !== w); });
+  window.scrollTo(0, 0);
+}
+
+/* Fisher-Yates. Mastery mode shuffles the questions as well as the options,
+   which is the opposite of every other reading section on this site -- those
+   run in page order so that studying a stretch of a novel follows the story.
+   Here the order is deliberately not the story: the same ten ideas come round
+   again and again until they are all right, and a fixed order would be learnt
+   as an order. The reread it sends him on names the page, so nothing depends
+   on the cards arriving in sequence. */
+function shuffle(a) {
+  a = a.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.random() * (i + 1) | 0;
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+const words = s => (String(s).trim().match(/\S+/g) || []).length;
+
+/* ---------- the clock ----------
+   Every wait is stored as the moment it ends, never as the seconds left. A
+   number of seconds left has to be counted down by something, and nothing
+   counts while the page is shut -- so closing the tab and opening it again
+   would have handed back a fresh two minutes, which is the one thing a reread
+   timer must not do. A deadline just sits there and expires. */
+const nowms = () => Date.now();
+function over(t) { return Math.max(0, (t || 0) - nowms()); }
+function mmss(ms) {
+  const s = Math.ceil(ms / 1000), m = Math.floor(s / 60), r = s % 60;
+  return m + ":" + (r < 10 ? "0" : "") + r;
+}
+
+/* ---------- the four digits ----------
+   PINHASH is a `var` on purpose: the suite replaces it to drive the lock
+   without the real number being written down anywhere a suite can read.
+
+   What this is: a speed bump. Four digits is ten thousand guesses, and the
+   function that checks them is sitting in the page -- anyone who reads the
+   source can work it out in a minute. It is here to stop the person it is
+   meant to stop, who is ten and is looking at the screen, and the plain
+   number is in neither this file nor the repository it came from. */
+var PINHASH = DATA.pinHash || "";
+function hx(n) { return ("0000000" + (n >>> 0).toString(16)).slice(-8); }
+function hash(s) {
+  s = String(DATA.pinSalt || "") + String(s);
+  let h1 = 0x811c9dc5 | 0, h2 = 0x01000193 | 0, i, k;
+  /* Math.imul, not `*`: a 32-bit multiply overflows a double past 2^53 and
+     plain multiplication would quietly give a different answer here than the
+     generator gives in Python. */
+  for (i = 0; i < s.length; i++) {
+    h1 = Math.imul(h1 ^ s.charCodeAt(i), 16777619);
+    h2 = Math.imul(h2 + s.charCodeAt(i), 2246822519);
+  }
+  for (k = 0; k < 1000; k++) {
+    h1 = Math.imul(h1 ^ h2, 16777619);
+    h2 = Math.imul(h2 ^ h1, 2246822519);
+  }
+  return hx(h1) + hx(h2);
+}
+function pinOK(s) {
+  s = String(s == null ? "" : s).replace(/\D/g, "");
+  return !!PINHASH && s.length >= 4 && hash(s) === PINHASH;
+}
+
+/* ---------- what is remembered ----------
+   Its own key, beside the engine's rather than inside it: the engine stores
+   scores, and this stores a half-finished attempt, a running clock and nine
+   paragraphs a child typed. Mixing those would mean a mastery section could
+   corrupt the save every other subject depends on.
+
+   Everything a reload must survive is in here, including the shuffled options
+   of the question on screen. Re-shuffling on reload would move the right
+   answer under his cursor while he was deciding, which is both a cheat and a
+   way to lose a question he had already read. */
+const KEY = "dqm.v1:" + DATA.id;
+var ST = null;
+var cardLocked = false;
+
+const PHASES = ["cp", "ready", "quiz", "score", "gate", "recheck", "reward", "done"];
+function fresh() {
+  return { v: 1, cp: [], draft: ["", "", ""], seen: {}, prevAttempt: {},
+           attempts: [], fails: 0, locked: false, passed: false, unlocks: 0,
+           ph: CPS.length ? "cp" : "ready", run: null, rev: null };
+}
+function loadST() {
+  let s = null;
+  try { s = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { s = null; }
+  if (!s || typeof s !== "object" || s.v !== 1) return fresh();
+  const d = fresh();
+  Object.keys(d).forEach(function (k) {
+    if (s[k] === undefined) s[k] = d[k];
+  });
+  if (!s.seen || typeof s.seen !== "object") s.seen = {};
+  if (!s.prevAttempt || typeof s.prevAttempt !== "object") s.prevAttempt = {};
+  if (!Array.isArray(s.cp)) s.cp = [];
+  if (!Array.isArray(s.attempts)) s.attempts = [];
+  if (!Array.isArray(s.draft) || s.draft.length !== 3) s.draft = ["", "", ""];
+  if (typeof s.fails !== "number" || s.fails < 0) s.fails = 0;
+  if (PHASES.indexOf(s.ph) < 0) s.ph = s.cp.length < CPS.length ? "cp" : "ready";
+  return s;
+}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e) {} }
+
+/* ---------- which wording to ask ----------
+   Attempt one asks version 1 of every idea. After that: an idea he has missed
+   before gets a wording he has never seen, because the point of asking again
+   is to find out whether he knows the thing rather than whether he remembers
+   the sentence. An idea he had right gets anything but the one it was asked
+   in last time. Nothing is ever asked twice running in the same words. When
+   the versions run out -- four attempts in, on an idea with three -- the one
+   he saw longest ago comes back round.
+
+   Deterministic by design. A random pick among equals would be impossible to
+   test and would sometimes hand back the same wording twice in a row by
+   chance, which is the one thing the rule forbids. */
+function pickVersion(idea, missedBefore) {
+  const n = idea.versions.length, all = [];
+  for (let i = 0; i < n; i++) all.push(i);
+  const seen = ST.seen[idea.id] || [];
+  if (!seen.length) return 0;
+  const last = seen[seen.length - 1];
+  const prev = ST.prevAttempt[idea.id];
+  const unseen = all.filter(function (i) { return seen.indexOf(i) < 0; });
+  const free = function (i) { return i !== last && i !== prev; };
+  const lru = function (pool) {
+    return pool.slice().sort(function (a, b) {
+      return seen.lastIndexOf(a) - seen.lastIndexOf(b) || a - b;
+    })[0];
+  };
+  const tiers = missedBefore
+    ? [unseen.filter(free), unseen, all.filter(free), all]
+    : [unseen.filter(free), all.filter(free), unseen, all];
+  for (let t = 0; t < tiers.length; t++) if (tiers[t].length) return lru(tiers[t]);
+  return 0;
+}
+function markSeen(id, ver) {
+  if (!ST.seen[id]) ST.seen[id] = [];
+  ST.seen[id].push(ver);
+  if (ST.seen[id].length > 60) ST.seen[id] = ST.seen[id].slice(-60);
+}
+
+function makeQ(idea, ver) {
+  const v = idea.versions[ver];
+  const opts = shuffle([v.answer].concat(v.wrong || []));
+  return { idea: idea.id, page: idea.page, ver: ver, type: v.type || "mc",
+           q: v.q, opts: opts, a: opts.indexOf(v.answer) };
+}
+const mkey = q => "dqm:" + q.idea;
+
+/* ====================== the way in ====================== */
+function home() {
+  $("subline").textContent = DATA.sub;
+  $("ruleline").innerHTML =
+    '<span class="masttag">MASTERY</span><br><b>Eight out of ten passes.</b> ' +
+    "Ten seconds to read each question before the answers wake up, one tap " +
+    "each, and no peeking at the right one. Miss anything and you go back to " +
+    "the book for two minutes, then that one is asked again in different " +
+    "words — until it is right.";
+
+  const cpLeft = CPS.length - ST.cp.length;
+  const last = ST.attempts.length ? ST.attempts[ST.attempts.length - 1] : null;
+  const best = ST.attempts.reduce(function (m, a) { return Math.max(m, a.score); }, 0);
+  let html = "";
+
+  if (ST.locked) {
+    html +=
+      '<div class="qbtn" style="--c:#E0685A;cursor:default">' +
+      '<span class="tag">Locked</span>' +
+      "<h3>Ask a parent to review with you</h3>" +
+      "<p>Two attempts have come in under " + PASS + " out of " +
+      R.questionsPerAttempt + ". Sit down with a grown-up, go through the " +
+      "pages together, and they can open it again.</p>" +
+      '<span class="badge open">' + ST.fails + " attempts under " + PASS + "</span></div>" +
+      '<button class="qbtn" style="--c:#5F5190" data-go="unlock">' +
+      '<span class="tag">With a grown-up</span>' +
+      "<h3>Open it again</h3>" +
+      "<p>Four digits, once you have been through the pages together.</p>" +
+      '<span class="go">Four digits &rsaquo;</span></button>';
+  } else if (cpLeft > 0) {
+    html +=
+      '<button class="qbtn" style="--c:#5AA9DB" data-go="cp">' +
+      '<span class="tag">First · ' + CPS.length + " cards</span>" +
+      "<h3>Stop and Think</h3>" +
+      "<p>Three short cards, the same three questions on each, one for every " +
+      "stretch you read. Nobody marks them. The quiz opens when all three " +
+      "are done.</p>" +
+      '<span class="go">' + (ST.cp.length ? "Carry on" : "Start") + " &rsaquo;</span>" +
+      '<span class="badge">' + ST.cp.length + " of " + CPS.length + " done</span></button>";
+  } else if (ST.ph === "quiz" && ST.run) {
+    html +=
+      '<button class="qbtn" style="--c:#E9B23C" data-go="resume">' +
+      '<span class="tag">Half finished</span>' +
+      "<h3>Carry on — question " + (ST.run.i + 1) + " of " +
+      ST.run.qs.length + "</h3>" +
+      "<p>Nothing was lost. The clock on the question you were reading is " +
+      "still running down from where it was.</p>" +
+      '<span class="go">Back to it &rsaquo;</span></button>';
+  } else if (ST.ph === "score") {
+    html +=
+      '<button class="qbtn" style="--c:#E0685A" data-go="resume">' +
+      '<span class="tag">Not finished</span>' +
+      "<h3>You still owe the review</h3>" +
+      "<p>Every one you missed needs two minutes with the book and a second " +
+      "question before this section counts.</p>" +
+      '<span class="go">Finish it &rsaquo;</span></button>';
+  } else if (ST.ph === "gate" || ST.ph === "recheck") {
+    html +=
+      '<button class="qbtn" style="--c:#E0685A" data-go="resume">' +
+      '<span class="tag">Review · ' +
+      ((ST.rev && ST.rev.todo.length) || 0) + " left</span>" +
+      "<h3>Carry on with the review</h3>" +
+      "<p>" + (ST.ph === "gate"
+        ? "Your two minutes with the book is still counting."
+        : "There is a question waiting for you.") + "</p>" +
+      '<span class="go">Back to it &rsaquo;</span></button>';
+  } else {
+    html +=
+      '<button class="qbtn" style="--c:#5F5190" data-go="start">' +
+      '<span class="tag">' + (last ? "Attempt " + (ST.attempts.length + 1)
+                                   : "Tonight") + " · " +
+      R.questionsPerAttempt + " questions</span>" +
+      "<h3>" + (ST.passed ? "Take it again" : last ? "Try it again" : "Start the quiz") +
+      "</h3>" +
+      "<p>" + esc(DATA.blurb) + "</p>" +
+      '<span class="go">' + (last ? "Again" : "Start") + " &rsaquo;</span>" +
+      (last ? '<span class="badge' + (ST.passed ? " ok" : "") + '">best ' +
+              best + " of " + R.questionsPerAttempt +
+              (ST.passed ? " · passed" : "") + "</span>" : "") + "</button>";
+  }
+
+  if (ST.attempts.length || ST.locked) {
+    html +=
+      '<button class="qbtn" style="--c:#6B7786" data-go="parent">' +
+      '<span class="tag">For a grown-up</span>' +
+      "<h3>Attempts</h3>" +
+      "<p>Every try, what was missed, how fast the answers came, and the Stop " +
+      "and Think cards as they were written. Four digits to get in.</p>" +
+      '<span class="go">Open &rsaquo;</span></button>';
+  }
+
+  $("quizzes").innerHTML = html;
+  const bs = document.querySelectorAll("#quizzes .qbtn");
+  for (let i = 0; i < bs.length; i++) bs[i].onclick = function () {
+    const g = this.dataset.go;
+    if (g === "cp") return cpScreen();
+    if (g === "start") return startAttempt();
+    if (g === "resume") return route();
+    if (g === "parent") return parentGate();
+    if (g === "unlock") return unlockGate();
+  };
+
+  $("foot").innerHTML = esc(DATA.cite) +
+    "<br>Based on an original work of the Core Knowledge Foundation " +
+    "(coreknowledge.org), used under CC BY-NC-SA 4.0. This does not imply " +
+    "that the Core Knowledge Foundation endorses this work.";
+  beat(false);
+  show("home");
+}
+
+/* Where a reload lands. The phase is the only thing that decides it, and the
+   phase is on disk, so shutting the laptop in the middle of a question puts
+   him back on that question with the same options in the same places. */
+function route() {
+  if (ST.locked) return home();
+  if (ST.ph === "cp") return cpScreen();
+  if (ST.ph === "quiz" && ST.run) return qScreen();
+  if (ST.ph === "score") return scoreScreen();
+  if (ST.ph === "gate" && ST.rev) return gateScreen();
+  if (ST.ph === "recheck" && ST.rev && ST.rev.q) return qScreen();
+  if (ST.ph === "reward") return rewardScreen();
+  return home();
+}
+
+/* ====================== Stop and Think ====================== */
+function cpScreen() {
+  if (ST.cp.length >= CPS.length) { ST.ph = "ready"; save(); return home(); }
+  const k = ST.cp.length, c = CPS[k];
+  $("cpcount").textContent = "Card " + (k + 1) + " of " + CPS.length;
+
+  /* The ones already done stay on the page, read-only. He wrote them, and the
+     third card asks what he thinks happens next after he has guessed twice
+     already -- seeing those guesses is most of the point of the routine. */
+  let html = "";
+  for (let d = 0; d < ST.cp.length; d++) {
+    const dc = CPS[d], done = ST.cp[d];
+    html += '<div class="cpcard done"><span class="tag">Done · pages ' +
+      esc(dc.pages) + '</span><h3>After page ' + dc.after + "</h3>" +
+      dc.questions.map(function (qq, i) {
+        return '<div class="cpq"><label>' + esc(qq) + "</label>" +
+               '<p class="said">' + esc(done.a[i] || "") + "</p></div>";
+      }).join("") + "</div>";
+  }
+
+  html += '<div class="cpcard"><span class="tag">Now · pages ' + esc(c.pages) +
+    '</span><h3>After page ' + c.after + "</h3>" +
+    '<p class="cpnote">Your own words, and nothing here marks them or tells ' +
+    "you they are wrong — they are notes to yourself, the same three every " +
+    "time, so you get into the habit of stopping. A full sentence each " +
+    "(at least " + MINW + " words) and the card is done.</p>" +
+    c.questions.map(function (qq, i) {
+      return '<div class="cpq"><label>' + esc(qq) + "</label>" +
+             '<span class="chint">' + esc((c.hints || [])[i] || "") + "</span>" +
+             '<textarea id="cpa' + i + '" rows="3">' +
+             esc(ST.draft[i] || "") + "</textarea></div>";
+    }).join("") +
+    '<div id="cpwarn"></div>' +
+    '<div class="act"><button class="btn v" id="cpdone">Mark this card done</button>' +
+    '<button class="btn o" id="cphome">Back to the start</button></div></div>';
+
+  $("cplist").innerHTML = html;
+  for (let i = 0; i < c.questions.length; i++) {
+    const box = $("cpa" + i);
+    if (box) box.oninput = function () { keepDraft(); };
+  }
+  $("cpdone").onclick = cpDone;
+  $("cphome").onclick = home;
+  beat(false);
+  show("cp");
+}
+function keepDraft() {
+  for (let i = 0; i < 3; i++) {
+    const box = $("cpa" + i);
+    if (box) ST.draft[i] = box.value || "";
+  }
+  save();
+}
+function cpDone() {
+  keepDraft();
+  const c = CPS[ST.cp.length];
+  const thin = [];
+  for (let i = 0; i < c.questions.length; i++)
+    if (words(ST.draft[i]) < MINW) thin.push(i + 1);
+  if (thin.length) {
+    $("cpwarn").innerHTML = '<div class="cpwarn"><b>' +
+      (thin.length === 1 ? "Box " + thin[0] + " needs" : "Boxes " +
+       thin.join(" and ") + " need") +
+      " a bit more</b> — at least " + MINW + " words, a whole sentence. " +
+      "Nobody is marking what you put; the box just will not count a word or " +
+      "two as an answer.</div>";
+    return;
+  }
+  ST.cp.push({ a: ST.draft.slice(0, c.questions.length), t: nowms() });
+  ST.draft = ["", "", ""];
+  if (ST.cp.length >= CPS.length) ST.ph = "ready";
+  save();
+  if (ST.cp.length >= CPS.length) return home();
+  cpScreen();
+}
+
+/* ====================== an attempt ====================== */
+function startAttempt() {
+  if (ST.locked) return home();
+  if (ST.cp.length < CPS.length) return cpScreen();
+  const everMissed = {};
+  ST.attempts.forEach(function (a) {
+    (a.missed || []).forEach(function (id) { everMissed[id] = 1; });
+  });
+  const qs = IDEAS.map(function (idea) {
+    return makeQ(idea, pickVersion(idea, !!everMissed[idea.id]));
+  });
+  ST.prevAttempt = {};
+  qs.forEach(function (q) { markSeen(q.idea, q.ver); ST.prevAttempt[q.idea] = q.ver; });
+  ST.run = { n: ST.attempts.length + 1, qs: shuffle(qs), i: 0, got: [], ms: [],
+             unlockAt: nowms() + DELAY };
+  ST.ph = "quiz";
+  MC.begin({ partial: false });
+  save();
+  qScreen();
+}
+
+function unlockAt() {
+  return ST.ph === "recheck" ? (ST.rev && ST.rev.unlockAt) || 0
+                             : (ST.run && ST.run.unlockAt) || 0;
+}
+function curQ() {
+  return ST.ph === "recheck" ? ST.rev.q : ST.run.qs[ST.run.i];
+}
+
+/* The strip along the top. Drawn when a card opens AND again the instant it
+   is answered. It used to be drawn only on opening, so the mark for the
+   question he had just got wrong did not appear until the next card came up
+   -- and on the tenth card it never appeared at all: he answered the last one
+   and the strip still showed the pink dot of a question in progress. Nothing
+   in the node suite could see that, and nothing was broken; it was simply not
+   redrawn. */
+function drawDots() {
+  if (ST.ph === "recheck" && ST.rev) {
+    /* One dot for the one being asked, then one for each still waiting. A
+       right answer has already come off `todo`, a wrong one has not. */
+    const rest = ST.rev.done && ST.rev.ok ? ST.rev.todo.length
+                                          : ST.rev.todo.length - 1;
+    let h = '<span class="dot ' +
+      (ST.rev.done ? (ST.rev.ok ? "ok" : "miss") : "now") + '"></span>';
+    for (let i = 0; i < Math.max(0, rest); i++) h += '<span class="dot"></span>';
+    $("dots").innerHTML = h;
+    return;
+  }
+  if (!ST.run) return;
+  const run = ST.run;
+  $("dots").innerHTML = run.qs.map(function (_, i) {
+    return '<span class="dot ' +
+      (run.got[i] === undefined ? (i === run.i ? "now" : "")
+                                : run.got[i] ? "ok" : "miss") + '"></span>';
+  }).join("");
+}
+
+function qScreen() {
+  const rev = ST.ph === "recheck";
+  const q = curQ();
+  if (!q) return home();
+  /* An answered card is put back answered. In a run that is `got`; in a review
+     it is `rev.done`, which is written at the moment of the tap -- so closing
+     the laptop on a card he has already answered cannot get it asked, or
+     counted, a second time. */
+  const answered = rev ? !!ST.rev.done : ST.run.got[ST.run.i] !== undefined;
+  cardLocked = answered;
+
+  if (rev) {
+    $("qname").textContent = "Asked again";
+    $("qclue").textContent = "page " + q.page + " · " +
+      ST.rev.todo.length + " to settle";
+  } else {
+    $("qname").textContent = "Attempt " + ST.run.n;
+    $("qclue").textContent = (ST.run.i + 1) + " of " + ST.run.qs.length +
+      " · " + PASS + " to pass";
+  }
+  drawDots();
+
+  const letters = "ABCD";
+  $("card").innerHTML =
+    '<div class="meta"><span class="qn">' +
+      (rev ? "Second chance" : (ST.run.i + 1) + " of " + ST.run.qs.length) + "</span>" +
+      (rev ? '<span class="qn b">another way</span>' : "") +
+      (q.type === "tf" ? '<span class="qn">true or false</span>' : "") + "</div>" +
+    '<p class="q">' + esc(q.q) + "</p>" +
+    '<div class="wait" id="wait"></div>' +
+    q.opts.map(function (t, n) {
+      return '<button class="opt" disabled data-k="' + (n === q.a ? 1 : 0) +
+        '"><span class="k">' + letters[n] + '</span><span class="otext">' +
+        esc(t) + "</span></button>";
+    }).join("") +
+    /* The feedback above the button, not below it. The other shells put the
+       button first and it reads badly here: a card that says "Not quite,
+       check page 155" under a big green Next is a card he taps past. */
+    '<div id="fb"></div><div class="act" id="act"></div>';
+
+  const bs = document.querySelectorAll("#card .opt");
+  for (let i = 0; i < bs.length; i++) bs[i].onclick = function () { pick(this, q); };
+
+  if (answered) {
+    paintAnswer(rev ? !!ST.rev.ok : ST.run.got[ST.run.i] === true, q, rev);
+  } else {
+    tick();
+    beat(true);
+  }
+  show("play");
+}
+
+function pick(btn, q) {
+  if (cardLocked || over(unlockAt()) > 0) return;
+  cardLocked = true;
+  const ms = nowms() - unlockAt();
+  const right = btn.dataset.k === "1";
+  const bs = document.querySelectorAll("#card .opt");
+  /* One try. Everything locks, and the right answer is NOT shown: the page
+     that tells him which one it was has just taken away the reason to go and
+     look. The reread does that instead. */
+  for (let i = 0; i < bs.length; i++) bs[i].disabled = true;
+  btn.classList.add(right ? "good" : "bad");
+
+  if (ST.ph === "recheck") {
+    ST.rev.done = true;
+    ST.rev.ok = right;
+    if (right) { MC.right(mkey(q)); ST.rev.todo.shift(); }
+    else {
+      MC.note(mkey(q));
+      ST.rev.again[q.idea] = (ST.rev.again[q.idea] || 0) + 1;
+    }
+    save();
+    paintAnswer(right, q, true);
+    return;
+  }
+
+  const run = ST.run;
+  run.got[run.i] = right;
+  run.ms[run.i] = ms;
+  if (right) MC.right(mkey(q)); else MC.note(mkey(q));
+  save();
+  paintAnswer(right, q, false);
+}
+
+/* The two things a tap can say, and the one button that follows. Pulled out
+   because a reload has to be able to paint it again from `got` alone. */
+function paintAnswer(right, q, rev) {
+  beat(false);
+  drawDots();
+  const w = $("wait");
+  if (w) { w.textContent = ""; w.classList.add("hide"); }
+  $("fb").innerHTML = right
+    ? '<div class="fb yes"><strong>Right.</strong>' +
+      (rev ? "That one is settled." : "On to the next.") + "</div>"
+    : '<div class="fb no"><strong>Not quite.</strong>Check page ' + q.page +
+      (rev ? " again." : ".") + "</div>";
+
+  let label;
+  if (rev) label = right ? (ST.rev.todo.length ? "Next one" : "See how it went")
+                         : "Back to the book";
+  else label = ST.run.i === ST.run.qs.length - 1 ? "See how I did" : "Next";
+  $("act").innerHTML = '<button class="btn g" id="next">' + label + "</button>";
+  $("next").onclick = rev ? (right ? nextRev : regate) : nextQ;
+}
+
+function nextQ() {
+  const run = ST.run;
+  if (run.i < run.qs.length - 1) {
+    run.i++;
+    run.unlockAt = nowms() + DELAY;
+    save();
+    return qScreen();
+  }
+  finishAttempt();
+}
+
+function finishAttempt() {
+  const run = ST.run;
+  const score = run.got.filter(function (x) { return x === true; }).length;
+  const pass = score >= PASS;
+  const missed = run.qs.filter(function (_, i) { return run.got[i] !== true; })
+                       .map(function (q) { return q.idea; });
+  ST.attempts.push({
+    n: run.n, t: nowms(), score: score, of: run.qs.length, pass: pass,
+    missed: missed,
+    cp: ST.cp.map(function (c) { return c.a.slice(); }),
+    answers: run.qs.map(function (q, i) {
+      return { idea: q.idea, ver: q.ver, page: q.page, type: q.type,
+               ok: run.got[i] === true,
+               ms: run.ms[i] === undefined ? null : run.ms[i] };
+    })
+  });
+  if (ST.attempts.length > 40) ST.attempts = ST.attempts.slice(-40);
+  if (!pass && !ST.passed) ST.fails++;
+  ST.run = null;
+  if (missed.length) { ST.ph = "score"; save(); return scoreScreen(); }
+  ST.ph = "reward"; save(); rewardScreen();
+}
+
+function scoreScreen() {
+  const a = ST.attempts[ST.attempts.length - 1];
+  if (!a) return home();
+  const pass = a.pass;
+  const pages = [];
+  a.missed.forEach(function (id) {
+    const p = BY_ID[id].page;
+    if (pages.indexOf(p) < 0) pages.push(p);
+  });
+  pages.sort(function (x, y) { return x - y; });
+  const colour = pass ? "#63BE7B" : a.score >= PASS - 2 ? "#E9B23C" : "#E0685A";
+  $("scorebox").innerHTML =
+    '<div class="ring" style="color:' + colour + '">' + a.score +
+      '<span style="font-size:26px;color:#6B7786">/' + a.of + "</span></div>" +
+    '<div class="band" style="color:' + colour + '">' +
+      (pass ? "That is a pass" : "Not a pass — " + PASS + " needed") + "</div>" +
+    '<div class="outof">Attempt ' + a.n + "</div>" +
+    '<div class="review"><b>' + a.missed.length +
+      (a.missed.length === 1 ? " to put right" : " to put right") + "</b>" +
+      "Whether it was a pass or not, nothing is finished until every one of " +
+      "them is right. " + (pages.length === 1 ? "Page " : "Pages ") +
+      pages.join(", ") + " — two minutes with the book each, then the same " +
+      "thing asked another way.</div>" +
+    '<div class="act"><button class="btn p" id="dorev">Go back over the ' +
+      a.missed.length + "</button></div>";
+  $("dorev").onclick = startReview;
+  beat(false);
+  show("score");
+}
+
+/* ====================== the review that is not optional ====================== */
+function startReview() {
+  const a = ST.attempts[ST.attempts.length - 1];
+  ST.rev = { todo: a.missed.slice(), q: null, done: false, ok: false,
+             unlockAt: 0, gateEnd: 0, again: {} };
+  nextRev();
+}
+function nextRev() {
+  if (!ST.rev || !ST.rev.todo.length) {
+    ST.rev = null; ST.ph = "reward"; save();
+    return rewardScreen();
+  }
+  return regate();
+}
+/* Two minutes with the book, starting now. Used both to open an item and to
+   send him back to the same one after a wrong re-check, which is the same
+   thing from the page's point of view. */
+function regate() {
+  ST.rev.gateEnd = nowms() + REREAD;
+  ST.rev.q = null;
+  ST.rev.done = false;
+  ST.rev.ok = false;
+  ST.ph = "gate";
+  save();
+  gateScreen();
+}
+function gateScreen() {
+  const id = ST.rev.todo[0];
+  const idea = BY_ID[id];
+  const again = ST.rev.again[id] || 0;
+  $("gatecount").textContent = ST.rev.todo.length +
+    (ST.rev.todo.length === 1 ? " left" : " left");
+  $("gatebox").innerHTML =
+    "<h2>Go back to your book and reread page " + idea.page + ".</h2>" +
+    "<p>" + (again
+      ? "Not that one either. Read it properly this time — the question is " +
+        "coming back."
+      : "The real one, on paper. There is nothing to tap here until the two " +
+        "minutes are up.") + "</p>" +
+    '<span class="pgbig">PAGE ' + idea.page + "</span>" +
+    '<div class="clock" id="gclock">' + mmss(over(ST.rev.gateEnd)) + "</div>" +
+    "<small>then the same idea, asked another way</small>" +
+    '<div class="act"><button class="btn p" id="gready" disabled>' +
+      "Reading…</button>" +
+    '<button class="btn o" id="ghome">Back to the start</button></div>';
+  $("gready").onclick = armRecheck;
+  $("ghome").onclick = home;
+  tick();
+  beat(true);
+  show("gate");
+}
+function armRecheck() {
+  if (!ST.rev || over(ST.rev.gateEnd) > 0) return;
+  const idea = BY_ID[ST.rev.todo[0]];
+  const v = pickVersion(idea, true);
+  markSeen(idea.id, v);
+  ST.rev.q = makeQ(idea, v);
+  ST.rev.unlockAt = nowms() + DELAY;
+  ST.ph = "recheck";
+  save();
+  qScreen();
+}
+
+/* ====================== the end of it ====================== */
+function rewardScreen() {
+  const a = ST.attempts[ST.attempts.length - 1];
+  if (!a) return home();
+  const pct = Math.round(a.score / a.of * 100);
+  /* Once. Landing here twice -- which a reload on this screen does -- must not
+     log the attempt twice or pay for it twice. */
+  const first = ST.ph === "reward";
+  if (first) {
+    ST.ph = "done";
+    if (a.pass) ST.passed = true;
+    else if (ST.fails >= MAXFAIL && !ST.passed) ST.locked = true;
+    save();
+  }
+
+  const turned = (a.missed || []).length;
+  $("rewardbox").innerHTML =
+    '<div class="ring" style="color:' + (a.pass ? "#63BE7B" : "#E0685A") + '">' +
+      a.score + '<span style="font-size:26px;color:#6B7786">/' + a.of +
+      "</span></div>" +
+    '<div class="band" style="color:' + (a.pass ? "#63BE7B" : "#E0685A") + '">' +
+      (a.pass ? "Passed" : "Not yet") + "</div>" +
+    '<div class="outof">' + pct + "% on attempt " + a.n +
+      (turned ? " · " + turned + " put right afterwards" : "") + "</div>" +
+    '<div class="review"><b>' + (a.pass
+      ? "This section is done."
+      : ST.locked ? "Ask a parent to review with you"
+                  : "Read it again, then have another go") + "</b>" +
+      (a.pass
+        ? (turned
+            ? "You missed " + turned + ", went back to the book, and got every " +
+              "one of them. That is the part that sticks."
+            : "Ten out of ten, first time, nothing to go back over.")
+        : ST.locked
+          ? "That is " + ST.fails + " attempts under " + PASS + ". The quiz is " +
+            "shut until a grown-up opens it with you — which is not a " +
+            "punishment, it is the point at which going round again on your " +
+            "own has stopped helping."
+          : "Everything you missed is settled now, but " + a.score + " out of " +
+            a.of + " is under the " + PASS + " this section asks for. Reread " +
+            "the pages and take it again — the questions come back in " +
+            "different words.") + "</div>" +
+    '<div class="act">' +
+      (!a.pass && !ST.locked
+        ? '<button class="btn v" id="again">Take it again</button>' : "") +
+      (a.pass ? '<button class="btn o" id="again">Take it again</button>' : "") +
+      '<button class="btn o" id="rhome">Back to the start</button></div>';
+
+  if (first) {
+    /* A pass gets the chest, which is the ordinary Reading reward on this
+       site -- and the dragon inside it still only comes out at ten from ten
+       with no heart lost, exactly as everywhere else. A fail is recorded and
+       paid for the work, but it does not get the reveal: that is what passing
+       is for. */
+    if (a.pass) MC.chest($("rewardbox"), pct, { id: "all" });
+    else MC.clear("all", pct, {});
+  }
+  if ($("again")) $("again").onclick = function () {
+    if (ST.locked) return home();
+    startAttempt();
+  };
+  $("rhome").onclick = home;
+  beat(false);
+  show("reward");
+}
+
+/* ====================== the grown-up's side ====================== */
+var pinFor = "parent";
+function parentGate() { pinFor = "parent"; pinScreen(""); }
+function unlockGate() { pinFor = "unlock"; pinScreen(""); }
+function pinScreen(msg) {
+  $("pcount").textContent = pinFor === "unlock" ? "Unlock" : "Four digits";
+  $("pbody").innerHTML =
+    '<div class="plock"><h3>' +
+      (pinFor === "unlock" ? "Open it again" : "For a parent") + "</h3>" +
+    "<p>" + (pinFor === "unlock"
+      ? "Go through the pages together first. The four digits clear the two " +
+        "failed attempts and let him start again."
+      : "Four digits. Everything behind here is a record of his attempts, " +
+        "not part of the game.") + "</p>" +
+    '<input id="pin" inputmode="numeric" maxlength="4" autocomplete="off" ' +
+      'aria-label="Four-digit code">' +
+    (msg ? '<div class="no">' + esc(msg) + "</div>" : "") +
+    '<div class="act"><button class="btn v" id="pgo">Open</button>' +
+    '<button class="btn o" id="pcancel">Never mind</button></div></div>';
+  $("pgo").onclick = function () {
+    const v = $("pin") ? $("pin").value : "";
+    if (!pinOK(v)) return pinScreen("That is not it. Try again.");
+    if (pinFor === "unlock") {
+      ST.locked = false; ST.fails = 0;
+      ST.unlocks = (ST.unlocks || 0) + 1;
+      save();
+      return home();
+    }
+    attemptsScreen();
+  };
+  $("pcancel").onclick = home;
+  beat(false);
+  show("parent");
+}
+
+function attemptsScreen() {
+  const n = ST.attempts.length;
+  $("pcount").textContent = n + (n === 1 ? " attempt" : " attempts");
+  if (!n) {
+    $("pbody").innerHTML = '<div class="att"><div class="arow">' +
+      "<p>Nothing yet. This fills in as he takes it.</p></div></div>";
+    show("parent");
+    return;
+  }
+  const day = function (t) {
+    try {
+      return new Date(t).toLocaleDateString(undefined,
+        { month: "short", day: "numeric" }) + ", " +
+        new Date(t).toLocaleTimeString(undefined,
+        { hour: "numeric", minute: "2-digit" });
+    } catch (e) { return ""; }
+  };
+  let html = '<div class="att">';
+  for (let i = n - 1; i >= 0; i--) {
+    const a = ST.attempts[i];
+    const timed = (a.answers || []).filter(function (x) {
+      return typeof x.ms === "number" && x.ms >= 0;
+    });
+    const avg = timed.length
+      ? (timed.reduce(function (s, x) { return s + x.ms; }, 0) / timed.length / 1000)
+      : null;
+    const fast = timed.filter(function (x) { return x.ms < FAST; });
+    /* Named by what was asked, not by the id. "calm (p154)" means something to
+       whoever wrote the bank and nothing at all to a parent trying to work out
+       what their child did not know. */
+    const missedNames = (a.missed || []).map(function (id) {
+      const idea = BY_ID[id];
+      const first = (idea.versions[0] || {}).q || id;
+      return "p" + idea.page + " — " +
+             (first.length > 64 ? first.slice(0, 61) + "…" : first);
+    });
+    html += '<div class="arow"><div class="h"><b>' + a.score + " of " + a.of +
+      '</b><span class="c ' + (a.pass ? "pass" : "fail") + '">' +
+      (a.pass ? "PASS" : "UNDER " + PASS) + "</span>" +
+      '<span class="c">attempt ' + a.n + "</span>" +
+      (fast.length ? '<span class="c fast">' + fast.length + " FAST</span>" : "") +
+      "</div>" +
+      "<p>" + esc(day(a.t)) + " · " +
+      (avg == null ? "no timings" : "answered in " + avg.toFixed(1) +
+       "s on average after the buttons woke up") +
+      (fast.length ? " · " + fast.length + " inside " + (FAST / 1000) +
+       "s of unlocking" : "") + "</p>" +
+      "<p>" + (missedNames.length
+        ? "Missed: " + esc(missedNames.join(", "))
+        : "Nothing missed.") + "</p>";
+    if (a.cp && a.cp.length) {
+      html += '<div class="stk">';
+      for (let c = 0; c < a.cp.length; c++) {
+        const card = CPS[c] || { after: "?", questions: [] };
+        html += "<b>Stop and think · after page " + card.after + "</b>";
+        html += a.cp[c].map(function (ans, qi) {
+          return "<i>" + esc((card.questions[qi] || "").replace(/\?$/, "")) +
+                 "</i> — " + esc(ans);
+        }).join("<br>");
+      }
+      html += "</div>";
+    }
+    html += "</div>";
+  }
+  html += "</div>";
+  if (ST.locked) {
+    html += '<div class="act"><button class="btn v" id="punlock">' +
+      "Clear the lock and let him start again</button></div>";
+  }
+  html += '<div class="act"><button class="btn o" id="pdone">Close</button></div>';
+  $("pbody").innerHTML = html;
+  if ($("punlock")) $("punlock").onclick = function () {
+    ST.locked = false; ST.fails = 0;
+    ST.unlocks = (ST.unlocks || 0) + 1;
+    save();
+    home();
+  };
+  $("pdone").onclick = home;
+  show("parent");
+}
+
+/* ====================== the clock, drawn ====================== */
+var TIMER = null;
+function beat(on) {
+  if (TIMER) { try { clearInterval(TIMER); } catch (e) {} TIMER = null; }
+  if (on && typeof setInterval === "function") TIMER = setInterval(tick, 250);
+}
+/* A plain function, called by the interval and by every screen that opens, so
+   what is on the page is right before the first beat arrives -- and so the
+   suite can step the clock by hand instead of waiting on real seconds. */
+function tick() {
+  if (ST.ph === "quiz" || ST.ph === "recheck") {
+    const ms = over(unlockAt());
+    const w = $("wait");
+    if (w && !cardLocked) {
+      if (ms > 0) {
+        w.className = "wait";
+        w.innerHTML = '<span class="num">' + Math.ceil(ms / 1000) +
+          "</span><span>Read it again while you wait</span>";
+      } else {
+        w.className = "wait open";
+        w.innerHTML = "<span>Go ahead — one tap, and that is your answer</span>";
+      }
+    }
+    if (ms <= 0 && !cardLocked) {
+      const bs = document.querySelectorAll("#card .opt");
+      for (let i = 0; i < bs.length; i++) bs[i].disabled = false;
+      beat(false);
+    }
+  } else if (ST.ph === "gate") {
+    const ms = over(ST.rev ? ST.rev.gateEnd : 0);
+    const g = $("gclock");
+    if (g) { g.textContent = mmss(ms); if (ms <= 0) g.className = "clock done"; }
+    const b = $("gready");
+    if (b && ms <= 0) {
+      b.disabled = false;
+      b.textContent = "I have reread it — ask me";
+      beat(false);
+    }
+  }
+}
+
+$("quit").onclick = home;
+$("cpback").onclick = home;
+$("pback").onclick = home;
+
+ST = loadST();
+route();
+</script>
+</body>
+</html>

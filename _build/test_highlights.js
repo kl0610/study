@@ -70,11 +70,17 @@ ok(`${withPassages.length} apps ship passages`, withPassages.length >= 16);
   const citesEvery = a => {
     const D = readData(a.html);
     if (!D) return false;
-    /* Two shapes cite pages: several rounds each holding items, or one flat
-       list of them. Checking only the first shape failed the Don Quixote
-       quiz, which cites a page on every single question. */
+    /* Three shapes cite pages: several rounds each holding items, one flat
+       list of them, or -- in mastery mode -- a bank of ideas, each written
+       several ways and each carrying the page it came off. Checking only the
+       first shape failed the Don Quixote quiz, which cites a page on every
+       question; checking only the first two failed pages 151-158, which is
+       the one app here that will not let him past a miss until he has gone
+       and read that page again. */
     const lists = D.quizzes ? D.quizzes.map(q => q.items)
-                : Array.isArray(D.items) ? [D.items] : [];
+                : Array.isArray(D.items) ? [D.items]
+                : D.mode === "mastery" && Array.isArray(D.ideas) ? [D.ideas]
+                : [];
     if (!lists.length) return false;
     return lists.every(items => items.length && items.every(it => it.page > 0));
   };

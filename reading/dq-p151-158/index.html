@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Don Quixote, pages 151–158 — Don Quixote</title>
+<title>The Boar-Hunt and Merlin's Price — Don Quixote</title>
 <meta name="theme-color" content="#1A2233">
 <style>
 :root{
   --ink:#27313F; --soft:#6B7786; --line:#E2DED3; --card:#FFFDF8;
   --rose:#E0709A; --lime:#63BE7B; --red:#E0685A; --amber:#E9B23C; --sky:#5AA9DB;
-  --hist:#C98A3C;
+  --hist:#C98A3C; --mast:#5F5190;
 }
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 body{margin:0;background:#141C2A;color:var(--ink);
@@ -28,30 +28,27 @@ body{margin:0;background:#141C2A;color:var(--ink);
   font-family:ui-monospace,Menlo,Consolas,monospace}
 h1{color:#F2F5FA;font-size:27px;margin:6px 0 8px;line-height:1.15}
 .sub{color:#A9B7C9;font-size:15px;margin:0 0 16px}
-.rule{background:#1E2940;border-left:4px solid var(--hist);border-radius:0 12px 12px 0;
-  padding:11px 14px;color:#C6D2E2;font-size:14.5px;margin:0 0 18px}
+.rule{background:#1E2940;border-left:4px solid var(--mast);border-radius:0 12px 12px 0;
+  padding:11px 14px;color:#C6D2E2;font-size:14.5px;margin:0 0 14px}
+.rule b{color:#E7DFF6}
+.masttag{display:inline-block;font:800 11px ui-monospace,Menlo,Consolas,monospace;
+  letter-spacing:1.5px;background:#5F5190;color:#F1ECFA;border-radius:999px;
+  padding:3px 10px;margin-bottom:4px}
 
 .qbtn{display:block;width:100%;text-align:left;background:var(--card);border:1.5px solid var(--line);
-  border-left:6px solid var(--c,var(--hist));border-radius:15px;padding:13px 15px;margin-bottom:10px;
+  border-left:6px solid var(--c,var(--mast));border-radius:15px;padding:13px 15px;margin-bottom:10px;
   cursor:pointer;font:inherit;color:var(--ink)}
+.qbtn[disabled]{opacity:.55;cursor:default}
 .qbtn .tag{display:block;font-size:11.5px;letter-spacing:1.3px;text-transform:uppercase;
   color:var(--soft);font-family:ui-monospace,Menlo,Consolas,monospace}
 .qbtn h3{margin:3px 0 3px;font-size:17px}
 .qbtn p{margin:0;font-size:13.5px;color:var(--soft)}
-.qbtn .go{display:block;margin-top:7px;font-size:13px;font-weight:700;color:var(--hist)}
+.qbtn .go{display:block;margin-top:7px;font-size:13px;font-weight:700;color:var(--mast)}
 .badge{display:inline-block;margin-top:7px;font-size:11.5px;font-weight:800;letter-spacing:.6px;
-  background:#F7EFE3;color:#8A5E24;border-radius:999px;padding:3px 9px}
+  background:#EFEAF7;color:#5F5190;border-radius:999px;padding:3px 9px}
 .badge.open{background:#FBECEA;color:#9A3B30}
+.badge.ok{background:#E8F5E6;color:#2F6B33}
 footer{color:#7E8DA2;font-size:13px;text-align:center;margin-top:18px}
-
-.sheet{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:4px 14px;margin-bottom:10px}
-.srow{border-top:1px solid var(--line);padding:11px 0}
-.srow:first-child{border-top:none}
-.srow b{display:block;font-size:16px}
-.srow .c{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.5px;
-  background:#EFEAF7;color:#5F5190;border-radius:999px;padding:2px 8px;margin:4px 0}
-.srow p{margin:3px 0 0;font-size:14px;color:var(--soft);line-height:1.5}
-.srow .pg{font-size:12px;color:var(--hist);font-weight:700}
 
 .dots{display:flex;gap:3px;margin-bottom:14px;flex-wrap:wrap}
 .dot{height:5px;flex:1 1 10px;border-radius:3px;background:#2C3A54}
@@ -62,7 +59,17 @@ footer{color:#7E8DA2;font-size:13px;text-align:center;margin-top:18px}
 .qn{font-size:11.5px;letter-spacing:1.3px;text-transform:uppercase;color:var(--soft);
   font-family:ui-monospace,Menlo,Consolas,monospace}
 .qn.b{background:#EFEAF7;color:#5F5190;border-radius:999px;padding:2px 8px;font-weight:800}
-.q{font-size:18.5px;line-height:1.45;margin:0 0 14px}
+.q{font-size:18.5px;line-height:1.45;margin:0 0 6px}
+
+/* The ten-second hold. The point of it is that the question gets read before
+   the hand moves, so the countdown is the loudest thing on the card until it
+   runs out and then it gets out of the way. */
+.wait{display:flex;align-items:center;gap:9px;margin:0 0 12px;font:800 13px
+  ui-monospace,Menlo,Consolas,monospace;letter-spacing:.06em;color:#8A5E24;
+  background:#FBF3E4;border-left:4px solid var(--amber);border-radius:0 11px 11px 0;
+  padding:9px 12px}
+.wait.open{color:#2F6B33;background:#E8F5E6;border-left-color:var(--lime)}
+.wait .num{font-size:20px;line-height:1}
 
 .opt{display:flex;align-items:flex-start;gap:10px;width:100%;text-align:left;background:#FFF;
   border:1.5px solid var(--line);border-radius:13px;padding:11px 13px;margin-bottom:8px;
@@ -74,22 +81,20 @@ footer{color:#7E8DA2;font-size:13px;text-align:center;margin-top:18px}
 .opt.bad{border-color:var(--red);background:#FBECEA}
 .opt.bad .k{background:var(--red);color:#FFF}
 .opt[disabled]{cursor:default}
+.opt[disabled]:not(.good):not(.bad){opacity:.62}
 
 .act{display:flex;flex-direction:column;gap:9px;margin-top:13px}
 .btn{width:100%;border:none;border-radius:14px;padding:14px;font:800 15.5px inherit;cursor:pointer}
 .btn.p{background:var(--hist);color:#FFF}
 .btn.g{background:var(--lime);color:#FFF}
 .btn.o{background:#FFF;color:var(--ink);border:1.5px solid var(--line)}
-.btn.v{background:#5F5190;color:#FFF}
+.btn.v{background:var(--mast);color:#FFF}
+.btn[disabled]{opacity:.5;cursor:default}
 
 .fb{border-radius:13px;padding:11px 13px;margin-top:12px;font-size:14.5px;line-height:1.45}
 .fb strong{display:block;margin-bottom:3px}
 .fb.yes{background:#E8F5E6;color:#2F6B33;border-left:4px solid var(--lime)}
 .fb.no{background:#FBECEA;color:#9A3B30;border-left:4px solid var(--red)}
-.hintbox{background:#FBF3E4;border-left:4px solid var(--amber);border-radius:0 13px 13px 0;
-  padding:11px 13px;margin-top:9px;font-size:14.5px;line-height:1.5;color:#6E5424}
-.pg{display:inline-block;margin-top:6px;font:800 12.5px ui-monospace,Menlo,Consolas,monospace;
-  letter-spacing:.4px;color:#8A5E24;background:#F3E6D0;border-radius:999px;padding:3px 10px}
 
 .score{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:20px 16px;text-align:center}
 .ring{font-size:52px;font-weight:800;line-height:1}
@@ -97,28 +102,62 @@ footer{color:#7E8DA2;font-size:13px;text-align:center;margin-top:18px}
 .outof{color:var(--soft);font-size:15px;margin-top:6px}
 .review{background:#F3F0E7;border-radius:13px;padding:12px 14px;margin-top:14px;text-align:left;font-size:14.5px}
 .review b{display:block;margin-bottom:7px}
-.mrow{border-top:1px solid #E2DED3;padding:8px 0}
-.mrow:first-of-type{border-top:none}
-.mrow .w{font-weight:700}
-.mrow .r{color:var(--soft);font-size:13.5px}
-.mrow .picked{display:block;margin-top:4px;font-size:13.5px;color:#9A3B30}
 
-/* The study pass over the misses. Not a test: the question, the answer that
-   was right, why it was right, and the notes for the page it came off, all on
-   one card he can sit and read. */
-.rev{background:var(--card);border:1.5px solid var(--line);border-left:6px solid var(--red);
-  border-radius:16px;padding:14px 15px;margin-bottom:12px}
-.rev .qn{margin-bottom:5px;display:block}
-.rev h3{margin:0 0 9px;font-size:17px;line-height:1.4}
-.rev .ans{background:#E8F5E6;border-left:4px solid var(--lime);border-radius:0 11px 11px 0;
-  padding:9px 12px;font-size:15px;font-weight:700;color:#2F6B33}
-.rev .ans small{display:block;font-weight:400;font-size:13.5px;color:#3F6B45;margin-top:4px}
-.rev .youpicked{background:#FBECEA;border-left:4px solid var(--red);border-radius:0 11px 11px 0;
-  padding:9px 12px;font-size:14px;color:#9A3B30;margin-bottom:9px}
-.rev .facts{margin:10px 0 0;padding:10px 12px;background:#F3F0E7;border-radius:11px;
-  font-size:13.5px;color:var(--soft);line-height:1.55}
-.rev .facts b{display:block;color:var(--ink);margin-bottom:4px;font-size:13px;
-  letter-spacing:1.2px;text-transform:uppercase;font-family:ui-monospace,Menlo,Consolas,monospace}
+/* The reread gate. Two minutes with the book, and nothing to tap until they
+   are up -- that is the whole of it, so the page says one thing and counts. */
+.gate{background:var(--card);border:1.5px solid var(--line);border-left:6px solid var(--amber);
+  border-radius:18px;padding:22px 18px;text-align:center}
+.gate h2{margin:0 0 6px;font-size:22px;line-height:1.25}
+.gate p{margin:0 0 4px;color:var(--soft);font-size:14.5px}
+.gate .pgbig{display:inline-block;margin:10px 0 4px;font:800 15px ui-monospace,Menlo,Consolas,monospace;
+  letter-spacing:.06em;color:#8A5E24;background:#F3E6D0;border-radius:999px;padding:5px 14px}
+.gate .clock{font:800 46px ui-monospace,Menlo,Consolas,monospace;line-height:1.1;margin:12px 0 2px}
+.gate .clock.done{color:#2F6B33}
+.gate small{display:block;color:var(--soft);font-size:13px;margin-top:2px}
+
+/* Stop and Think. Three boxes he writes in, nobody marks them, and the page
+   says so where he can read it. */
+.cpcard{background:var(--card);border:1.5px solid var(--line);border-left:6px solid var(--sky);
+  border-radius:16px;padding:15px 16px;margin-bottom:12px}
+.cpcard.done{border-left-color:var(--lime)}
+.cpcard .tag{display:block;font-size:11.5px;letter-spacing:1.3px;text-transform:uppercase;
+  color:var(--soft);font-family:ui-monospace,Menlo,Consolas,monospace;margin-bottom:6px}
+.cpcard h3{margin:0 0 12px;font-size:17px}
+.cpq{margin:0 0 14px}
+.cpq label{display:block;font-size:15.5px;font-weight:700;margin-bottom:3px}
+.cpq .chint{display:block;color:var(--soft);font-size:13px;margin-bottom:6px}
+.cpq textarea{width:100%;min-height:68px;border:1.5px solid var(--line);border-radius:12px;
+  padding:10px 12px;font:inherit;font-size:15.5px;color:var(--ink);background:#FFF;resize:vertical}
+.cpq .said{margin:0;font-size:15px;line-height:1.5;background:#F3F0E7;border-radius:11px;padding:9px 12px}
+.cpnote{font-size:13.5px;color:var(--soft);line-height:1.5;margin:0 0 12px}
+.cpwarn{background:#FBF3E4;border-left:4px solid var(--amber);border-radius:0 12px 12px 0;
+  padding:10px 12px;font-size:14px;color:#6E5424;margin-top:10px}
+
+/* The parent's side. A plain table of what happened, and a four-digit lock in
+   front of it -- a speed bump against a ten-year-old, and nothing more. */
+.plock{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:18px 16px}
+.plock h3{margin:0 0 6px;font-size:18px}
+.plock p{margin:0 0 12px;color:var(--soft);font-size:14px}
+.plock input{width:100%;border:1.5px solid var(--line);border-radius:12px;padding:12px;
+  font:800 22px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.5em;text-align:center;
+  color:var(--ink);background:#FFF}
+.plock .no{color:#9A3B30;font-size:14px;font-weight:700;margin-top:9px}
+.att{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:4px 14px;margin-bottom:10px}
+.arow{border-top:1px solid var(--line);padding:12px 0}
+.arow:first-child{border-top:none}
+.arow .h{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap}
+.arow .h b{font-size:17px}
+.arow .c{display:inline-block;font-size:11.5px;font-weight:800;letter-spacing:.5px;
+  background:#EFEAF7;color:#5F5190;border-radius:999px;padding:2px 8px}
+.arow .c.pass{background:#E8F5E6;color:#2F6B33}
+.arow .c.fail{background:#FBECEA;color:#9A3B30}
+.arow .c.fast{background:#FBF3E4;color:#8A5E24}
+.arow p{margin:5px 0 0;font-size:14px;color:var(--soft);line-height:1.5}
+.arow .stk{margin:7px 0 0;padding:9px 12px;background:#F3F0E7;border-radius:11px;font-size:14px;
+  color:var(--ink);line-height:1.5}
+.arow .stk b{display:block;font:800 11px ui-monospace,Menlo,Consolas,monospace;
+  letter-spacing:1.2px;text-transform:uppercase;color:var(--soft);margin:6px 0 2px}
+.arow .stk b:first-child{margin-top:0}
 </style>
 <!-- MC-THEME-CSS: generated by build_theme.py, do not hand-edit -->
 <style>
@@ -1618,34 +1657,17 @@ window.__MC_SFX__={"tool": "data:audio/mpeg;base64,//OAxAAAAAAAAAAAAFhpbmcAAAAPA
   <p class="sub" id="subline"></p>
   <div class="rule" id="ruleline"></div>
   <div id="quizzes"></div>
-  <button class="qbtn" id="studybtn" style="--c:#5AA9DB">
-    <span class="tag">If you get stuck</span>
-    <h3>What is on each page</h3>
-    <p id="studyblurb"></p>
-    <span class="go">Open the page notes &rsaquo;</span>
-  </button>
   <footer id="foot"></footer>
 </div>
 
-<div id="study" class="wrap hide">
+<div id="cp" class="wrap hide">
   <div class="pagehead">
-    <button class="back" id="sback" aria-label="Back">
+    <button class="back" id="cpback" aria-label="Back">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
     </button>
-    <div class="t"><strong>Page notes</strong><span id="studyrange"></span></div>
+    <div class="t"><strong>Stop and Think</strong><span id="cpcount"></span></div>
   </div>
-  <div id="sheet"></div>
-</div>
-
-<div id="review" class="wrap hide">
-  <div class="pagehead">
-    <button class="back" id="rback" aria-label="Back">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
-    </button>
-    <div class="t"><strong>The ones you missed</strong><span id="revcount"></span></div>
-  </div>
-  <div id="revlist"></div>
-  <div class="act" id="revact"></div>
+  <div id="cplist"></div>
 </div>
 
 <div id="play" class="wrap hide">
@@ -1659,824 +1681,1371 @@ window.__MC_SFX__={"tool": "data:audio/mpeg;base64,//OAxAAAAAAAAAAAAFhpbmcAAAAPA
   <div class="card" id="card"></div>
 </div>
 
-<div id="done" class="wrap hide">
+<div id="score" class="wrap hide">
   <a class="hublink" href="../../index.html">&lsaquo; All subjects</a>
   <div class="score" id="scorebox" style="margin-top:16px"></div>
 </div>
 
+<div id="gate" class="wrap hide">
+  <div class="pagehead">
+    <div class="t"><strong>Back to the book</strong><span id="gatecount"></span></div>
+  </div>
+  <div class="gate" id="gatebox"></div>
+</div>
+
+<div id="reward" class="wrap hide">
+  <a class="hublink" href="../../index.html">&lsaquo; All subjects</a>
+  <div class="score" id="rewardbox" style="margin-top:16px"></div>
+</div>
+
+<div id="parent" class="wrap hide">
+  <div class="pagehead">
+    <button class="back" id="pback" aria-label="Back">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+    </button>
+    <div class="t"><strong>Attempts</strong><span id="pcount"></span></div>
+  </div>
+  <div id="pbody"></div>
+</div>
+
 <script>
 const DATA = {
- "title": "Don Quixote, pages 151–158",
+ "id": "dq-151-158",
+ "book": "Don Quixote (Core Classics, abridged)",
+ "pages": "151-158",
+ "title": "The Boar-Hunt and Merlin's Price",
+ "h1": "Don Quixote, pages 151–158",
+ "mode": "mastery",
+ "note": "Printed book page numbers. Page 158 ends mid-speech; Sancho's final answer is on page 159 (not part of this section).",
+ "sub": "Three Stop and Think cards, then ten questions. Eight right passes it — and every one you miss sends you back to the book before it is asked again.",
  "blurb": "A boar-hunt that leaves Sancho hanging in a tree, a procession of enchanters out of the dark woods, and a price set on Dulcinea's freedom that Sancho flatly refuses to pay.",
- "sub": "Twelve questions on tonight's reading, about five minutes. Just the story: what happened, and who it happened to.",
  "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
- "note": "The questions follow the book, page by page, so you study them in the order you read them. The four answers are shuffled every time. Get one wrong and a hint names the page — and at the end you can go back over just the ones you missed, then retake those asked another way.",
- "from": "dq_pages_151_158.json",
- "items": [
+ "pinSalt": "dqm:dq-151-158",
+ "pinHash": "109d083028427095",
+ "rules": {
+  "questionsPerAttempt": 10,
+  "passScore": 8,
+  "answerDelaySeconds": 10,
+  "rereadSeconds": 120,
+  "maxFailedAttemptsBeforeParent": 2
+ },
+ "ideas": [
   {
+   "id": "show",
    "page": 151,
-   "q": "The Duke's household spent five or six days getting ready, and then a large party rode out into the mountains. What were the events to start with?",
-   "opts": [
-    "A boar-hunt, begun with a great deal of shouting and blowing of horns.",
-    "A tournament, with the knight jousting against the best of the Duke's men.",
-    "A falconry display, with hawks flown at herons along the riverbank.",
-    "A mock battle fought on foot between two parties of the Duke's servants."
-   ],
-   "a": 0,
-   "hint": "The whole outing was staged as a sort of theatrical performance about the cave of Montesinos, but it did not open with the acting.",
-   "why": "Events were to start with a boar-hunt, and the sport was begun with a tremendous amount of shouting and blowing of horns. Before long a huge boar was flushed from his cover.",
-   "b": {
-    "q": "Five or six days of preparation went into the Duke's entertainment, and then the whole party rode up into the mountains. What filled the first part of the day?",
-    "opts": [
-     "Reading aloud from the knight's own account of the cave.",
-     "A tilting match held in the courtyard before the party set out.",
-     "Hunting a boar, with horns blowing and the hunters shouting.",
-     "A feast under a tent, which came first and the sport afterwards."
-    ],
-    "a": 2,
-    "hint": "The whole outing was dressed up as a performance about the cave of Montesinos, but the acting came later in the day.",
-    "why": "Events were to start with a boar-hunt, and the sport was begun with a tremendous amount of shouting and blowing of horns. Before long a huge boar was flushed from his cover."
-   }
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Why did the Duke and Duchess plan the big event in the mountains?",
+     "answer": "To put on a show based on Don Quixote's adventure in the cave of Montesinos",
+     "wrong": [
+      "To catch a real dragon",
+      "To celebrate Sancho becoming a governor",
+      "To search for Dulcinea's lost castle"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Don Quixote thinks the Devil, Merlin, and Dulcinea really appear in the forest. What are they really?",
+     "answer": "Part of a show the Duke and Duchess planned",
+     "wrong": [
+      "Real enchanters from his books",
+      "Ghosts that live in the mountains",
+      "Soldiers sent by the king"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: The magic in the forest was a real spell cast by enchanters.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How long did the Duke and Duchess spend getting their \"performance\" ready?",
+     "answer": "Five or six days",
+     "wrong": [
+      "One afternoon",
+      "Two months",
+      "A whole year"
+     ]
+    }
+   ]
   },
   {
+   "id": "tree",
    "page": 152,
-   "q": "Sancho's answer to a charging boar was to run for a tree. What went wrong on the way up?",
-   "opts": [
-    "A branch snapped under him and dropped him almost at the boar's feet.",
-    "He slipped, and his clothes caught on a stump, leaving him hanging there.",
-    "He climbed the wrong tree entirely and found the Duke's hounds waiting below.",
-    "He got up safely but could not be coaxed down again until nightfall."
-   ],
-   "a": 1,
-   "hint": "He did not reach the ground, and he did not reach safety either. What saved him was also what trapped him.",
-   "why": "Sancho slipped as he was going up and would have fallen, had his clothing not caught on a jagged stump of a lower branch. There he hung suspended and unable to get down without help, his clothes gradually stretching from the strain.",
-   "b": {
-    "q": "Sancho ran for a tree when the boar came at him, and he did not get to the top of it. What held him where he was?",
-    "opts": [
-     "A jagged stump of a lower branch, which his clothing caught on.",
-     "A hunter's net that had been strung between the trees for the boar.",
-     "The Duke's long spear, which he grabbed at and could not hold.",
-     "Nothing: he reached a high branch and refused to climb back down."
-    ],
-    "a": 0,
-    "hint": "He never reached the ground and he never reached safety either. What saved him from falling is what trapped him, and his clothes slowly stretched under the strain.",
-    "why": "Sancho slipped on the way up and would have fallen, but his clothing caught on a jagged stump of a lower branch. He hung there suspended, unable to get down without help, his clothes gradually stretching from the strain."
-   }
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What happened to Sancho when the huge boar came near?",
+     "answer": "He climbed a tree, slipped, and got stuck hanging by his clothes",
+     "wrong": [
+      "He killed the boar with a spear",
+      "He rode away on his donkey",
+      "He hid behind Don Quixote's shield"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "While the Duke attacked the boar with a long spear, what did Sancho do?",
+     "answer": "Ran and climbed a tree",
+     "wrong": [
+      "Drew his sword",
+      "Blew a hunting horn",
+      "Held back the dogs"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Sancho bravely helped kill the boar.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Who finally killed the boar?",
+     "answer": "The hunters, with their spears",
+     "wrong": [
+      "Sancho",
+      "Don Quixote, with his sword",
+      "The Duchess"
+     ]
+    }
+   ]
   },
   {
-   "page": 152,
-   "q": "Sancho roared for help as he drooped lower and lower toward the boar's reach. What actually became of the boar?",
-   "opts": [
-    "It escaped into the thickest part of the woods and was not found again.",
-    "The Duke wounded it and Don Quixote finished it off with his sword.",
-    "It charged the tree, and servants had to drive it off.",
-    "It was speared and killed by the hunters, and never came near him."
-   ],
-   "a": 3,
-   "hint": "All that drooping was for nothing. Afterward the carcass was carried off on a mule to a tent pitched for a banquet.",
-   "why": "While Sancho struggled and yelled, the hunters speared the boar and killed him — it never did run near the tree. The carcass was carried on a mule to a large tent pitched for a banquet, and the party passed the day in gaiety and conversation.",
-   "b": {
-    "q": "While Sancho hung there yelling for help, what was happening to the boar he was so frightened of?",
-    "opts": [
-     "It turned and gored one of the Duke's dogs before it could get away.",
-     "The hunters speared it and killed it, well away from his tree.",
-     "It stood under him until the Duchess called the hunters over.",
-     "It swam the river and the party gave up the chase at the bank."
-    ],
-    "a": 1,
-    "hint": "All that drooping was for nothing. Afterwards the carcass went off on a mule to a tent pitched for a banquet.",
-    "why": "While Sancho struggled and yelled, the hunters speared the boar and killed him — it never did run near the tree. The carcass was carried on a mule to a large tent pitched for a banquet, and the party passed the day in gaiety and conversation."
-   }
-  },
-  {
+   "id": "devil",
    "page": 153,
-   "q": "After sunset the woods lit up as if by magic, and a mounted figure rode out of the trees blowing an enormous horn. When the Duke called out to ask who it was, what did it answer?",
-   "opts": [
-    "A herald of the Duke's, sent ahead to announce the evening's banquet.",
-    "The ghost of Montesinos, come to answer for what he showed in the cave.",
-    "The Devil, and it was looking for Don Quixote de la Mancha himself.",
-    "An enchanter in Merlin's service, sent to carry the knight away."
-   ],
-   "a": 2,
-   "hint": "It also explained the other shadows in the trees: six companies of magicians, with somebody in the middle of them.",
-   "why": "The figure replied that it was the Devil and was seeking Don Quixote de la Mancha. It said the shadows in the trees were six companies of magicians escorting Dulcinea del Toboso, who came under the protection of the brave French knight Montesino to tell her knight how she might be freed from her enchantment.",
-   "b": {
-    "q": "A rider came out of the lit-up woods blowing a huge horn. The Duke called out to ask who it was and what it wanted there. What was its reply?",
-    "opts": [
-     "That it was a messenger from the enchanter who holds Dulcinea.",
-     "That it was Montesinos, the brave French knight, in person.",
-     "That it would say nothing until the Knight of the Lions spoke first.",
-     "That it was the Devil, and that it had come to find Don Quixote."
-    ],
-    "a": 3,
-    "hint": "It went on to explain the other shadows among the trees: six companies of magicians, with somebody in the middle of them.",
-    "why": "The figure replied that it was the Devil and was seeking Don Quixote de la Mancha. It said the shadows in the trees were six companies of magicians escorting Dulcinea del Toboso, who came under the protection of the brave French knight Montesino to tell her knight how she might be freed from her enchantment."
-   }
+   "versions": [
+    {
+     "type": "mc",
+     "q": "After sunset, a figure in a demon costume rides out of the woods. Who does it say it is looking for?",
+     "answer": "Don Quixote de la Mancha",
+     "wrong": [
+      "Sancho Panza",
+      "The Duke",
+      "Merlin the Magician"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What message does the \"Devil\" bring?",
+     "answer": "Magicians are bringing Dulcinea, and Montesinos will tell how she can be freed from her enchantment",
+     "wrong": [
+      "The castle is under attack",
+      "Sancho has been made a governor",
+      "The boar hunt must stop at once"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Who said, \"I am the Devil, and I am seeking Don Quixote de la Mancha\"?",
+     "answer": "A figure dressed as a demon",
+     "wrong": [
+      "The Duke",
+      "Sancho",
+      "The Duchess"
+     ]
+    }
+   ]
   },
   {
+   "id": "calm",
    "page": 154,
-   "q": "Don Quixote stepped calmly forward and announced that he was the man being looked for. What did the demon tell him to do?",
-   "opts": [
-    "Wait there until Montesinos arrived, bringing Lady Dulcinea with him.",
-    "Follow the wagons into the woods until Montesinos could be found.",
-    "Kneel, because Lady Dulcinea was already within sight of the clearing.",
-    "Ride out alone to meet the six companies of magicians in the trees."
-   ],
-   "a": 0,
-   "hint": "The demon apologized for not recognizing him and called him by a title he had earned earlier in the book. Then he gave him an order from Montesinos.",
-   "why": "The demon said he had not recognized him, addressed him as Knight of the Lions, and said he was commanded by the valiant Montesinos to tell him to wait there until Montesinos arrives with Lady Dulcinea. Don Quixote told the Duke he would wait and hold that ground even if all hell attacked him.",
-   "b": {
-    "q": "The demon apologised for not knowing the knight and called him the Knight of the Lions. What order did it bring him from Montesinos?",
-    "opts": [
-     "To ride into the trees and count the six companies of magicians himself.",
-     "To put up his shield and draw, because hell itself was coming.",
-     "To stay where he stood until Montesinos came with Lady Dulcinea.",
-     "To go on ahead to the carriage and kneel at the lady's feet."
-    ],
-    "a": 2,
-    "hint": "The demon said sorry for not recognizing him, gave him a title he had earned earlier in the book, and then passed on an order from the valiant Montesinos.",
-    "why": "The demon said he had not recognized him, addressed him as Knight of the Lions, and said he was commanded by the valiant Montesinos to tell him to wait there until Montesinos arrives with Lady Dulcinea. Don Quixote told the Duke he would hold that ground even if all hell attacked him."
-   }
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How does Don Quixote react when the \"Devil\" appears?",
+     "answer": "He steps forward calmly and tells the Devil who he is",
+     "wrong": [
+      "He runs and climbs a tree",
+      "He faints from fear",
+      "He rides back to the castle"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Don Quixote says, \"I shall wait and hold this ground, even if all hell attacks me.\" What does this show about him?",
+     "answer": "He is brave, and he believes the magic is real",
+     "wrong": [
+      "He is scared and wants to leave",
+      "He is tired and wants to sleep",
+      "He wants Sancho to fight instead"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Quixote was afraid of the Devil and refused to stay.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
   },
   {
+   "id": "merlin",
    "page": 155,
-   "q": "Three wagons of enchanters went by, and then a stately carriage drawn by six pale mules. A veiled figure sat at the feet of a beautiful woman, and it stood up and cast off its veil. Who did it say it was?",
-   "opts": [
-    "Arcalaus the enchanter, the mortal enemy of Amadis of Gaul.",
-    "Merlin the Magician, who then recited verses about the spell.",
-    "The wise man Lirgandeo, who had ridden in the first of the wagons.",
-    "Montesinos himself, arriving at last as the demon had promised."
-   ],
-   "a": 1,
-   "hint": "What was under the veil was a horrible image of death. The other three names had already been called out from the wagons.",
-   "why": "The figure threw open his robe and cast off his veil, revealing a horrible image of death, and proclaimed itself to be Merlin the Magician. Lirgandeo, Alguife and Arcalaus had each announced themselves from the wagons before the carriage came.",
-   "b": {
-    "q": "Three wagons of enchanters had already named themselves. Then a carriage came by, drawn by six pale mules, and the veiled figure at the lady's feet stood up and threw off its robe. What was underneath, and who was it?",
-    "opts": [
-     "The wise man Alguife, friend of Urganda the Unknown.",
-     "A face none of them knew, which would not give any name at all.",
-     "Arcalaus the enchanter, the mortal enemy of Amadis of Gaul and all his kind.",
-     "A horrible image of death, which called itself Merlin the Magician."
-    ],
-    "a": 3,
-    "hint": "The three names from the wagons had all been called out before the carriage arrived, and what the veil was hiding was not a face.",
-    "why": "The figure threw open his robe and cast off his veil, revealing a horrible image of death, and proclaimed itself to be Merlin the Magician. Lirgandeo, Alguife and Arcalaus had each announced themselves from the wagons before the carriage came."
-   }
+   "versions": [
+    {
+     "type": "mc",
+     "q": "The veiled figure throws off his robe and shows an image of death. Who does he say he is?",
+     "answer": "Merlin the Magician",
+     "wrong": [
+      "Arcalaus the enchanter",
+      "The wise man Lirgandeo",
+      "Montesinos"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Who rides in the stately carriage pulled by six pale mules?",
+     "answer": "A beautiful woman, and a veiled figure who turns out to be Merlin",
+     "wrong": [
+      "The Duke and Duchess",
+      "Sancho and his donkey",
+      "The hunters and the boar"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Which of these was NOT one of the figures who arrived in the wagons?",
+     "answer": "The Knight of the Mirrors",
+     "wrong": [
+      "Lirgandeo",
+      "Alguife",
+      "Arcalaus the enchanter"
+     ]
+    }
+   ]
   },
   {
+   "id": "price",
    "page": 155,
-   "q": "Merlin recited verses telling Don Quixote how the spell on Lady Dulcinea could be broken. What did the remedy turn out to be?",
-   "opts": [
-    "That the knight keep watch over his armor for three nights running.",
-    "That Dulcinea be carried to the cave of Montesinos before sunrise.",
-    "A year of penance done by Don Quixote in the mountains.",
-    "Three thousand three hundred lashes, laid on Sancho's bare flesh."
-   ],
-   "a": 3,
-   "hint": "The remedy did not ask anything of the knight at all. It asked a great deal of somebody standing nearby.",
-   "why": "The solution Merlin recited was to whip Sancho's bare flesh with three thousand three hundred lashes, struck with force.",
-   "b": {
-    "q": "Merlin's verses named the one thing that would lift the spell from Lady Dulcinea. What was being asked for, and of whom?",
-    "opts": [
-     "Sancho's bare flesh, whipped three thousand three hundred times.",
-     "That the knight spend a year in the mountains doing penance for her.",
-     "That Sancho hand over the island the Duke had promised him.",
-     "That Don Quixote whip himself once for every year she had been held."
-    ],
-    "a": 0,
-    "hint": "The remedy asked nothing of Don Quixote at all. It asked a great deal of his squire, and the verses named a number with three thousand in it.",
-    "why": "The solution Merlin recited in his verses was to whip Sancho's bare flesh with three thousand three hundred lashes, struck with force."
-   }
+   "versions": [
+    {
+     "type": "mc",
+     "q": "According to Merlin, how can the spell on Dulcinea be broken?",
+     "answer": "Sancho must receive 3,300 lashes",
+     "wrong": [
+      "Don Quixote must defeat 100 knights",
+      "Sancho must find a magic balsam",
+      "Don Quixote must fight the boar alone"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How many lashes does Merlin say are needed to free Dulcinea?",
+     "answer": "3,300",
+     "wrong": [
+      "33",
+      "300",
+      "6,600"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Whose skin does Merlin say must be whipped to break Dulcinea's spell?",
+     "answer": "Sancho's",
+     "wrong": [
+      "Don Quixote's",
+      "The Duke's",
+      "Dulcinea's"
+     ]
+    }
+   ]
   },
   {
+   "id": "refuse",
    "page": 157,
-   "q": "Sancho refused the lashes flatly, saying the Devil could fly away with the whole idea. How did his master answer him?",
-   "opts": [
-    "He threatened to tie him to a tree and give him double the number.",
-    "He said nothing, and let Merlin argue the point with his squire.",
-    "He offered Sancho the island at once if he would only agree to it.",
-    "He begged him, reminding Sancho of every kindness he had done him."
-   ],
-   "a": 0,
-   "hint": "He called his squire an ungrateful, garlic-stinking wretch first. The number he named was six thousand six hundred.",
-   "why": "Don Quixote thundered at him as an ungrateful, garlic-stinking wretch and threatened to tie him to a tree as naked as the hour he was born and give him six thousand six hundred lashes — double what Merlin had asked.",
-   "b": {
-    "q": "Sancho said the Devil could fly away with the whole business. What did Don Quixote do about that?",
-    "opts": [
-     "He reminded his squire of every kindness he had ever done him.",
-     "He called him names and threatened to double Merlin's number.",
-     "He left it to Merlin and said nothing in his own defence.",
-     "He offered to take half of the lashes on his own back instead."
-    ],
-    "a": 1,
-    "hint": "He began with “ungrateful, garlic-stinking wretch”, and the number he named was six thousand six hundred.",
-    "why": "Don Quixote thundered at him as an ungrateful, garlic-stinking wretch and threatened to tie him to a tree as naked as the hour he was born and give him six thousand six hundred lashes — double what Merlin had asked."
-   }
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How does Sancho react to Merlin's plan?",
+     "answer": "He refuses and asks what his skin has to do with Dulcinea",
+     "wrong": [
+      "He agrees right away",
+      "He laughs and says it is only a game",
+      "He runs off to find a doctor"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Who said, \"What has my flesh got to do with her ladyship?\"",
+     "answer": "Sancho",
+     "wrong": [
+      "Don Quixote",
+      "Merlin",
+      "The Duchess"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Sancho says the lashes should be Don Quixote's job, not his. Why?",
+     "answer": "Don Quixote calls Dulcinea his life and soul",
+     "wrong": [
+      "Don Quixote is younger and stronger",
+      "Don Quixote is the Duke's best friend",
+      "Don Quixote is wearing armor"
+     ]
+    }
+   ]
   },
   {
+   "id": "threat",
    "page": 157,
-   "q": "Merlin interrupted the quarrel between master and squire to add a condition. What did he say about the lashes?",
-   "opts": [
-    "They had to be given all at once, before the night was over.",
-    "They had to be accepted freely, or the method would not work.",
-    "They had to be given by Don Quixote's hand and nobody else's.",
-    "They had to be counted aloud by Merlin himself as they fell."
-   ],
-   "a": 1,
-   "hint": "His condition undercut the threat that had just been made. He also said there was no time fixed for finishing them.",
-   "why": "Merlin interrupted that the lashes must be accepted freely or the method will not work. He added that there is no time fixed for their completion, and that Sancho may give half the lashes to himself with his own hand.",
-   "b": {
-    "q": "Merlin broke into the row between the knight and his squire with a condition of his own. What was it?",
-    "opts": [
-     "That Don Quixote's hand, and no other, was to lay them on.",
-     "That the whole three thousand three hundred of them fall before daybreak.",
-     "That Merlin himself would stand by and count them aloud.",
-     "That Sancho take them of his own free will, or nothing would work."
-    ],
-    "a": 3,
-    "hint": "His condition pulled the ground out from under the threat that had just been made. He also said no time was fixed for finishing them, and that Sancho could use his own hand for half.",
-    "why": "Merlin interrupted that the lashes must be accepted freely or the method will not work. He added that there is no time fixed for their completion, and that Sancho may give half the lashes to himself with his own hand."
-   }
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How does Don Quixote respond when Sancho refuses?",
+     "answer": "He gets furious and threatens to give Sancho 6,600 lashes himself",
+     "wrong": [
+      "He agrees that Sancho is right",
+      "He offers to take the lashes instead",
+      "He pays Sancho to say yes"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Quixote offered to take the lashes himself to save Sancho.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Don Quixote call Sancho when he refuses?",
+     "answer": "An ungrateful, garlic-stinking wretch",
+     "wrong": [
+      "A brave and loyal squire",
+      "A wise governor",
+      "His best friend"
+     ]
+    }
+   ]
   },
   {
+   "id": "rules",
    "page": 157,
-   "q": "Sancho argued that if anybody's flesh had to be stung over this spell, it should not be his. Whose did he say it should be, and why?",
-   "opts": [
-    "Because it was his master who had made the promise to Merlin, not him.",
-    "Because his master had far more flesh to spare than a squire did.",
-    "Because his master calls Dulcinea his life and soul; Sancho does not.",
-    "Because his master was the one who saw Dulcinea down in the cave."
-   ],
-   "a": 2,
-   "hint": "His point was about who actually cares for her. He himself said he did not care two straws.",
-   "why": "Sancho asked why he should be whipped for Lady Dulcinea's sake, and said it is different for his master, who calls her his life and soul. If anybody's flesh has to be stung for her it should be his master's — it will not be his, and that is final.",
-   "b": {
-    "q": "Sancho allowed that somebody's flesh might have to be stung over this spell, but said it would not be his. Who did he nominate, and on what grounds?",
-    "opts": [
-     "His master's, because it is his master who calls her his life and soul.",
-     "The Duke's, because it was the Duke who arranged this whole night's performance.",
-     "Merlin's, because the spell and its cure were both his invention.",
-     "Nobody's, because he did not believe there was a spell on her at all."
-    ],
-    "a": 0,
-    "hint": "His argument was about who actually cares for Lady Dulcinea. He said plainly that it would not be his own flesh, and that that was final.",
-    "why": "Sancho asked why he should be whipped for Lady Dulcinea's sake, and said it is different for his master, who calls her his life and soul. If anybody's flesh has to be stung for her it should be his master's — it will not be his, and that is final."
-   }
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Merlin says the lashes will only work if they are...",
+     "answer": "accepted freely",
+     "wrong": [
+      "finished in one day",
+      "given by Don Quixote",
+      "done in front of the king"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Which is one of Merlin's rules for the lashes?",
+     "answer": "Sancho may give half of them to himself with his own hand",
+     "wrong": [
+      "They must all be done before sunrise",
+      "Only the Duke may give them",
+      "They must be done inside the cave of Montesinos"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Merlin says there is no time limit for finishing the lashes.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
   },
   {
+   "id": "dulcinea",
    "page": 158,
-   "q": "The glittering woman in the carriage removed her veil, showed a face of exceptional beauty, and spoke to Sancho directly. What did she say would happen if he kept refusing?",
-   "opts": [
-    "She would be carried off by the magicians and never seen in Spain again.",
-    "She would come to him every night in his sleep until he gave in to her.",
-    "She would ask the Duke to take back the island he had promised him.",
-    "She would be transformed again, her beauty hidden as a peasant girl's."
-   ],
-   "a": 3,
-   "hint": "She said she could appear as her natural self now, and that it was his objections that would change that.",
-   "why": "She said she can now appear as her natural self, but that because of his objections she shall be transformed again and her beauty concealed beneath the skin of a coarse peasant girl. Being whipped, she said, would raise him from his laziness and gluttony as well as restore her beauty.",
-   "b": {
-    "q": "Dulcinea unveiled a face of great beauty and spoke straight at Sancho. What did she say his refusal would cost her?",
-    "opts": [
-     "The magicians would carry her off and she would never see Spain again.",
-     "She would have to come to him in his sleep every night until he agreed.",
-     "Her own face: she would be changed back into a coarse peasant girl.",
-     "The Duke would be asked to take back the island promised to him."
-    ],
-    "a": 2,
-    "hint": "She said she was able to appear as her natural self at that moment, and that it was his objections that would put an end to it.",
-    "why": "She said she can now appear as her natural self, but that because of his objections she shall be transformed again and her beauty concealed beneath the skin of a coarse peasant girl. Being whipped, she said, would raise him from his laziness and gluttony as well as restore her beauty."
-   }
-  },
-  {
-   "page": 158,
-   "q": "The Duchess asked Sancho what he said now. He said what he had said before — but what was his complaint about the way Dulcinea had asked him?",
-   "opts": [
-    "That she had sent the Devil to fetch him rather than coming herself.",
-    "That she abused him instead of using the sweet words and presents.",
-    "That she had waited until his master was there to shame him with it.",
-    "That she had asked in verse, which he could not follow properly."
-   ],
-   "a": 1,
-   "hint": "He wanted to know where she had learned her manner of asking for a favor. She had just called him names the Devil himself hardly deserves.",
-   "why": "Sancho said he should like to ask where she learned her manner of asking for a favor: she wants his flesh sliced open to please her and at the same time calls him names the Devil hardly deserves. He asked where are the sweet words and presents she should offer to persuade him, and said she only abuses him.",
-   "b": {
-    "q": "Asked by the Duchess what he said now, Sancho stood by his refusal and then complained about the way he had been asked. What was his grievance?",
-    "opts": [
-     "That she had sent a demon to fetch him rather than coming in person.",
-     "That she had made her case in verse, which he could not follow.",
-     "That she had chosen to shame him in front of the Duke's whole party.",
-     "That the asking came with abuse instead of sweet words and presents."
-    ],
-    "a": 3,
-    "hint": "He wanted to know where she had learned her manner of asking a favor, when she had just called him names the Devil himself hardly deserves.",
-    "why": "Sancho said he should like to ask where she learned her manner of asking for a favor: she wants his flesh sliced open to please her and at the same time calls him names the Devil hardly deserves. He asked where are the sweet words and presents she should offer to persuade him, and said she only abuses him."
-   }
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How does the woman playing \"Dulcinea\" try to convince Sancho?",
+     "answer": "She scolds him and calls him rude names",
+     "wrong": [
+      "She gives him gold and presents",
+      "She sings him a song",
+      "She promises him an island"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Sancho complain about after \"Dulcinea\" speaks to him?",
+     "answer": "She only insults him, with no sweet words or presents",
+     "wrong": [
+      "She speaks too quietly to hear",
+      "She looks like a peasant girl",
+      "She took his donkey"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "\"Dulcinea\" says that if Sancho keeps refusing, she will be turned back into a...",
+     "answer": "coarse peasant girl",
+     "wrong": [
+      "wild boar",
+      "stone statue",
+      "giant"
+     ]
+    }
+   ]
   }
  ],
- "source": {
-  "book": "Don Quixote, Core Classics abridged edition",
-  "author": "Miguel de Cervantes",
-  "note": "A summary of what happens on each printed page of 151-158, read off the Core Classics scan page by page. The book is a scan with no text layer, so this file is the record of that reading and is what every question is checked against. These are notes on the action, not the book's text. This stretch opens Chapter 12, which begins on page 151 and runs on past 158, so the reading breaks off in the middle of Sancho's complaint at the foot of 158. Only one of the eight pages carries no story: 156 is a full-page Dore plate and is marked art. Pages 153 and 154 each carry a half-page plate at the top with story printed underneath, so they are ordinary content pages and are asked about like the rest. Page 152 carries one of the book's own grey-circle glossary notes, on the boar-hunt, and that note is recorded in the glossary for that page.",
-  "chapter": "The Boar-Hunt, a Display of Magic, the Question of Flogging, and Good Advice (the start of it)",
-  "pages": {
-   "151": {
-    "facts": [
-     "Chapter 12 opens here, titled The Boar-Hunt, a Display of Magic, the Question of Flogging, and Good Advice",
-     "It was decided to organize a sort of theatrical performance on the adventure of Don Quixote at the cave of Montesinos",
-     "Five or six days were spent getting ready for it",
-     "Finally a large party set out for the mountains",
-     "Events were to start with a boar-hunt",
-     "The sport was begun with a tremendous amount of shouting and blowing of horns",
-     "Before long a huge boar was flushed from his cover, and the sentence runs on past the foot of the page"
-    ]
-   },
-   "152": {
-    "facts": [
-     "The boar was chased by dogs and hunters in the direction where the Duke, the Duchess and Don Quixote were waiting",
-     "As the great boar came near, the Duke attacked it with a long spear",
-     "Don Quixote raised his shield and drew his sword",
-     "Sancho ran and climbed a tree, but slipped as he was going up",
-     "He would have fallen, had his clothing not caught on a jagged stump of a lower branch",
-     "There he hung suspended and unable to get down without help",
-     "His clothes were gradually stretching from the strain on them, and he roared for help as he continued to droop toward the boar's reach, should it run near him",
-     "The boar never did run near him: while Sancho struggled and yelled, the hunters speared the boar and killed him",
-     "The carcass was carried on a mule to where a large tent had been pitched for a banquet",
-     "The whole party passed the day in gaiety and conversation",
-     "Soon after sunset the surrounding woods were suddenly lit up as if by magic and trumpets blared, alarming all who were not in on the secret",
-     "A mounted figure in the costume of a demon came out of the trees toward the Duke's party, blowing an enormous horn",
-     "Other ghostly figures could be seen moving through the forest"
-    ],
-    "glossary": {
-     "boar-hunt": "the book's own note on this page says wild boars are male pigs about three feet tall and five feet long with large menacing tusks, fierce and dangerous in the wild, and a favorite animal to hunt for sport"
-    }
-   },
-   "153": {
-    "plate": "A half-page engraving at the top of the page shows Sancho caught in the branches with the boar below him, captioned: Sancho continued to droop toward the boar's reach. The story is printed underneath it, so this is a content page and not a full-page plate.",
-    "facts": [
-     "The Duke called out to the mounted figure, asking who it was and what its business was there",
-     "The figure replied that it was the Devil, and that it was seeking Don Quixote de la Mancha",
-     "It said the shadows in the trees were six companies of magicians, escorting Dulcinea del Toboso",
-     "It said Dulcinea came under the protection of the brave French knight Montesino",
-     "It said she was coming to inform her knight how she may be freed from her enchantment"
-    ],
-    "glossary": {
-     "enchantment": "the spell Dulcinea is under, which is the thing the whole night's performance is arranged around"
-    }
-   },
-   "154": {
-    "plate": "A half-page engraving at the top of the page shows a torchlit procession of hooded figures and a skeletal figure with its arm raised, captioned: The figure proclaimed itself to be Merlin the magician. That caption belongs to what happens on page 155; the story printed underneath the picture is the exchange with the demon, so this is a content page and not a full-page plate.",
-    "facts": [
-     "Don Quixote stepped calmly forward and told the figure that if it was the Devil, it should know that Don Quixote de la Mancha stood before it",
-     "The demon exclaimed that he had not recognized him",
-     "The demon addressed him as Knight of the Lions",
-     "He said he was commanded by the valiant Montesinos to tell the knight to wait there until Montesinos arrives with Lady Dulcinea",
-     "He ended by saying may devils have the knight in their keeping",
-     "Don Quixote said to the Duke that he shall wait and hold this ground, even if all hell attacks him"
-    ]
-   },
-   "155": {
-    "facts": [
-     "A large wagon rumbled into view, pulled by four oxen with black blankets over their backs and flaming torches attached to their horns",
-     "It was driven by two extremely ugly figures, also in black",
-     "It carried an old man with a white beard, also dressed in black, who stood up and said he was the wise man Lirgandeo, and then sat back down",
-     "Next came a similar wagon whose occupant said aloud that he was the wise man Alguife, the friend of Urganda the Unknown",
-     "In a third wagon a repulsive figure proclaimed itself Arcalaus the enchanter, mortal enemy of Amadis of Gaul and all his kind",
-     "Then came a stately carriage drawn by six pale mules, each ridden by a figure in white holding a burning torch",
-     "On a throne in the carriage sat a woman of great beauty dressed in colorful, glittering garments",
-     "At her feet sat a male figure in a long robe with a black veil",
-     "As the carriage neared and stopped, that figure stood up, threw open his robe and cast off his veil, revealing a horrible image of death, as some people have tried to depict it",
-     "The figure proclaimed itself to be Merlin the Magician",
-     "Merlin recited verses to tell Don Quixote how to break the spell on Lady Dulcinea",
-     "The solution was to whip Sancho's bare flesh with three thousand three hundred lashes, struck with force"
-    ]
-   },
-   "156": {
-    "art": true,
-    "caption": "\"No,\" said Merlin. \"You must decide on the spot.\"",
-    "facts": [
-     "A full-page engraving of the night scene in the woods: ranks of hooded torchbearers, mounted figures crowded under dark trees, and Merlin standing in the carriage with one arm raised",
-     "The caption is a line Merlin speaks later, on page 159, after Sancho asks for a couple of days to think the lashes over, so it is not even an illustration of anything in tonight's reading"
-    ]
-   },
-   "157": {
-    "facts": [
-     "Sancho yelled, asking whether he was to be flogged in order that Lady Dulcinea is not enchanted, and said the Devil can fly away with that",
-     "He asked what his flesh had got to do with her ladyship",
-     "He said that if there is no other way of freeing her, then she will die under a spell as far as he is concerned",
-     "Don Quixote thundered at him as an ungrateful, garlic-stinking wretch, and asked whether he would not consent to be flogged for this purpose",
-     "Don Quixote threatened to tie him to a tree as naked as the hour he was born and give him six thousand six hundred lashes, which is double the number Merlin named",
-     "He told Sancho to say not a word, scoundrel, or he will tear his very soul out of him",
-     "Merlin interrupted that the lashes must be accepted freely, or the method will not work",
-     "Merlin added that there is no time fixed for the completion of the lashes, and that Sancho may give half the lashes to himself with his own hand",
-     "Sancho shouted that he will not have any lashes, whether from his own hand or anybody else's",
-     "He asked why he should be whipped for Lady Dulcinea's sake, and said it is different for his master, who calls her his life and soul",
-     "He said that if anybody's flesh has to be stung for her it should be his master's, and that it will not be his, and that is final",
-     "The glittering woman in the carriage then stood and removed her veil, revealing a face of exceptional beauty, and addressed Sancho",
-     "She began by calling him a soulless wretch, a crop-eared rascal and a thief, and the sentence runs on past the foot of the page"
-    ],
-    "glossary": {
-     "flogged": "whipped as a punishment, which is what Merlin's remedy asks of Sancho and what Sancho refuses",
-     "scoundrel": "a dishonest, worthless person, which is what Don Quixote calls his squire in the quarrel"
-    }
-   },
-   "158": {
-    "facts": [
-     "Dulcinea finished the sentence begun on page 157: if Sancho had been asked to throw himself from a tower, eat toads and lizards, or kill his wife and children, his squeamishness might be understandable",
-     "She said that to hesitate over three thousand three hundred lashes on his fat carcass, with its gross, filthy hide, is simply amazing, and that all who hear of it in the future will find it incredible",
-     "She told him to look at her with his big goggly eyes, see her tear-washed face, and think of the terrible fate from which he alone can save her",
-     "She said she can now appear as her natural self, but that because of his objections she shall be transformed again and her beauty concealed beneath the skin of a coarse peasant girl",
-     "She said that being whipped on that thick flesh of his will raise him from his laziness and gluttony, as well as restore her to her beauty",
-     "She said that if that is not reason enough, he should look on the unhappiness of his master and have compassion on him",
-     "The Duchess asked Sancho what he said now",
-     "Sancho said what he had said before, that he will not be lashed",
-     "He said he should like to ask Lady Dulcinea where she learned her manner of asking for a favor, since she wants his flesh sliced open to please her and at the same time calls him names the Devil himself hardly deserves",
-     "He asked whether she thinks his skin is made of brass, or that he cares two straws whether she remains under a spell or not",
-     "He asked where are the sweet words and presents she should offer to persuade him, and said she only abuses him",
-     "He said his master is just as bad, threatening him with a double dose of lashes and more names",
-     "He began a further complaint, and the sentence runs on past the foot of the page"
-    ],
-    "glossary": {
-     "squeamishness": "being easily sickened or shocked, which is what Dulcinea says would be understandable over a far worse demand than lashes",
-     "compassion": "pity for somebody else's suffering, which Dulcinea asks Sancho to feel for his master"
-    }
-   }
+ "checkpoints": [
+  {
+   "after": 152,
+   "pages": "151-152",
+   "questions": [
+    "Who or what were the pages I just read about?",
+    "What surprised me about the pages I read?",
+    "What do I think is going to happen next?"
+   ],
+   "hints": [
+    "(Hint: the boar hunt, and who got stuck)",
+    "(Hint: what happened to Sancho)",
+    "(Hint: the lights and figures in the woods)"
+   ]
+  },
+  {
+   "after": 155,
+   "pages": "153-155",
+   "questions": [
+    "Who or what were the pages I just read about?",
+    "What surprised me about the pages I read?",
+    "What do I think is going to happen next?"
+   ],
+   "hints": [
+    "(Hint: the visitors who came out of the woods)",
+    "(Hint: who the veiled figure turned out to be)",
+    "(Hint: how Sancho will feel about Merlin's plan)"
+   ]
+  },
+  {
+   "after": 158,
+   "pages": "156-158",
+   "questions": [
+    "Who or what were the pages I just read about?",
+    "What surprised me about the pages I read?",
+    "What do I think is going to happen next?"
+   ],
+   "hints": [
+    "(Hint: Sancho, Don Quixote, and \"Dulcinea\")",
+    "(Hint: how \"Dulcinea\" talks to Sancho)",
+    "(Hint: will Sancho agree to the lashes?)"
+   ]
   }
+ ],
+ "checkpointRules": {
+  "minWordsPerAnswer": 5,
+  "graded": false,
+  "note": "Self-check, not validated. Answers are saved for the parent view."
  }
 };
 
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const plain = s => String(s).replace(/<[^>]+>/g, "");
 
-/* The page range is read off the transcription rather than written out by
-   hand, so the heading can never disagree with the pages the quiz covers. */
-const PAGENOS = Object.keys(DATA.source.pages).map(Number).sort((a, b) => a - b);
-const RANGE = "Pages " + PAGENOS[0] + " to " + PAGENOS[PAGENOS.length - 1];
+/* ---------- what the bank says the rules are ----------
+   Every number the mode turns on comes out of the spec rather than being
+   written in here twice, so a future section can set its own and nothing in
+   this file has to be found and changed. */
+const R = DATA.rules;
+const IDEAS = DATA.ideas;
+const BY_ID = {};
+IDEAS.forEach(function (i) { BY_ID[i.id] = i; });
+const CPS = DATA.checkpoints || [];
+const CPR = DATA.checkpointRules || {};
+const MINW = CPR.minWordsPerAnswer || 5;
+const PASS = R.passScore;
+const DELAY = R.answerDelaySeconds * 1000;
+const REREAD = R.rereadSeconds * 1000;
+const MAXFAIL = R.maxFailedAttemptsBeforeParent;
+const FAST = 2000;                 /* answered this fast and it is flagged */
+const PAGES = DATA.pages;
 
-/* Fisher-Yates. The four options are shuffled at render, so an answer never
-   stays in the slot it was written in.
-
-   The questions are NOT shuffled. They run in the order the book tells the
-   story, lowest page first. Shuffling them meant that studying a stretch of a
-   novel began with reconstructing where in the plot each card had landed,
-   which is work that teaches nothing about the reading -- and a question
-   whose answer the page before it has already given away stops being a
-   question when the two arrive in the wrong order. */
-function shuffle(a){ a = a.slice();
-  for (let i = a.length - 1; i > 0; i--){ const j = Math.random() * (i + 1) | 0;
-    [a[i], a[j]] = [a[j], a[i]]; } return a; }
-
-const PG = it => it.src === "guide" ? "your guide, page " + it.page
-                                    : "page " + it.page;
-
-/* ---------- the two written forms ----------
-   Every question is written twice. Form A is how it was first asked. Form B
-   asks the same thing in different words, with its own four options and its
-   own wording of the right answer, so a retest cannot be passed by
-   remembering which sentence was the true one last time -- that sentence is
-   not on the card any more.
-
-   `o` keeps a handle on the item it came from. The miss ledger is keyed on
-   that, so both forms of a question count as the same question: getting it
-   right in form B settles the miss that form A recorded. */
-function FORM(it, f){
-  const useB = f === "b" && !!it.b;
-  const v = Object.assign({}, it, useB ? it.b : {});
-  delete v.b;
-  v.o = it; v.form = useB ? "b" : "a";
-  return v;
-}
-const HASB = DATA.items.length > 0 && DATA.items.every(it => it && it.b);
-
-let RUN = [], order = [], idx = 0, got = [], tries = 0,
-    missed = [], formNow = "a", partial = false;
-
-/* ---------- the misses outlive the run ----------
-   He finishes at nine o'clock, and the time to go back over four questions is
-   not always the same evening. So the list is written down rather than kept in
-   a variable that the next reload throws away. Indices into DATA.items, which
-   is the only part of this that is stable -- question wording is not. */
-const MISSKEY = "dq-miss:" + DATA.title;
-function saveMisses(list){
-  try{
-    const ix = list.map(m => DATA.items.indexOf(m.o || m)).filter(i => i >= 0);
-    if (ix.length) localStorage.setItem(MISSKEY, JSON.stringify(ix));
-    else localStorage.removeItem(MISSKEY);
-  }catch(e){}
-}
-function loadMisses(){
-  try{
-    const raw = JSON.parse(localStorage.getItem(MISSKEY) || "[]");
-    if (!Array.isArray(raw)) return [];
-    return raw.filter(i => typeof i === "number" && i >= 0 && i < DATA.items.length)
-              .sort((a, b) => a - b).map(i => DATA.items[i]);
-  }catch(e){ return []; }
+const SCREENS = ["home", "cp", "play", "score", "gate", "reward", "parent"];
+function show(w) {
+  SCREENS.forEach(function (x) { $(x).classList.toggle("hide", x !== w); });
+  window.scrollTo(0, 0);
 }
 
-/* ---------- home ---------- */
-function home(){
-  const best = MC.bests();
+/* Fisher-Yates. Mastery mode shuffles the questions as well as the options,
+   which is the opposite of every other reading section on this site -- those
+   run in page order so that studying a stretch of a novel follows the story.
+   Here the order is deliberately not the story: the same ten ideas come round
+   again and again until they are all right, and a fixed order would be learnt
+   as an order. The reread it sends him on names the page, so nothing depends
+   on the cards arriving in sequence. */
+function shuffle(a) {
+  a = a.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.random() * (i + 1) | 0;
+    const t = a[i]; a[i] = a[j]; a[j] = t;
+  }
+  return a;
+}
+
+const words = s => (String(s).trim().match(/\S+/g) || []).length;
+
+/* ---------- the clock ----------
+   Every wait is stored as the moment it ends, never as the seconds left. A
+   number of seconds left has to be counted down by something, and nothing
+   counts while the page is shut -- so closing the tab and opening it again
+   would have handed back a fresh two minutes, which is the one thing a reread
+   timer must not do. A deadline just sits there and expires. */
+const nowms = () => Date.now();
+function over(t) { return Math.max(0, (t || 0) - nowms()); }
+function mmss(ms) {
+  const s = Math.ceil(ms / 1000), m = Math.floor(s / 60), r = s % 60;
+  return m + ":" + (r < 10 ? "0" : "") + r;
+}
+
+/* ---------- the four digits ----------
+   PINHASH is a `var` on purpose: the suite replaces it to drive the lock
+   without the real number being written down anywhere a suite can read.
+
+   What this is: a speed bump. Four digits is ten thousand guesses, and the
+   function that checks them is sitting in the page -- anyone who reads the
+   source can work it out in a minute. It is here to stop the person it is
+   meant to stop, who is ten and is looking at the screen, and the plain
+   number is in neither this file nor the repository it came from. */
+var PINHASH = DATA.pinHash || "";
+function hx(n) { return ("0000000" + (n >>> 0).toString(16)).slice(-8); }
+function hash(s) {
+  s = String(DATA.pinSalt || "") + String(s);
+  let h1 = 0x811c9dc5 | 0, h2 = 0x01000193 | 0, i, k;
+  /* Math.imul, not `*`: a 32-bit multiply overflows a double past 2^53 and
+     plain multiplication would quietly give a different answer here than the
+     generator gives in Python. */
+  for (i = 0; i < s.length; i++) {
+    h1 = Math.imul(h1 ^ s.charCodeAt(i), 16777619);
+    h2 = Math.imul(h2 + s.charCodeAt(i), 2246822519);
+  }
+  for (k = 0; k < 1000; k++) {
+    h1 = Math.imul(h1 ^ h2, 16777619);
+    h2 = Math.imul(h2 ^ h1, 2246822519);
+  }
+  return hx(h1) + hx(h2);
+}
+function pinOK(s) {
+  s = String(s == null ? "" : s).replace(/\D/g, "");
+  return !!PINHASH && s.length >= 4 && hash(s) === PINHASH;
+}
+
+/* ---------- what is remembered ----------
+   Its own key, beside the engine's rather than inside it: the engine stores
+   scores, and this stores a half-finished attempt, a running clock and nine
+   paragraphs a child typed. Mixing those would mean a mastery section could
+   corrupt the save every other subject depends on.
+
+   Everything a reload must survive is in here, including the shuffled options
+   of the question on screen. Re-shuffling on reload would move the right
+   answer under his cursor while he was deciding, which is both a cheat and a
+   way to lose a question he had already read. */
+const KEY = "dqm.v1:" + DATA.id;
+var ST = null;
+var cardLocked = false;
+
+const PHASES = ["cp", "ready", "quiz", "score", "gate", "recheck", "reward", "done"];
+function fresh() {
+  return { v: 1, cp: [], draft: ["", "", ""], seen: {}, prevAttempt: {},
+           attempts: [], fails: 0, locked: false, passed: false, unlocks: 0,
+           ph: CPS.length ? "cp" : "ready", run: null, rev: null };
+}
+function loadST() {
+  let s = null;
+  try { s = JSON.parse(localStorage.getItem(KEY) || "null"); } catch (e) { s = null; }
+  if (!s || typeof s !== "object" || s.v !== 1) return fresh();
+  const d = fresh();
+  Object.keys(d).forEach(function (k) {
+    if (s[k] === undefined) s[k] = d[k];
+  });
+  if (!s.seen || typeof s.seen !== "object") s.seen = {};
+  if (!s.prevAttempt || typeof s.prevAttempt !== "object") s.prevAttempt = {};
+  if (!Array.isArray(s.cp)) s.cp = [];
+  if (!Array.isArray(s.attempts)) s.attempts = [];
+  if (!Array.isArray(s.draft) || s.draft.length !== 3) s.draft = ["", "", ""];
+  if (typeof s.fails !== "number" || s.fails < 0) s.fails = 0;
+  if (PHASES.indexOf(s.ph) < 0) s.ph = s.cp.length < CPS.length ? "cp" : "ready";
+  return s;
+}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(ST)); } catch (e) {} }
+
+/* ---------- which wording to ask ----------
+   Attempt one asks version 1 of every idea. After that: an idea he has missed
+   before gets a wording he has never seen, because the point of asking again
+   is to find out whether he knows the thing rather than whether he remembers
+   the sentence. An idea he had right gets anything but the one it was asked
+   in last time. Nothing is ever asked twice running in the same words. When
+   the versions run out -- four attempts in, on an idea with three -- the one
+   he saw longest ago comes back round.
+
+   Deterministic by design. A random pick among equals would be impossible to
+   test and would sometimes hand back the same wording twice in a row by
+   chance, which is the one thing the rule forbids. */
+function pickVersion(idea, missedBefore) {
+  const n = idea.versions.length, all = [];
+  for (let i = 0; i < n; i++) all.push(i);
+  const seen = ST.seen[idea.id] || [];
+  if (!seen.length) return 0;
+  const last = seen[seen.length - 1];
+  const prev = ST.prevAttempt[idea.id];
+  const unseen = all.filter(function (i) { return seen.indexOf(i) < 0; });
+  const free = function (i) { return i !== last && i !== prev; };
+  const lru = function (pool) {
+    return pool.slice().sort(function (a, b) {
+      return seen.lastIndexOf(a) - seen.lastIndexOf(b) || a - b;
+    })[0];
+  };
+  const tiers = missedBefore
+    ? [unseen.filter(free), unseen, all.filter(free), all]
+    : [unseen.filter(free), all.filter(free), unseen, all];
+  for (let t = 0; t < tiers.length; t++) if (tiers[t].length) return lru(tiers[t]);
+  return 0;
+}
+function markSeen(id, ver) {
+  if (!ST.seen[id]) ST.seen[id] = [];
+  ST.seen[id].push(ver);
+  if (ST.seen[id].length > 60) ST.seen[id] = ST.seen[id].slice(-60);
+}
+
+function makeQ(idea, ver) {
+  const v = idea.versions[ver];
+  const opts = shuffle([v.answer].concat(v.wrong || []));
+  return { idea: idea.id, page: idea.page, ver: ver, type: v.type || "mc",
+           q: v.q, opts: opts, a: opts.indexOf(v.answer) };
+}
+const mkey = q => "dqm:" + q.idea;
+
+/* ====================== the way in ====================== */
+function home() {
   $("subline").textContent = DATA.sub;
-  $("ruleline").textContent = DATA.note;
-  const b = best["all"];
-  const open = loadMisses();
+  $("ruleline").innerHTML =
+    '<span class="masttag">MASTERY</span><br><b>Eight out of ten passes.</b> ' +
+    "Ten seconds to read each question before the answers wake up, one tap " +
+    "each, and no peeking at the right one. Miss anything and you go back to " +
+    "the book for two minutes, then that one is asked again in different " +
+    "words — until it is right.";
 
-  let html =
-    '<button class="qbtn" style="--c:#5AA9DB" data-go="run">' +
-    '<span class="tag">Tonight &middot; ' + DATA.items.length + ' questions</span>' +
-    "<h3>" + RANGE + "</h3>" +
-    "<p>" + esc(DATA.blurb || "Everything your reading guide asks you to look " +
-                             "for. Under ten minutes.") + "</p>" +
-    '<span class="go">' + (b != null ? "Again" : "Start") + " &rsaquo;</span>" +
-    (b != null ? '<span class="badge">best ' + b + "%</span>" : "") + "</button>";
+  const cpLeft = CPS.length - ST.cp.length;
+  const last = ST.attempts.length ? ST.attempts[ST.attempts.length - 1] : null;
+  const best = ST.attempts.reduce(function (m, a) { return Math.max(m, a.score); }, 0);
+  let html = "";
 
-  /* The standing miss list, if the last run left one. This is the whole point
-     of writing it down: the quiz is over, the page is closed, and the
-     questions he got wrong are still here waiting when he comes back. */
-  if (open.length){
-    const pages = [...new Set(open.map(m => m.page))].sort((a, b) => a - b);
+  if (ST.locked) {
     html +=
-      '<button class="qbtn" style="--c:#E0685A" data-go="review">' +
-      '<span class="tag">Left over from last time</span>' +
-      "<h3>Go back over the " + open.length + " you missed</h3>" +
-      "<p>" + (pages.length === 1 ? "Page " : "Pages ") + pages.join(", ") +
-      ". The question, the answer, why it was the answer, and what that page " +
-      "says — then a retest if you want one.</p>" +
-      '<span class="go">Study them &rsaquo;</span>' +
-      '<span class="badge open">' + open.length + " still open</span></button>";
+      '<div class="qbtn" style="--c:#E0685A;cursor:default">' +
+      '<span class="tag">Locked</span>' +
+      "<h3>Ask a parent to review with you</h3>" +
+      "<p>Two attempts have come in under " + PASS + " out of " +
+      R.questionsPerAttempt + ". Sit down with a grown-up, go through the " +
+      "pages together, and they can open it again.</p>" +
+      '<span class="badge open">' + ST.fails + " attempts under " + PASS + "</span></div>" +
+      '<button class="qbtn" style="--c:#5F5190" data-go="unlock">' +
+      '<span class="tag">With a grown-up</span>' +
+      "<h3>Open it again</h3>" +
+      "<p>Four digits, once you have been through the pages together.</p>" +
+      '<span class="go">Four digits &rsaquo;</span></button>';
+  } else if (cpLeft > 0) {
+    html +=
+      '<button class="qbtn" style="--c:#5AA9DB" data-go="cp">' +
+      '<span class="tag">First · ' + CPS.length + " cards</span>" +
+      "<h3>Stop and Think</h3>" +
+      "<p>Three short cards, the same three questions on each, one for every " +
+      "stretch you read. Nobody marks them. The quiz opens when all three " +
+      "are done.</p>" +
+      '<span class="go">' + (ST.cp.length ? "Carry on" : "Start") + " &rsaquo;</span>" +
+      '<span class="badge">' + ST.cp.length + " of " + CPS.length + " done</span></button>";
+  } else if (ST.ph === "quiz" && ST.run) {
+    html +=
+      '<button class="qbtn" style="--c:#E9B23C" data-go="resume">' +
+      '<span class="tag">Half finished</span>' +
+      "<h3>Carry on — question " + (ST.run.i + 1) + " of " +
+      ST.run.qs.length + "</h3>" +
+      "<p>Nothing was lost. The clock on the question you were reading is " +
+      "still running down from where it was.</p>" +
+      '<span class="go">Back to it &rsaquo;</span></button>';
+  } else if (ST.ph === "score") {
+    html +=
+      '<button class="qbtn" style="--c:#E0685A" data-go="resume">' +
+      '<span class="tag">Not finished</span>' +
+      "<h3>You still owe the review</h3>" +
+      "<p>Every one you missed needs two minutes with the book and a second " +
+      "question before this section counts.</p>" +
+      '<span class="go">Finish it &rsaquo;</span></button>';
+  } else if (ST.ph === "gate" || ST.ph === "recheck") {
+    html +=
+      '<button class="qbtn" style="--c:#E0685A" data-go="resume">' +
+      '<span class="tag">Review · ' +
+      ((ST.rev && ST.rev.todo.length) || 0) + " left</span>" +
+      "<h3>Carry on with the review</h3>" +
+      "<p>" + (ST.ph === "gate"
+        ? "Your two minutes with the book is still counting."
+        : "There is a question waiting for you.") + "</p>" +
+      '<span class="go">Back to it &rsaquo;</span></button>';
+  } else {
+    html +=
+      '<button class="qbtn" style="--c:#5F5190" data-go="start">' +
+      '<span class="tag">' + (last ? "Attempt " + (ST.attempts.length + 1)
+                                   : "Tonight") + " · " +
+      R.questionsPerAttempt + " questions</span>" +
+      "<h3>" + (ST.passed ? "Take it again" : last ? "Try it again" : "Start the quiz") +
+      "</h3>" +
+      "<p>" + esc(DATA.blurb) + "</p>" +
+      '<span class="go">' + (last ? "Again" : "Start") + " &rsaquo;</span>" +
+      (last ? '<span class="badge' + (ST.passed ? " ok" : "") + '">best ' +
+              best + " of " + R.questionsPerAttempt +
+              (ST.passed ? " · passed" : "") + "</span>" : "") + "</button>";
   }
 
-  /* The practice retest. Same reading, same pages, every question asked
-     another way round. */
-  if (HASB){
+  if (ST.attempts.length || ST.locked) {
     html +=
-      '<button class="qbtn" style="--c:#5F5190" data-go="retest">' +
-      '<span class="tag">Practice retest &middot; ' + DATA.items.length + ' questions</span>' +
-      "<h3>The same reading, asked another way</h3>" +
-      "<p>Every question reworded, with different answers to choose between. " +
-      "Practice only — it will not touch your best score.</p>" +
-      '<span class="go">Retest me &rsaquo;</span></button>';
+      '<button class="qbtn" style="--c:#6B7786" data-go="parent">' +
+      '<span class="tag">For a grown-up</span>' +
+      "<h3>Attempts</h3>" +
+      "<p>Every try, what was missed, how fast the answers came, and the Stop " +
+      "and Think cards as they were written. Four digits to get in.</p>" +
+      '<span class="go">Open &rsaquo;</span></button>';
   }
 
   $("quizzes").innerHTML = html;
-  [...document.querySelectorAll("#quizzes .qbtn")].forEach(x => x.onclick = () => {
-    const g = x.dataset.go;
-    if (g === "run")    return start({form: "a"});
-    if (g === "review") return reviewPass(loadMisses().map(it => FORM(it, "a")));
-    if (g === "retest") return start({form: "b", partial: true});
-  });
+  const bs = document.querySelectorAll("#quizzes .qbtn");
+  for (let i = 0; i < bs.length; i++) bs[i].onclick = function () {
+    const g = this.dataset.go;
+    if (g === "cp") return cpScreen();
+    if (g === "start") return startAttempt();
+    if (g === "resume") return route();
+    if (g === "parent") return parentGate();
+    if (g === "unlock") return unlockGate();
+  };
 
-  $("studyblurb").textContent = "A short note on every page from " + PAGENOS[0] +
-    " to " + PAGENOS[PAGENOS.length - 1] + ", so you can find anything you missed.";
-  $("studyrange").textContent = RANGE;
   $("foot").innerHTML = esc(DATA.cite) +
     "<br>Based on an original work of the Core Knowledge Foundation " +
     "(coreknowledge.org), used under CC BY-NC-SA 4.0. This does not imply " +
     "that the Core Knowledge Foundation endorses this work.";
+  beat(false);
   show("home");
 }
-function show(w){ ["home","study","review","play","done"].forEach(x =>
-                    $(x).classList.toggle("hide", x !== w));
-                  window.scrollTo(0, 0); }
 
-/* The page notes. Not the book itself -- a short record of what each page
-   holds, so a miss sends him somewhere real instead of to a bare number. */
-function studySheet(){
-  const P = DATA.source.pages;
-  /* The evidence table first, on the quizzes that set a big question. Every
-     marked question is already a row of it: a page, what he believed, and
-     what was really there. He needs three. A segment read just for what
-     happened has no big question, and gets the page notes on their own --
-     printing an empty "evidence you could use" table would be worse than
-     printing nothing. */
-  const ev = DATA.items.filter(it => it.evidence);
-  const table = !DATA.bigq ? "" :
-    '<div class="rule" style="margin-bottom:14px"><b>Your big question</b><br>' +
-    esc(DATA.bigq) + "</div>" +
-    '<div class="sheet"><div class="srow"><b>Evidence you could use</b>' +
-    "<p>Pick any three. The page goes in the first column, the detail in the " +
-    "second, and your own sentence about what it shows in the third.</p></div>" +
-    ev.map(it => '<div class="srow"><span class="c">page ' + it.page + "</span>" +
-      "<p><b>" + esc(it.opts[it.a]) + "</b></p>" +
-      '<p style="margin-top:4px">' + esc(it.why) + "</p></div>").join("") +
-    "</div>";
-  $("sheet").innerHTML = Object.keys(P).sort((a, b) => a - b).map(n => {
-    const pg = P[n], gl = pg.glossary || {};
-    return '<div class="sheet"><div class="srow"><b>Page ' + n + "</b>" +
-      Object.keys(gl).map(k => '<span class="c">' + esc(k) + "</span>").join("") +
-      "<p>" + pg.facts.map(f => esc(f)).join("<br>") + "</p>" +
-      Object.keys(gl).map(k => '<p style="margin-top:6px"><b>' + esc(k) +
-        "</b> — " + esc(gl[k]) + "</p>").join("") +
-      "</div></div>";
+/* Where a reload lands. The phase is the only thing that decides it, and the
+   phase is on disk, so shutting the laptop in the middle of a question puts
+   him back on that question with the same options in the same places. */
+function route() {
+  if (ST.locked) return home();
+  if (ST.ph === "cp") return cpScreen();
+  if (ST.ph === "quiz" && ST.run) return qScreen();
+  if (ST.ph === "score") return scoreScreen();
+  if (ST.ph === "gate" && ST.rev) return gateScreen();
+  if (ST.ph === "recheck" && ST.rev && ST.rev.q) return qScreen();
+  if (ST.ph === "reward") return rewardScreen();
+  return home();
+}
+
+/* ====================== Stop and Think ====================== */
+function cpScreen() {
+  if (ST.cp.length >= CPS.length) { ST.ph = "ready"; save(); return home(); }
+  const k = ST.cp.length, c = CPS[k];
+  $("cpcount").textContent = "Card " + (k + 1) + " of " + CPS.length;
+
+  /* The ones already done stay on the page, read-only. He wrote them, and the
+     third card asks what he thinks happens next after he has guessed twice
+     already -- seeing those guesses is most of the point of the routine. */
+  let html = "";
+  for (let d = 0; d < ST.cp.length; d++) {
+    const dc = CPS[d], done = ST.cp[d];
+    html += '<div class="cpcard done"><span class="tag">Done · pages ' +
+      esc(dc.pages) + '</span><h3>After page ' + dc.after + "</h3>" +
+      dc.questions.map(function (qq, i) {
+        return '<div class="cpq"><label>' + esc(qq) + "</label>" +
+               '<p class="said">' + esc(done.a[i] || "") + "</p></div>";
+      }).join("") + "</div>";
+  }
+
+  html += '<div class="cpcard"><span class="tag">Now · pages ' + esc(c.pages) +
+    '</span><h3>After page ' + c.after + "</h3>" +
+    '<p class="cpnote">Your own words, and nothing here marks them or tells ' +
+    "you they are wrong — they are notes to yourself, the same three every " +
+    "time, so you get into the habit of stopping. A full sentence each " +
+    "(at least " + MINW + " words) and the card is done.</p>" +
+    c.questions.map(function (qq, i) {
+      return '<div class="cpq"><label>' + esc(qq) + "</label>" +
+             '<span class="chint">' + esc((c.hints || [])[i] || "") + "</span>" +
+             '<textarea id="cpa' + i + '" rows="3">' +
+             esc(ST.draft[i] || "") + "</textarea></div>";
+    }).join("") +
+    '<div id="cpwarn"></div>' +
+    '<div class="act"><button class="btn v" id="cpdone">Mark this card done</button>' +
+    '<button class="btn o" id="cphome">Back to the start</button></div></div>';
+
+  $("cplist").innerHTML = html;
+  for (let i = 0; i < c.questions.length; i++) {
+    const box = $("cpa" + i);
+    if (box) box.oninput = function () { keepDraft(); };
+  }
+  $("cpdone").onclick = cpDone;
+  $("cphome").onclick = home;
+  beat(false);
+  show("cp");
+}
+function keepDraft() {
+  for (let i = 0; i < 3; i++) {
+    const box = $("cpa" + i);
+    if (box) ST.draft[i] = box.value || "";
+  }
+  save();
+}
+function cpDone() {
+  keepDraft();
+  const c = CPS[ST.cp.length];
+  const thin = [];
+  for (let i = 0; i < c.questions.length; i++)
+    if (words(ST.draft[i]) < MINW) thin.push(i + 1);
+  if (thin.length) {
+    $("cpwarn").innerHTML = '<div class="cpwarn"><b>' +
+      (thin.length === 1 ? "Box " + thin[0] + " needs" : "Boxes " +
+       thin.join(" and ") + " need") +
+      " a bit more</b> — at least " + MINW + " words, a whole sentence. " +
+      "Nobody is marking what you put; the box just will not count a word or " +
+      "two as an answer.</div>";
+    return;
+  }
+  ST.cp.push({ a: ST.draft.slice(0, c.questions.length), t: nowms() });
+  ST.draft = ["", "", ""];
+  if (ST.cp.length >= CPS.length) ST.ph = "ready";
+  save();
+  if (ST.cp.length >= CPS.length) return home();
+  cpScreen();
+}
+
+/* ====================== an attempt ====================== */
+function startAttempt() {
+  if (ST.locked) return home();
+  if (ST.cp.length < CPS.length) return cpScreen();
+  const everMissed = {};
+  ST.attempts.forEach(function (a) {
+    (a.missed || []).forEach(function (id) { everMissed[id] = 1; });
+  });
+  const qs = IDEAS.map(function (idea) {
+    return makeQ(idea, pickVersion(idea, !!everMissed[idea.id]));
+  });
+  ST.prevAttempt = {};
+  qs.forEach(function (q) { markSeen(q.idea, q.ver); ST.prevAttempt[q.idea] = q.ver; });
+  ST.run = { n: ST.attempts.length + 1, qs: shuffle(qs), i: 0, got: [], ms: [],
+             unlockAt: nowms() + DELAY };
+  ST.ph = "quiz";
+  MC.begin({ partial: false });
+  save();
+  qScreen();
+}
+
+function unlockAt() {
+  return ST.ph === "recheck" ? (ST.rev && ST.rev.unlockAt) || 0
+                             : (ST.run && ST.run.unlockAt) || 0;
+}
+function curQ() {
+  return ST.ph === "recheck" ? ST.rev.q : ST.run.qs[ST.run.i];
+}
+
+/* The strip along the top. Drawn when a card opens AND again the instant it
+   is answered. It used to be drawn only on opening, so the mark for the
+   question he had just got wrong did not appear until the next card came up
+   -- and on the tenth card it never appeared at all: he answered the last one
+   and the strip still showed the pink dot of a question in progress. Nothing
+   in the node suite could see that, and nothing was broken; it was simply not
+   redrawn. */
+function drawDots() {
+  if (ST.ph === "recheck" && ST.rev) {
+    /* One dot for the one being asked, then one for each still waiting. A
+       right answer has already come off `todo`, a wrong one has not. */
+    const rest = ST.rev.done && ST.rev.ok ? ST.rev.todo.length
+                                          : ST.rev.todo.length - 1;
+    let h = '<span class="dot ' +
+      (ST.rev.done ? (ST.rev.ok ? "ok" : "miss") : "now") + '"></span>';
+    for (let i = 0; i < Math.max(0, rest); i++) h += '<span class="dot"></span>';
+    $("dots").innerHTML = h;
+    return;
+  }
+  if (!ST.run) return;
+  const run = ST.run;
+  $("dots").innerHTML = run.qs.map(function (_, i) {
+    return '<span class="dot ' +
+      (run.got[i] === undefined ? (i === run.i ? "now" : "")
+                                : run.got[i] ? "ok" : "miss") + '"></span>';
   }).join("");
-  $("sheet").innerHTML = table + $("sheet").innerHTML;
-  show("study");
 }
 
-/* ---------- the study pass over the misses ----------
-   Marking the misses at the end of a run is only half of it. This is the other
-   half: every question he got wrong, laid out with the answer he should have
-   given, the reason it was the answer, what he actually put, and the notes for
-   its page -- in page order, with nothing to tap and no score. The retest sits
-   at the bottom, so what he has just read has to be used rather than
-   recognised. */
-function reviewPass(list){
-  if (!list.length){ home(); return; }
-  list = list.slice().sort((a, b) => (a.page - b.page) ||
-         (DATA.items.indexOf(a.o || a) - DATA.items.indexOf(b.o || b)));
-  const n = list.length;
-  $("revcount").textContent = n + (n === 1 ? " question" : " questions");
-  $("revlist").innerHTML = list.map(m => {
-    const pg = DATA.source.pages[String(m.page)] || {facts: []};
-    const picked = m.picked && m.picked !== m.opts[m.a]
-      ? '<div class="youpicked">What you put: ' + esc(m.picked) + "</div>" : "";
-    return '<div class="rev"><span class="qn">' + esc(PG(m)) + "</span>" +
-      "<h3>" + m.q + "</h3>" + picked +
-      '<div class="ans">' + esc(m.opts[m.a]) +
-        "<small>" + esc(m.why) + "</small></div>" +
-      '<div class="facts"><b>What that page says</b>' +
-        pg.facts.map(f => esc(f)).join("<br>") + "</div></div>";
-  }).join("");
-  $("revact").innerHTML =
-    (HASB ? '<button class="btn v" id="rretest">Retest me on these ' + n +
-            " — asked another way</button>" : "") +
-    '<button class="btn o" id="rsheet">Open the page notes</button>' +
-    '<button class="btn o" id="rhome">Back to the start</button>';
-  if ($("rretest")) $("rretest").onclick = () =>
-    start({form: "b", partial: true, only: list.map(m => m.o || m)});
-  $("rsheet").onclick = studySheet;
-  $("rhome").onclick = home;
-  show("review");
-}
+function qScreen() {
+  const rev = ST.ph === "recheck";
+  const q = curQ();
+  if (!q) return home();
+  /* An answered card is put back answered. In a run that is `got`; in a review
+     it is `rev.done`, which is written at the moment of the tap -- so closing
+     the laptop on a card he has already answered cannot get it asked, or
+     counted, a second time. */
+  const answered = rev ? !!ST.rev.done : ST.run.got[ST.run.i] !== undefined;
+  cardLocked = answered;
 
-/* ---------- a run ---------- */
-function start(o){
-  o = o || {};
-  formNow = o.form === "b" && HASB ? "b" : "a";
-  const pool = (o.only && o.only.length) ? o.only : DATA.items;
-  /* Page order, always. A correction round over four questions keeps the order
-     the book put them in, for the same reason the full run does. */
-  RUN = pool.slice().sort((x, y) => (x.page - y.page) ||
-        (DATA.items.indexOf(x) - DATA.items.indexOf(y))).map(it => FORM(it, formNow));
-  order = RUN.map((_, i) => i);
-  idx = 0; got = []; missed = [];
-  /* Anything but the full set in its first wording is practice: it must not
-     overwrite a best score or hand out the big rewards. */
-  partial = !!o.partial || RUN.length !== DATA.items.length;
-  MC.begin({partial: partial});
-  $("qname").textContent = RANGE;
-  $("qclue").textContent = RUN.length +
-    (RUN.length === 1 ? " question" : " questions") +
-    (RUN.length !== DATA.items.length ? " · your misses" : "") +
-    (formNow === "b" ? " · retest" : "");
-  show("play"); render();
-}
+  if (rev) {
+    $("qname").textContent = "Asked again";
+    $("qclue").textContent = "page " + q.page + " · " +
+      ST.rev.todo.length + " to settle";
+  } else {
+    $("qname").textContent = "Attempt " + ST.run.n;
+    $("qclue").textContent = (ST.run.i + 1) + " of " + ST.run.qs.length +
+      " · " + PASS + " to pass";
+  }
+  drawDots();
 
-function render(){
-  tries = 0;
-  const it = RUN[order[idx]];
-  const opts = shuffle(it.opts.map((t, i) => [t, i === it.a]));
-  $("dots").innerHTML = order.map((_, i) =>
-    '<span class="dot ' + (i === idx ? "now" : got[i] === undefined ? "" : got[i] ? "ok" : "miss") +
-    '"></span>').join("");
+  const letters = "ABCD";
   $("card").innerHTML =
-    '<div class="meta"><span class="qn">' + (idx + 1) + " of " + order.length + "</span>" +
-    '<span class="qn" style="color:#C98A3C">' + esc(PG(it)) + "</span>" +
-    (it.form === "b" ? '<span class="qn b">another way</span>' : "") + "</div>" +
-    '<p class="q">' + it.q + "</p>" +
-    opts.map((o, n) => '<button class="opt" data-k="' + (o[1] ? 1 : 0) + '">' +
-      '<span class="k">' + "ABCD"[n] + '</span><span class="otext">' + esc(o[0]) +
-      "</span></button>").join("") +
-    '<div class="act" id="act"></div><div id="fb"></div>';
-  [...document.querySelectorAll(".opt")].forEach(b => b.onclick = () => pick(b, it));
-  window.scrollTo(0, 0);
+    '<div class="meta"><span class="qn">' +
+      (rev ? "Second chance" : (ST.run.i + 1) + " of " + ST.run.qs.length) + "</span>" +
+      (rev ? '<span class="qn b">another way</span>' : "") +
+      (q.type === "tf" ? '<span class="qn">true or false</span>' : "") + "</div>" +
+    '<p class="q">' + esc(q.q) + "</p>" +
+    '<div class="wait" id="wait"></div>' +
+    q.opts.map(function (t, n) {
+      return '<button class="opt" disabled data-k="' + (n === q.a ? 1 : 0) +
+        '"><span class="k">' + letters[n] + '</span><span class="otext">' +
+        esc(t) + "</span></button>";
+    }).join("") +
+    /* The feedback above the button, not below it. The other shells put the
+       button first and it reads badly here: a card that says "Not quite,
+       check page 155" under a big green Next is a card he taps past. */
+    '<div id="fb"></div><div class="act" id="act"></div>';
+
+  const bs = document.querySelectorAll("#card .opt");
+  for (let i = 0; i < bs.length; i++) bs[i].onclick = function () { pick(this, q); };
+
+  if (answered) {
+    paintAnswer(rev ? !!ST.rev.ok : ST.run.got[ST.run.i] === true, q, rev);
+  } else {
+    tick();
+    beat(true);
+  }
+  show("play");
 }
 
-function pick(btn, it){
-  tries++;
-  if (btn.dataset.k === "1"){
-    btn.classList.add("good");
-    [...document.querySelectorAll(".opt")].forEach(b => b.disabled = true);
-    const clean = tries === 1;
-    got[idx] = clean;
-    if (clean) MC.right(key(it)); else MC.credit(key(it));
-    $("fb").innerHTML = '<div class="fb yes"><strong>' +
-      (clean ? "Right." : "Right — got there.") + "</strong>" + esc(it.why) + "</div>" +
-      '<span class="pg">' + (it.src === "guide" ? "" : "Book, ") + esc(PG(it)) + "</span>";
-    $("act").innerHTML = '<button class="btn g" id="next">' +
-      (idx === order.length - 1 ? "See how I did" : "Next") + "</button>";
-    $("next").onclick = advance;
+function pick(btn, q) {
+  if (cardLocked || over(unlockAt()) > 0) return;
+  cardLocked = true;
+  const ms = nowms() - unlockAt();
+  const right = btn.dataset.k === "1";
+  const bs = document.querySelectorAll("#card .opt");
+  /* One try. Everything locks, and the right answer is NOT shown: the page
+     that tells him which one it was has just taken away the reason to go and
+     look. The reread does that instead. */
+  for (let i = 0; i < bs.length; i++) bs[i].disabled = true;
+  btn.classList.add(right ? "good" : "bad");
+
+  if (ST.ph === "recheck") {
+    ST.rev.done = true;
+    ST.rev.ok = right;
+    if (right) { MC.right(mkey(q)); ST.rev.todo.shift(); }
+    else {
+      MC.note(mkey(q));
+      ST.rev.again[q.idea] = (ST.rev.again[q.idea] || 0) + 1;
+    }
+    save();
+    paintAnswer(right, q, true);
     return;
   }
 
-  /* Wrong: mark it, offer a hint rather than forcing one on him, and let him
-     have another go. Three wrong is enough, and then it shows the answer. */
-  btn.classList.add("bad"); btn.disabled = true;
-  if (tries === 1){
-    MC.wrong(key(it));
-    /* Keep what he actually chose. At the end it goes beside the right answer,
-       because "I thought it was the barber" is the thing worth correcting --
-       a bare right answer does not tell him what he had muddled. */
-    const t = btn.querySelector(".otext");
-    it.picked = t ? t.textContent : "";
-    missed.push(it); got[idx] = false;
-  }
-  $("fb").innerHTML = '<div class="fb no"><strong>Not that one.</strong>' +
-    "Have another go — or take the hint.</div>";
-  if (!$("hintbtn")){
-    $("act").innerHTML = '<button class="btn o" id="hintbtn">Give me a hint</button>';
-    $("hintbtn").onclick = () => {
-      $("hintbtn").remove();
-      $("fb").insertAdjacentHTML("beforeend",
-        '<div class="hintbox">' + esc(it.hint) + '<br><span class="pg">Look at ' +
-        esc(PG(it)) + "</span></div>");
-    };
-  }
-  if (tries >= 3){
-    [...document.querySelectorAll(".opt")].forEach(b => {
-      if (b.dataset.k === "1") b.classList.add("good");
-      b.disabled = true; });
-    $("fb").innerHTML = '<div class="fb no"><strong>It was: ' + esc(it.opts[it.a]) +
-      "</strong>" + esc(it.why) + "</div>" +
-      '<span class="pg">Read it again — ' + esc(PG(it)) + "</span>";
-    $("act").innerHTML = '<button class="btn g" id="next">' +
-      (idx === order.length - 1 ? "See how I did" : "Next") + "</button>";
-    $("next").onclick = advance;
-  }
+  const run = ST.run;
+  run.got[run.i] = right;
+  run.ms[run.i] = ms;
+  if (right) MC.right(mkey(q)); else MC.note(mkey(q));
+  save();
+  paintAnswer(right, q, false);
 }
 
-/* Keyed on the question as first written, never on the wording shown. Form B
-   of a question is the same question, and a round that puts it right has to
-   settle the miss that form A recorded. */
-const key = it => "dq:" + it.page + ":" + plain((it.o || it).q).slice(0, 30);
-function advance(){ if (idx === order.length - 1) finish(); else { idx++; render(); } }
+/* The two things a tap can say, and the one button that follows. Pulled out
+   because a reload has to be able to paint it again from `got` alone. */
+function paintAnswer(right, q, rev) {
+  beat(false);
+  drawDots();
+  const w = $("wait");
+  if (w) { w.textContent = ""; w.classList.add("hide"); }
+  $("fb").innerHTML = right
+    ? '<div class="fb yes"><strong>Right.</strong>' +
+      (rev ? "That one is settled." : "On to the next.") + "</div>"
+    : '<div class="fb no"><strong>Not quite.</strong>Check page ' + q.page +
+      (rev ? " again." : ".") + "</div>";
 
-function finish(){
-  const right = got.filter(x => x === true).length;
-  const n = order.length;
-  const pct = Math.round(right / n * 100);
-  const band = pct >= 90 ? ["Ready for the quiz", "#63BE7B"]
-             : pct >= 75 ? ["Nearly there", "#5AA9DB"]
-             : pct >= 50 ? ["Go back over the misses", "#E9B23C"]
-                         : ["Read the chapter again", "#E0685A"];
+  let label;
+  if (rev) label = right ? (ST.rev.todo.length ? "Next one" : "See how it went")
+                         : "Back to the book";
+  else label = ST.run.i === ST.run.qs.length - 1 ? "See how I did" : "Next";
+  $("act").innerHTML = '<button class="btn g" id="next">' + label + "</button>";
+  $("next").onclick = rev ? (right ? nextRev : regate) : nextQ;
+}
 
-  /* The standing list of what is still open. A full run sets it. A correction
-     round amends it: the ones he has now put right come off, the ones he
-     missed again stay on, and a question this round never asked is left
-     exactly where it was. */
-  const asked = RUN.map(r => r.o);
-  const stillOpen = missed.map(m => m.o);
-  const carried = loadMisses().filter(it => asked.indexOf(it) < 0);
-  saveMisses(carried.concat(stillOpen.filter(it => carried.indexOf(it) < 0))
-             .sort((a, b) => DATA.items.indexOf(a) - DATA.items.indexOf(b)));
+function nextQ() {
+  const run = ST.run;
+  if (run.i < run.qs.length - 1) {
+    run.i++;
+    run.unlockAt = nowms() + DELAY;
+    save();
+    return qScreen();
+  }
+  finishAttempt();
+}
 
-  /* Gather the pages he missed, so he re-reads two pages and not twelve. */
-  const pages = [...new Set(missed.map(m => m.page))].sort((a, b) => a - b);
+function finishAttempt() {
+  const run = ST.run;
+  const score = run.got.filter(function (x) { return x === true; }).length;
+  const pass = score >= PASS;
+  const missed = run.qs.filter(function (_, i) { return run.got[i] !== true; })
+                       .map(function (q) { return q.idea; });
+  ST.attempts.push({
+    n: run.n, t: nowms(), score: score, of: run.qs.length, pass: pass,
+    missed: missed,
+    cp: ST.cp.map(function (c) { return c.a.slice(); }),
+    answers: run.qs.map(function (q, i) {
+      return { idea: q.idea, ver: q.ver, page: q.page, type: q.type,
+               ok: run.got[i] === true,
+               ms: run.ms[i] === undefined ? null : run.ms[i] };
+    })
+  });
+  if (ST.attempts.length > 40) ST.attempts = ST.attempts.slice(-40);
+  if (!pass && !ST.passed) ST.fails++;
+  ST.run = null;
+  if (missed.length) { ST.ph = "score"; save(); return scoreScreen(); }
+  ST.ph = "reward"; save(); rewardScreen();
+}
+
+function scoreScreen() {
+  const a = ST.attempts[ST.attempts.length - 1];
+  if (!a) return home();
+  const pass = a.pass;
+  const pages = [];
+  a.missed.forEach(function (id) {
+    const p = BY_ID[id].page;
+    if (pages.indexOf(p) < 0) pages.push(p);
+  });
+  pages.sort(function (x, y) { return x - y; });
+  const colour = pass ? "#63BE7B" : a.score >= PASS - 2 ? "#E9B23C" : "#E0685A";
   $("scorebox").innerHTML =
-    '<div class="ring" style="color:' + band[1] + '">' + right +
-      '<span style="font-size:26px;color:#6B7786">/' + n + "</span></div>" +
-    '<div class="band" style="color:' + band[1] + '">' + band[0] + "</div>" +
-    '<div class="outof">' + pct + "% first time" +
-      (partial ? " · practice, your best score is untouched" : "") + "</div>" +
-    (missed.length
-      ? '<div class="review"><b>You missed ' + missed.length + " — read " +
-        (pages.length === 1 ? "page " : "pages ") + pages.join(", ") + " again</b>" +
-        missed.map(m => '<div class="mrow"><div class="w">' + esc(m.opts[m.a]) + "</div>" +
-          '<div class="r">' + esc(plain(m.q)) + "</div>" +
-          (m.picked && m.picked !== m.opts[m.a]
-            ? '<span class="picked">you put: ' + esc(m.picked) + "</span>" : "") +
-          '<span class="pg">' + esc(PG(m)) + "</span></div>").join("") + "</div>"
-      : '<div class="review"><b>Every one, first time.</b>Nothing to go back over.</div>') +
+    '<div class="ring" style="color:' + colour + '">' + a.score +
+      '<span style="font-size:26px;color:#6B7786">/' + a.of + "</span></div>" +
+    '<div class="band" style="color:' + colour + '">' +
+      (pass ? "That is a pass" : "Not a pass — " + PASS + " needed") + "</div>" +
+    '<div class="outof">Attempt ' + a.n + "</div>" +
+    '<div class="review"><b>' + a.missed.length +
+      (a.missed.length === 1 ? " to put right" : " to put right") + "</b>" +
+      "Whether it was a pass or not, nothing is finished until every one of " +
+      "them is right. " + (pages.length === 1 ? "Page " : "Pages ") +
+      pages.join(", ") + " — two minutes with the book each, then the same " +
+      "thing asked another way.</div>" +
+    '<div class="act"><button class="btn p" id="dorev">Go back over the ' +
+      a.missed.length + "</button></div>";
+  $("dorev").onclick = startReview;
+  beat(false);
+  show("score");
+}
+
+/* ====================== the review that is not optional ====================== */
+function startReview() {
+  const a = ST.attempts[ST.attempts.length - 1];
+  ST.rev = { todo: a.missed.slice(), q: null, done: false, ok: false,
+             unlockAt: 0, gateEnd: 0, again: {} };
+  nextRev();
+}
+function nextRev() {
+  if (!ST.rev || !ST.rev.todo.length) {
+    ST.rev = null; ST.ph = "reward"; save();
+    return rewardScreen();
+  }
+  return regate();
+}
+/* Two minutes with the book, starting now. Used both to open an item and to
+   send him back to the same one after a wrong re-check, which is the same
+   thing from the page's point of view. */
+function regate() {
+  ST.rev.gateEnd = nowms() + REREAD;
+  ST.rev.q = null;
+  ST.rev.done = false;
+  ST.rev.ok = false;
+  ST.ph = "gate";
+  save();
+  gateScreen();
+}
+function gateScreen() {
+  const id = ST.rev.todo[0];
+  const idea = BY_ID[id];
+  const again = ST.rev.again[id] || 0;
+  $("gatecount").textContent = ST.rev.todo.length +
+    (ST.rev.todo.length === 1 ? " left" : " left");
+  $("gatebox").innerHTML =
+    "<h2>Go back to your book and reread page " + idea.page + ".</h2>" +
+    "<p>" + (again
+      ? "Not that one either. Read it properly this time — the question is " +
+        "coming back."
+      : "The real one, on paper. There is nothing to tap here until the two " +
+        "minutes are up.") + "</p>" +
+    '<span class="pgbig">PAGE ' + idea.page + "</span>" +
+    '<div class="clock" id="gclock">' + mmss(over(ST.rev.gateEnd)) + "</div>" +
+    "<small>then the same idea, asked another way</small>" +
+    '<div class="act"><button class="btn p" id="gready" disabled>' +
+      "Reading…</button>" +
+    '<button class="btn o" id="ghome">Back to the start</button></div>';
+  $("gready").onclick = armRecheck;
+  $("ghome").onclick = home;
+  tick();
+  beat(true);
+  show("gate");
+}
+function armRecheck() {
+  if (!ST.rev || over(ST.rev.gateEnd) > 0) return;
+  const idea = BY_ID[ST.rev.todo[0]];
+  const v = pickVersion(idea, true);
+  markSeen(idea.id, v);
+  ST.rev.q = makeQ(idea, v);
+  ST.rev.unlockAt = nowms() + DELAY;
+  ST.ph = "recheck";
+  save();
+  qScreen();
+}
+
+/* ====================== the end of it ====================== */
+function rewardScreen() {
+  const a = ST.attempts[ST.attempts.length - 1];
+  if (!a) return home();
+  const pct = Math.round(a.score / a.of * 100);
+  /* Once. Landing here twice -- which a reload on this screen does -- must not
+     log the attempt twice or pay for it twice. */
+  const first = ST.ph === "reward";
+  if (first) {
+    ST.ph = "done";
+    if (a.pass) ST.passed = true;
+    else if (ST.fails >= MAXFAIL && !ST.passed) ST.locked = true;
+    save();
+  }
+
+  const turned = (a.missed || []).length;
+  $("rewardbox").innerHTML =
+    '<div class="ring" style="color:' + (a.pass ? "#63BE7B" : "#E0685A") + '">' +
+      a.score + '<span style="font-size:26px;color:#6B7786">/' + a.of +
+      "</span></div>" +
+    '<div class="band" style="color:' + (a.pass ? "#63BE7B" : "#E0685A") + '">' +
+      (a.pass ? "Passed" : "Not yet") + "</div>" +
+    '<div class="outof">' + pct + "% on attempt " + a.n +
+      (turned ? " · " + turned + " put right afterwards" : "") + "</div>" +
+    '<div class="review"><b>' + (a.pass
+      ? "This section is done."
+      : ST.locked ? "Ask a parent to review with you"
+                  : "Read it again, then have another go") + "</b>" +
+      (a.pass
+        ? (turned
+            ? "You missed " + turned + ", went back to the book, and got every " +
+              "one of them. That is the part that sticks."
+            : "Ten out of ten, first time, nothing to go back over.")
+        : ST.locked
+          ? "That is " + ST.fails + " attempts under " + PASS + ". The quiz is " +
+            "shut until a grown-up opens it with you — which is not a " +
+            "punishment, it is the point at which going round again on your " +
+            "own has stopped helping."
+          : "Everything you missed is settled now, but " + a.score + " out of " +
+            a.of + " is under the " + PASS + " this section asks for. Reread " +
+            "the pages and take it again — the questions come back in " +
+            "different words.") + "</div>" +
     '<div class="act">' +
-      (missed.length
-        ? '<button class="btn p" id="study3">Study the ' + missed.length +
-          " I missed</button>" +
-          (HASB ? '<button class="btn v" id="retest3">Retest just those ' +
-                  "— asked another way</button>" : "")
-        : (HASB && formNow === "a"
-            ? '<button class="btn v" id="retestall">Practice retest — ' +
-              "the whole set, another way</button>" : "")) +
-      '<button class="btn o" id="again">Run it again</button>' +
-      '<button class="btn o" id="sheet2">Open the page notes</button>' +
-      '<button class="btn o" id="pick2">Back to the start</button></div>';
-  MC.chest($("scorebox"), pct, {id: "all", boss: !partial});
-  const mine = missed.slice();
-  if ($("study3"))   $("study3").onclick   = () => reviewPass(mine);
-  if ($("retest3"))  $("retest3").onclick  = () =>
-    start({form: "b", partial: true, only: mine.map(m => m.o)});
-  if ($("retestall")) $("retestall").onclick = () => start({form: "b", partial: true});
-  $("again").onclick = () => start({form: "a"});
-  $("sheet2").onclick = studySheet;
-  $("pick2").onclick = home;
-  show("done");
+      (!a.pass && !ST.locked
+        ? '<button class="btn v" id="again">Take it again</button>' : "") +
+      (a.pass ? '<button class="btn o" id="again">Take it again</button>' : "") +
+      '<button class="btn o" id="rhome">Back to the start</button></div>';
+
+  if (first) {
+    /* A pass gets the chest, which is the ordinary Reading reward on this
+       site -- and the dragon inside it still only comes out at ten from ten
+       with no heart lost, exactly as everywhere else. A fail is recorded and
+       paid for the work, but it does not get the reveal: that is what passing
+       is for. */
+    if (a.pass) MC.chest($("rewardbox"), pct, { id: "all" });
+    else MC.clear("all", pct, {});
+  }
+  if ($("again")) $("again").onclick = function () {
+    if (ST.locked) return home();
+    startAttempt();
+  };
+  $("rhome").onclick = home;
+  beat(false);
+  show("reward");
+}
+
+/* ====================== the grown-up's side ====================== */
+var pinFor = "parent";
+function parentGate() { pinFor = "parent"; pinScreen(""); }
+function unlockGate() { pinFor = "unlock"; pinScreen(""); }
+function pinScreen(msg) {
+  $("pcount").textContent = pinFor === "unlock" ? "Unlock" : "Four digits";
+  $("pbody").innerHTML =
+    '<div class="plock"><h3>' +
+      (pinFor === "unlock" ? "Open it again" : "For a parent") + "</h3>" +
+    "<p>" + (pinFor === "unlock"
+      ? "Go through the pages together first. The four digits clear the two " +
+        "failed attempts and let him start again."
+      : "Four digits. Everything behind here is a record of his attempts, " +
+        "not part of the game.") + "</p>" +
+    '<input id="pin" inputmode="numeric" maxlength="4" autocomplete="off" ' +
+      'aria-label="Four-digit code">' +
+    (msg ? '<div class="no">' + esc(msg) + "</div>" : "") +
+    '<div class="act"><button class="btn v" id="pgo">Open</button>' +
+    '<button class="btn o" id="pcancel">Never mind</button></div></div>';
+  $("pgo").onclick = function () {
+    const v = $("pin") ? $("pin").value : "";
+    if (!pinOK(v)) return pinScreen("That is not it. Try again.");
+    if (pinFor === "unlock") {
+      ST.locked = false; ST.fails = 0;
+      ST.unlocks = (ST.unlocks || 0) + 1;
+      save();
+      return home();
+    }
+    attemptsScreen();
+  };
+  $("pcancel").onclick = home;
+  beat(false);
+  show("parent");
+}
+
+function attemptsScreen() {
+  const n = ST.attempts.length;
+  $("pcount").textContent = n + (n === 1 ? " attempt" : " attempts");
+  if (!n) {
+    $("pbody").innerHTML = '<div class="att"><div class="arow">' +
+      "<p>Nothing yet. This fills in as he takes it.</p></div></div>";
+    show("parent");
+    return;
+  }
+  const day = function (t) {
+    try {
+      return new Date(t).toLocaleDateString(undefined,
+        { month: "short", day: "numeric" }) + ", " +
+        new Date(t).toLocaleTimeString(undefined,
+        { hour: "numeric", minute: "2-digit" });
+    } catch (e) { return ""; }
+  };
+  let html = '<div class="att">';
+  for (let i = n - 1; i >= 0; i--) {
+    const a = ST.attempts[i];
+    const timed = (a.answers || []).filter(function (x) {
+      return typeof x.ms === "number" && x.ms >= 0;
+    });
+    const avg = timed.length
+      ? (timed.reduce(function (s, x) { return s + x.ms; }, 0) / timed.length / 1000)
+      : null;
+    const fast = timed.filter(function (x) { return x.ms < FAST; });
+    /* Named by what was asked, not by the id. "calm (p154)" means something to
+       whoever wrote the bank and nothing at all to a parent trying to work out
+       what their child did not know. */
+    const missedNames = (a.missed || []).map(function (id) {
+      const idea = BY_ID[id];
+      const first = (idea.versions[0] || {}).q || id;
+      return "p" + idea.page + " — " +
+             (first.length > 64 ? first.slice(0, 61) + "…" : first);
+    });
+    html += '<div class="arow"><div class="h"><b>' + a.score + " of " + a.of +
+      '</b><span class="c ' + (a.pass ? "pass" : "fail") + '">' +
+      (a.pass ? "PASS" : "UNDER " + PASS) + "</span>" +
+      '<span class="c">attempt ' + a.n + "</span>" +
+      (fast.length ? '<span class="c fast">' + fast.length + " FAST</span>" : "") +
+      "</div>" +
+      "<p>" + esc(day(a.t)) + " · " +
+      (avg == null ? "no timings" : "answered in " + avg.toFixed(1) +
+       "s on average after the buttons woke up") +
+      (fast.length ? " · " + fast.length + " inside " + (FAST / 1000) +
+       "s of unlocking" : "") + "</p>" +
+      "<p>" + (missedNames.length
+        ? "Missed: " + esc(missedNames.join(", "))
+        : "Nothing missed.") + "</p>";
+    if (a.cp && a.cp.length) {
+      html += '<div class="stk">';
+      for (let c = 0; c < a.cp.length; c++) {
+        const card = CPS[c] || { after: "?", questions: [] };
+        html += "<b>Stop and think · after page " + card.after + "</b>";
+        html += a.cp[c].map(function (ans, qi) {
+          return "<i>" + esc((card.questions[qi] || "").replace(/\?$/, "")) +
+                 "</i> — " + esc(ans);
+        }).join("<br>");
+      }
+      html += "</div>";
+    }
+    html += "</div>";
+  }
+  html += "</div>";
+  if (ST.locked) {
+    html += '<div class="act"><button class="btn v" id="punlock">' +
+      "Clear the lock and let him start again</button></div>";
+  }
+  html += '<div class="act"><button class="btn o" id="pdone">Close</button></div>';
+  $("pbody").innerHTML = html;
+  if ($("punlock")) $("punlock").onclick = function () {
+    ST.locked = false; ST.fails = 0;
+    ST.unlocks = (ST.unlocks || 0) + 1;
+    save();
+    home();
+  };
+  $("pdone").onclick = home;
+  show("parent");
+}
+
+/* ====================== the clock, drawn ====================== */
+var TIMER = null;
+function beat(on) {
+  if (TIMER) { try { clearInterval(TIMER); } catch (e) {} TIMER = null; }
+  if (on && typeof setInterval === "function") TIMER = setInterval(tick, 250);
+}
+/* A plain function, called by the interval and by every screen that opens, so
+   what is on the page is right before the first beat arrives -- and so the
+   suite can step the clock by hand instead of waiting on real seconds. */
+function tick() {
+  if (ST.ph === "quiz" || ST.ph === "recheck") {
+    const ms = over(unlockAt());
+    const w = $("wait");
+    if (w && !cardLocked) {
+      if (ms > 0) {
+        w.className = "wait";
+        w.innerHTML = '<span class="num">' + Math.ceil(ms / 1000) +
+          "</span><span>Read it again while you wait</span>";
+      } else {
+        w.className = "wait open";
+        w.innerHTML = "<span>Go ahead — one tap, and that is your answer</span>";
+      }
+    }
+    if (ms <= 0 && !cardLocked) {
+      const bs = document.querySelectorAll("#card .opt");
+      for (let i = 0; i < bs.length; i++) bs[i].disabled = false;
+      beat(false);
+    }
+  } else if (ST.ph === "gate") {
+    const ms = over(ST.rev ? ST.rev.gateEnd : 0);
+    const g = $("gclock");
+    if (g) { g.textContent = mmss(ms); if (ms <= 0) g.className = "clock done"; }
+    const b = $("gready");
+    if (b && ms <= 0) {
+      b.disabled = false;
+      b.textContent = "I have reread it — ask me";
+      beat(false);
+    }
+  }
 }
 
 $("quit").onclick = home;
-$("sback").onclick = home;
-$("rback").onclick = home;
-$("studybtn").onclick = studySheet;
-home();
+$("cpback").onclick = home;
+$("pback").onclick = home;
+
+ST = loadST();
+route();
 </script>
 </body>
 </html>

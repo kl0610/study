@@ -329,9 +329,36 @@ def check(spec, src):
 
 
 def main():
-    spec_name = MINE[0] if MINE else "dq_quiz_p1_12.json"
-    out_dir = MINE[1] if len(MINE) > 1 else "dq-p1-12"
-    spec = json.load(io.open(os.path.join(HERE, spec_name), encoding="utf-8"))
+    args = [a for a in MINE if not a.startswith("--")]
+    pin = None
+    for i, a in enumerate(MINE):
+        if a == "--pin" and i + 1 < len(MINE):
+            pin = MINE[i + 1]
+            args = [x for x in args if x != pin]
+        elif a.startswith("--pin="):
+            pin = a.split("=", 1)[1]
+    spec_name = args[0] if args else "dq_quiz_p1_12.json"
+    out_dir = args[1] if len(args) > 1 else "dq-p1-12"
+    spec_path = os.path.join(HERE, spec_name)
+    spec = json.load(io.open(spec_path, encoding="utf-8"))
+
+    # A spec that has been replaced by another build of the same folder. The
+    # 151-158 quiz was rebuilt in mastery mode from its own bank, and the old
+    # spec still sits here as the record of what was asked before -- running
+    # it would quietly put the old app back over the new one.
+    if spec.get("retired"):
+        raise SystemExit("  %s is retired: %s" % (spec_name, spec["retired"]))
+
+    # Mastery mode is a different shell and a different set of rules, opted
+    # into per section by one flag. Everything without the flag goes the way
+    # it always has.
+    if spec.get("mode") == "mastery":
+        import dq_mastery
+        return dq_mastery.build(spec, HERE, ROOT, out_dir, pin=pin,
+                                spec_path=spec_path)
+    if pin is not None:
+        raise SystemExit("  --pin only means something in mastery mode")
+
     src = json.load(io.open(os.path.join(HERE, spec["from"]), encoding="utf-8"))
     check(spec, src)
 
