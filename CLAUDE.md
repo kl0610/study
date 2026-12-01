@@ -523,13 +523,27 @@ opt-in per section: `"mode": "mastery"` in the spec sends `gen_dq.py` to
 behaves exactly as it always has. Turning it on everywhere would turn a study
 aid into an exam every evening, which is not what it is for.
 
-**What it does.** Three Stop and Think cards first -- the same three questions
-he writes on sticky notes with the book, in order, five words a box, and
-nothing marks them or tells him they are wrong. The quiz does not open until
-all three are done. Then ten questions, one per idea. Ten seconds before the
-answers can be tapped at all, with the count on the card. One tap each: the
-card locks, and a wrong tap does **not** reveal the right answer -- it says
-"Check page 157." Eight of ten passes.
+**What it does.** Three Stop and Think cards first, in order. Each carries the
+same three reading-habit questions -- the ones he asks himself with the book --
+printed word for word as the heading over that week's example of each. The quiz
+does not open until all three cards are answered. Then ten questions, one per
+idea. Ten seconds before the answers can be tapped at all, with the count on
+the card. One tap each: the card locks, and a wrong tap does **not** reveal the
+right answer -- it says "Check page 157." Eight of ten passes.
+
+**The cards are multiple choice, and they are practice.** They were three boxes
+he typed into, gated on a five-word minimum, until 1 December 2026. Nothing
+here can read a sentence and nothing here pretends to, so the only thing that
+gate measured was whether he had typed -- five words about anything at all
+passed it. Multiple choice can at least be wrong. They run under the quiz's
+rules: a ten-second hold on the card, one tap a question, no reveal, and a
+wrong tap names the stretch ("Check pages 153-155.") rather than the answer.
+But they are not in the ten, a miss on one owes no reread and costs no heart,
+and nothing about them reaches the engine at all -- not `MC.wrong`, not even
+`MC.note`, because that log is about the quiz and a practice card in it would
+read as a miss he owed something for. A right one rings the bell, because that
+part is free. The parent panel shows them: the habit, what he picked, right or
+wrong, and how long he took.
 
 **Any miss owes a review, pass or fail.** Two minutes with the real book on
 the page that holds the answer, nothing to tap until they are up, and then the
@@ -584,13 +598,16 @@ hash, `--pin` recomputes it, and the plain digits are only ever typed at the
 command line. Anyone who reads the source can work it out, and the person it
 is meant to stop is ten and is looking at the screen.
 
-**One exemption, counted.** The 151-158 bank arrived finished, with "use the
-questions exactly as written". It does not meet the rule that an answer must
-not be findable from its shape: the correct option is the longest on 21 of its
-27 multiple-choice wordings, and four of its five true/false answers are
-False. Fixing that means rewriting what was handed over, so it is measured
-instead, in the spec's `verbatim` block -- and the build refuses the moment a
-count stops matching, so it is an exemption for one known bank rather than a
+**One exemption, counted.** Both banks arrived finished, with "use the
+questions exactly as written" -- the ten quiz ideas on 30 November 2026 and the
+nine Stop and Think questions on 1 December. Neither meets the rule that an
+answer must not be findable from its shape: the correct option is the longest
+on 21 of the quiz's 27 multiple-choice wordings and on **all nine** of the
+cards, and four of the five true/false answers are False. Fixing that means
+rewriting what was handed over, so it is measured instead, in the spec's
+`verbatim` block, with the cards counted separately from the quiz so a pattern
+in one cannot hide behind the other's total -- and the build refuses the moment
+a count stops matching, so it is an exemption for two known banks rather than a
 hole in the rule.
 
 **The hub groups fold.** A book heading is a button now: it folds its sections

@@ -17,8 +17,18 @@ Mastery mode is the other thing: a section he is held to. It was asked for on
 30 November 2026 for pages 151-158 and it is opt-in per section, because
 turning it on everywhere would turn a study aid into an exam every night.
 
-  Three Stop and Think cards first, in order, five words a box, nobody marking
-  them. The quiz does not open until all three are done.
+  Three Stop and Think cards first, in order: the same three reading-habit
+  questions on each, asked as multiple choice. Ten seconds before the answers
+  can be tapped, one tap each, and a wrong tap names the pages rather than the
+  answer -- the quiz's rules, on practice that is not scored. They do not count
+  towards the ten and a miss on one owes no reread. The quiz does not open
+  until all three cards are answered.
+
+  (They were three boxes he typed into until 30 November 2026, gated on a word
+  count. Nothing could read what he wrote, so nothing could tell a sentence
+  about the reading from five words about anything at all, and the only thing
+  the gate really measured was whether he had typed. Multiple choice can at
+  least be wrong.)
 
   Ten questions, one per idea, questions AND options shuffled. Ten seconds
   before the answers can be tapped. One tap each, and a wrong tap does not
@@ -209,20 +219,38 @@ def check(spec, src=None):
                    % (", ".join(str(b) for b in back), pages))
 
     # ---- the checkpoints ----
+    # They were three boxes he typed into until 30 November 2026, counted by
+    # words and never read by anything. They are multiple choice now, asked
+    # and marked like a quiz question -- but still practice: they do not count
+    # towards the ten, and a miss on one does not send him back to the book.
     cps = spec["checkpoints"]
     CPR = spec["checkpointRules"]
+    cp_n = cp_long = cp_short = 0
     if len(cps) < 1:
         bad.append("mastery mode gates the quiz behind the Stop and Think "
                    "cards, and there are none")
     if CPR.get("graded"):
-        bad.append("checkpointRules.graded is true. Nothing here marks a "
-                   "written answer, and a page that says it does is lying "
-                   "to him")
-    if not isinstance(CPR.get("minWordsPerAnswer"), int) or \
-            CPR["minWordsPerAnswer"] < 1:
-        bad.append("checkpointRules.minWordsPerAnswer is %r"
-                   % CPR.get("minWordsPerAnswer"))
-    first_qs = None
+        bad.append("checkpointRules.graded is true. These are practice at a "
+                   "reading habit, and a page that calls them a grade is "
+                   "telling him something untrue about itself")
+    if CPR.get("countsTowardScore"):
+        bad.append("checkpointRules.countsTowardScore is true. The pass mark "
+                   "is out of the %d quiz questions and nothing else"
+                   % R["questionsPerAttempt"])
+    if not CPR.get("oneTry"):
+        bad.append("checkpointRules.oneTry is %r, and the card gives one tap "
+                   "like every other question here" % CPR.get("oneTry"))
+    if not isinstance(CPR.get("answerDelaySeconds"), int) or \
+            CPR["answerDelaySeconds"] < 1:
+        bad.append("checkpointRules.answerDelaySeconds is %r"
+                   % CPR.get("answerDelaySeconds"))
+    if "minWordsPerAnswer" in CPR:
+        bad.append("checkpointRules still carries minWordsPerAnswer. The "
+                   "cards are multiple choice now; nothing counts words, and "
+                   "a rule nothing enforces is a rule the next person will "
+                   "trust")
+
+    first_habits = None
     for n, c in enumerate(cps):
         cl = "checkpoint %d" % (n + 1)
         if not isinstance(c.get("after"), int):
@@ -231,22 +259,64 @@ def check(spec, src=None):
         if not str(c.get("pages") or "").strip():
             bad.append("%s names no page range" % cl)
         qs = c.get("questions") or []
-        hs = c.get("hints") or []
         if not qs:
             bad.append("%s asks nothing" % cl)
-        if len(hs) != len(qs):
-            bad.append("%s has %d questions and %d hints"
-                       % (cl, len(qs), len(hs)))
-        # Three boxes on every card, the same three, because the routine is
-        # the point: he is learning to stop and ask himself these, and a card
-        # that asked something else would break the habit it is building.
-        if first_qs is None:
-            first_qs = list(qs)
-        elif list(qs) != first_qs:
-            bad.append("%s asks a different set of questions from the first "
-                       "card. Every card asks the same three on purpose" % cl)
         if len(qs) > 3:
-            bad.append("%s has %d boxes, and the page draws three" % (cl, len(qs)))
+            bad.append("%s has %d questions, and the card draws three"
+                       % (cl, len(qs)))
+        if any(isinstance(q, str) for q in qs):
+            bad.append("%s is still in the old shape -- a list of sentences "
+                       "to type answers to. A question is an object now, with "
+                       "habit, type, q, answer, wrong and pages" % cl)
+            continue
+
+        habits = []
+        for k, q in enumerate(qs):
+            ql = "%s q%d" % (cl, k + 1)
+            habits.append(q.get("habit"))
+            # The habit is the heading the card prints word for word. It is
+            # the routine he does with the book, and a card that paraphrased
+            # it would be teaching him a different one.
+            if not str(q.get("habit") or "").strip():
+                bad.append("%s has no habit heading" % ql)
+            if q.get("type") not in ("mc", "tf"):
+                bad.append("%s is type %r, and the card draws mc and tf"
+                           % (ql, q.get("type")))
+                continue
+            if not str(q.get("q") or "").strip():
+                bad.append("%s has no question" % ql)
+            if not str(q.get("answer") or "").strip():
+                bad.append("%s has no answer" % ql)
+            # A wrong tap says "Check pages 151-152" and nothing else, so the
+            # pages are the only way back and every question needs them.
+            if not str(q.get("pages") or "").strip():
+                bad.append("%s names no pages, and a wrong tap has nothing "
+                           "to send him to" % ql)
+            wrong = q.get("wrong") or []
+            want = 1 if q.get("type") == "tf" else 3
+            if len(wrong) != want:
+                bad.append("%s is type %s and offers %d wrong answer(s), "
+                           "which has to be %d"
+                           % (ql, q.get("type"), len(wrong), want))
+            o = opts_of(q)
+            if len(set(o)) != len(o):
+                bad.append("%s offers the same option twice: %s" % (ql, o))
+            if wrong:
+                cp_n += 1
+                ans = str(q.get("answer", ""))
+                if len(ans) > max(len(str(w)) for w in wrong):
+                    cp_long += 1
+                if len(ans) < min(len(str(w)) for w in wrong):
+                    cp_short += 1
+
+        # The same three habits on every card, in the same order, because the
+        # routine is the point: he is learning to stop and ask himself these.
+        if first_habits is None:
+            first_habits = habits
+        elif habits != first_habits:
+            bad.append("%s asks a different set of habits from the first "
+                       "card. Every card asks the same three on purpose: %s"
+                       % (cl, first_habits))
 
     # ---- the one exemption, measured ----
     V = spec.get("verbatim") or {}
@@ -274,6 +344,27 @@ def check(spec, src=None):
                        "multiple-choice wordings, and %d is the most this "
                        "allows: %s"
                        % (len(shortest), nmc, cap, ", ".join(shortest[:5])))
+    # The Stop and Think cards are counted on their own, because they are a
+    # separate bank written at a separate time and lumping them in would let a
+    # pattern in one hide behind the other's total.
+    cp_cap = max(1, cp_n // 3)
+    if cp_long > cp_cap:
+        if V.get("cpLongestAnswer") == cp_long and V.get("ofCp") == cp_n:
+            pass
+        else:
+            bad.append("on the Stop and Think cards the correct answer is the "
+                       "longest option on %d of %d questions, and %d is the "
+                       "most this allows. Declare it as "
+                       '"verbatim": {"cpLongestAnswer": %d, "ofCp": %d} if '
+                       "the cards may not be rewritten"
+                       % (cp_long, cp_n, cp_cap, cp_long, cp_n))
+    if cp_short > cp_cap:
+        if V.get("cpShortestAnswer") == cp_short and V.get("ofCp") == cp_n:
+            pass
+        else:
+            bad.append("on the Stop and Think cards the correct answer is the "
+                       "shortest option on %d of %d questions" % (cp_short, cp_n))
+
     if ntf:
         top = max(tf_ans.values())
         if top * 3 > ntf * 2:
@@ -291,7 +382,7 @@ def check(spec, src=None):
         raise SystemExit("  refusing to build:\n    " + "\n    ".join(bad))
 
     return {"nmc": nmc, "ntf": ntf, "longest": longest, "shortest": shortest,
-            "tf": tf_ans, "pages": pages}
+            "tf": tf_ans, "pages": pages, "cp_n": cp_n, "cp_long": cp_long}
 
 
 def build(spec, here, root, out_dir, pin=None, spec_path=None):
@@ -345,14 +436,17 @@ def build(spec, here, root, out_dir, pin=None, spec_path=None):
           % (R["rereadSeconds"] // 60, R["rereadSeconds"] % 60))
     print("    %d attempts under %d and it locks behind four digits"
           % (R["maxFailedAttemptsBeforeParent"], R["passScore"]))
-    print("    %d Stop and Think cards gate it, %d words a box"
-          % (len(spec["checkpoints"]),
-             spec["checkpointRules"]["minWordsPerAnswer"]))
+    print("    %d Stop and Think cards gate it, %d multiple-choice questions "
+          "between them, not scored"
+          % (len(spec["checkpoints"]), stats["cp_n"]))
     print("    ideas listed in page order, %s to %s"
           % (stats["pages"][0], stats["pages"][-1]))
     if stats["longest"]:
         print("    NOTE: the answer is the longest option on %d of %d "
               "multiple-choice wordings" % (len(stats["longest"]), stats["nmc"]))
+    if stats["cp_long"]:
+        print("    NOTE: and on %d of the %d Stop and Think questions"
+              % (stats["cp_long"], stats["cp_n"]))
     if stats["ntf"]:
         print("    NOTE: true/false answers run %s"
               % ", ".join("%s x%d" % (k, v) for k, v in

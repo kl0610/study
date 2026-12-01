@@ -115,23 +115,30 @@ footer{color:#7E8DA2;font-size:13px;text-align:center;margin-top:18px}
 .gate .clock.done{color:#2F6B33}
 .gate small{display:block;color:var(--soft);font-size:13px;margin-top:2px}
 
-/* Stop and Think. Three boxes he writes in, nobody marks them, and the page
-   says so where he can read it. */
+/* Stop and Think. Three multiple-choice questions a card, one for each of the
+   three things he asks himself with the book. The habit is the heading and
+   the question sits under it, because the habit is the thing being learnt and
+   the question is only this week's example of it. */
 .cpcard{background:var(--card);border:1.5px solid var(--line);border-left:6px solid var(--sky);
   border-radius:16px;padding:15px 16px;margin-bottom:12px}
 .cpcard.done{border-left-color:var(--lime)}
 .cpcard .tag{display:block;font-size:11.5px;letter-spacing:1.3px;text-transform:uppercase;
   color:var(--soft);font-family:ui-monospace,Menlo,Consolas,monospace;margin-bottom:6px}
 .cpcard h3{margin:0 0 12px;font-size:17px}
-.cpq{margin:0 0 14px}
-.cpq label{display:block;font-size:15.5px;font-weight:700;margin-bottom:3px}
-.cpq .chint{display:block;color:var(--soft);font-size:13px;margin-bottom:6px}
-.cpq textarea{width:100%;min-height:68px;border:1.5px solid var(--line);border-radius:12px;
-  padding:10px 12px;font:inherit;font-size:15.5px;color:var(--ink);background:#FFF;resize:vertical}
-.cpq .said{margin:0;font-size:15px;line-height:1.5;background:#F3F0E7;border-radius:11px;padding:9px 12px}
+.cpq{margin:0 0 20px}
+.cpq:last-of-type{margin-bottom:6px}
+.cpq label{display:block;font:800 11.5px ui-monospace,Menlo,Consolas,monospace;
+  letter-spacing:1.1px;text-transform:uppercase;color:#4E7FA3;margin-bottom:5px}
+.cpcard.done .cpq label{color:var(--soft)}
+.cpq .cpask{margin:0 0 10px;font-size:16.5px;line-height:1.4}
+.cpq .said{margin:0;font-size:15px;line-height:1.5;background:#F3F0E7;border-radius:11px;
+  padding:9px 12px}
+.cpq .said.yes{background:#E8F5E6;color:#2F6B33}
+.cpq .said.no{background:#FBECEA;color:#9A3B30}
+.cpfb:empty{display:none}
 .cpnote{font-size:13.5px;color:var(--soft);line-height:1.5;margin:0 0 12px}
-.cpwarn{background:#FBF3E4;border-left:4px solid var(--amber);border-radius:0 12px 12px 0;
-  padding:10px 12px;font-size:14px;color:#6E5424;margin-top:10px}
+.cpleft{margin:0;text-align:center;font:700 13px ui-monospace,Menlo,Consolas,monospace;
+  letter-spacing:.04em;color:var(--soft)}
 
 /* The parent's side. A plain table of what happened, and a four-digit lock in
    front of it -- a speed bump against a ten-year-old, and nothing more. */
@@ -2106,49 +2113,135 @@ const DATA = {
    "after": 152,
    "pages": "151-152",
    "questions": [
-    "Who or what were the pages I just read about?",
-    "What surprised me about the pages I read?",
-    "What do I think is going to happen next?"
-   ],
-   "hints": [
-    "(Hint: the boar hunt, and who got stuck)",
-    "(Hint: what happened to Sancho)",
-    "(Hint: the lights and figures in the woods)"
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 151–152 mostly about?",
+     "answer": "A boar hunt where Sancho ends up stuck in a tree",
+     "wrong": [
+      "Sancho ruling his island",
+      "Don Quixote fighting the windmills",
+      "A wedding at the Duke's castle"
+     ],
+     "pages": "151-152"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "Which of these was the big surprise in pages 151–152?",
+     "answer": "Sancho slipped and got stuck hanging from a branch by his clothes",
+     "wrong": [
+      "The boar became Sancho's pet",
+      "Don Quixote refused to go on the hunt",
+      "The Duchess killed the boar with a sword"
+     ],
+     "pages": "152"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "At the end of page 152, the woods light up, trumpets blare, and ghostly figures appear. What is most likely about to happen?",
+     "answer": "Some kind of magical-looking visit or show for Don Quixote",
+     "wrong": [
+      "Everyone goes to sleep",
+      "Sancho is made a governor right away",
+      "Don Quixote rides home to his village"
+     ],
+     "pages": "152"
+    }
    ]
   },
   {
    "after": 155,
    "pages": "153-155",
    "questions": [
-    "Who or what were the pages I just read about?",
-    "What surprised me about the pages I read?",
-    "What do I think is going to happen next?"
-   ],
-   "hints": [
-    "(Hint: the visitors who came out of the woods)",
-    "(Hint: who the veiled figure turned out to be)",
-    "(Hint: how Sancho will feel about Merlin's plan)"
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 153–155 mostly about?",
+     "answer": "Strange visitors arriving with a message about how to free Dulcinea",
+     "wrong": [
+      "The hunters cooking the boar",
+      "Sancho fixing his torn clothes",
+      "Don Quixote writing a letter to Dulcinea"
+     ],
+     "pages": "153-155"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "What was the biggest surprise in pages 153–155?",
+     "answer": "Merlin says Sancho must get 3,300 lashes to break Dulcinea's spell",
+     "wrong": [
+      "The Devil was afraid of Sancho",
+      "Dulcinea arrived riding the boar",
+      "Don Quixote ran away from the wagons"
+     ],
+     "pages": "155"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Think about what Sancho is usually like. How will he probably react to Merlin's plan?",
+     "answer": "He will refuse, because Sancho usually tries to avoid getting hurt",
+     "wrong": [
+      "He will agree right away, happily",
+      "He will ask for 6,600 lashes instead",
+      "He will fight Merlin with a sword"
+     ],
+     "pages": "155"
+    }
    ]
   },
   {
    "after": 158,
    "pages": "156-158",
    "questions": [
-    "Who or what were the pages I just read about?",
-    "What surprised me about the pages I read?",
-    "What do I think is going to happen next?"
-   ],
-   "hints": [
-    "(Hint: Sancho, Don Quixote, and \"Dulcinea\")",
-    "(Hint: how \"Dulcinea\" talks to Sancho)",
-    "(Hint: will Sancho agree to the lashes?)"
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 156–158 mostly about?",
+     "answer": "Sancho refusing the lashes while Don Quixote and \"Dulcinea\" try to make him agree",
+     "wrong": [
+      "Don Quixote and Sancho leaving the castle",
+      "The Duke teaching Sancho how to govern",
+      "Merlin turning into a boar"
+     ],
+     "pages": "157-158"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "What was most surprising about how \"Dulcinea\" spoke to Sancho?",
+     "answer": "She called him rude names instead of asking him kindly",
+     "wrong": [
+      "She offered him gold coins",
+      "She thanked him and left",
+      "She spoke only in another language"
+     ],
+     "pages": "157-158"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Page 158 ends while Sancho is still arguing. What do you think will happen next?",
+     "answer": "The others keep pushing Sancho until he has to decide",
+     "wrong": [
+      "Merlin gives up and leaves",
+      "Don Quixote takes the lashes himself",
+      "\"Dulcinea\" goes home happy without any lashes"
+     ],
+     "pages": "158"
+    }
    ]
   }
  ],
  "checkpointRules": {
-  "minWordsPerAnswer": 5,
   "graded": false,
-  "note": "Self-check, not validated. Answers are saved for the parent view."
+  "countsTowardScore": false,
+  "oneTry": true,
+  "answerDelaySeconds": 10,
+  "note": "Multiple choice. Practice for the three reading-habit questions; logged for the parent view, not scored."
  }
 };
 
@@ -2165,7 +2258,10 @@ const BY_ID = {};
 IDEAS.forEach(function (i) { BY_ID[i.id] = i; });
 const CPS = DATA.checkpoints || [];
 const CPR = DATA.checkpointRules || {};
-const MINW = CPR.minWordsPerAnswer || 5;
+/* The cards get their own hold, from their own rules, because they are their
+   own bank -- but it is the same ten seconds, and for the same reason. */
+const CPDELAY = (CPR.answerDelaySeconds == null ? R.answerDelaySeconds
+                                               : CPR.answerDelaySeconds) * 1000;
 const PASS = R.passScore;
 const DELAY = R.answerDelaySeconds * 1000;
 const REREAD = R.rereadSeconds * 1000;
@@ -2194,8 +2290,6 @@ function shuffle(a) {
   }
   return a;
 }
-
-const words = s => (String(s).trim().match(/\S+/g) || []).length;
 
 /* ---------- the clock ----------
    Every wait is stored as the moment it ends, never as the seconds left. A
@@ -2258,7 +2352,7 @@ var cardLocked = false;
 
 const PHASES = ["cp", "ready", "quiz", "score", "gate", "recheck", "reward", "done"];
 function fresh() {
-  return { v: 1, cp: [], draft: ["", "", ""], seen: {}, prevAttempt: {},
+  return { v: 1, cp: [], cpnow: null, seen: {}, prevAttempt: {},
            attempts: [], fails: 0, locked: false, passed: false, unlocks: 0,
            ph: CPS.length ? "cp" : "ready", run: null, rev: null };
 }
@@ -2274,7 +2368,11 @@ function loadST() {
   if (!s.prevAttempt || typeof s.prevAttempt !== "object") s.prevAttempt = {};
   if (!Array.isArray(s.cp)) s.cp = [];
   if (!Array.isArray(s.attempts)) s.attempts = [];
-  if (!Array.isArray(s.draft) || s.draft.length !== 3) s.draft = ["", "", ""];
+  /* `draft` was the three boxes he typed into, before the cards were multiple
+     choice. A save from then keeps its finished cards -- those are answers he
+     gave and the parent view still shows them -- and loses only the half-typed
+     one, which has nothing to go into any more. */
+  delete s.draft;
   if (typeof s.fails !== "number" || s.fails < 0) s.fails = 0;
   if (PHASES.indexOf(s.ph) < 0) s.ph = s.cp.length < CPS.length ? "cp" : "ready";
   return s;
@@ -2362,8 +2460,8 @@ function home() {
       '<span class="tag">First · ' + CPS.length + " cards</span>" +
       "<h3>Stop and Think</h3>" +
       "<p>Three short cards, the same three questions on each, one for every " +
-      "stretch you read. Nobody marks them. The quiz opens when all three " +
-      "are done.</p>" +
+      "stretch you read. They are practice — they count for nothing, and " +
+      "missing one costs nothing. The quiz opens when all three are done.</p>" +
       '<span class="go">' + (ST.cp.length ? "Carry on" : "Start") + " &rsaquo;</span>" +
       '<span class="badge">' + ST.cp.length + " of " + CPS.length + " done</span></button>";
   } else if (ST.ph === "quiz" && ST.run) {
@@ -2451,76 +2549,161 @@ function route() {
   return home();
 }
 
-/* ====================== Stop and Think ====================== */
-function cpScreen() {
-  if (ST.cp.length >= CPS.length) { ST.ph = "ready"; save(); return home(); }
-  const k = ST.cp.length, c = CPS[k];
-  $("cpcount").textContent = "Card " + (k + 1) + " of " + CPS.length;
+/* ====================== Stop and Think ======================
+   Three cards, in order, the same three reading-habit questions on each. They
+   used to be boxes he typed into, gated on a word count -- which measured
+   whether he had typed and nothing else, because nothing here can read a
+   sentence and nothing here pretends to. They are multiple choice now, asked
+   under the quiz's rules: ten seconds before the answers wake up, one tap,
+   and a wrong tap names the pages rather than the answer.
 
-  /* The ones already done stay on the page, read-only. He wrote them, and the
-     third card asks what he thinks happens next after he has guessed twice
-     already -- seeing those guesses is most of the point of the routine. */
-  let html = "";
-  for (let d = 0; d < ST.cp.length; d++) {
-    const dc = CPS[d], done = ST.cp[d];
-    html += '<div class="cpcard done"><span class="tag">Done · pages ' +
-      esc(dc.pages) + '</span><h3>After page ' + dc.after + "</h3>" +
-      dc.questions.map(function (qq, i) {
-        return '<div class="cpq"><label>' + esc(qq) + "</label>" +
-               '<p class="said">' + esc(done.a[i] || "") + "</p></div>";
-      }).join("") + "</div>";
-  }
+   They are still practice. They are not in the ten, a miss on one owes no
+   reread, and the only thing finishing them does is open the quiz. */
 
-  html += '<div class="cpcard"><span class="tag">Now · pages ' + esc(c.pages) +
-    '</span><h3>After page ' + c.after + "</h3>" +
-    '<p class="cpnote">Your own words, and nothing here marks them or tells ' +
-    "you they are wrong — they are notes to yourself, the same three every " +
-    "time, so you get into the habit of stopping. A full sentence each " +
-    "(at least " + MINW + " words) and the card is done.</p>" +
-    c.questions.map(function (qq, i) {
-      return '<div class="cpq"><label>' + esc(qq) + "</label>" +
-             '<span class="chint">' + esc((c.hints || [])[i] || "") + "</span>" +
-             '<textarea id="cpa' + i + '" rows="3">' +
-             esc(ST.draft[i] || "") + "</textarea></div>";
-    }).join("") +
-    '<div id="cpwarn"></div>' +
-    '<div class="act"><button class="btn v" id="cpdone">Mark this card done</button>' +
-    '<button class="btn o" id="cphome">Back to the start</button></div></div>';
-
-  $("cplist").innerHTML = html;
-  for (let i = 0; i < c.questions.length; i++) {
-    const box = $("cpa" + i);
-    if (box) box.oninput = function () { keepDraft(); };
-  }
-  $("cpdone").onclick = cpDone;
-  $("cphome").onclick = home;
-  beat(false);
-  show("cp");
-}
-function keepDraft() {
-  for (let i = 0; i < 3; i++) {
-    const box = $("cpa" + i);
-    if (box) ST.draft[i] = box.value || "";
-  }
+/* The card he is on, shuffled and dated the moment it opens, so a reload puts
+   the same options back in the same places with the same clock running. */
+function cpArm(k) {
+  const c = CPS[k];
+  ST.cpnow = {
+    k: k,
+    unlockAt: nowms() + CPDELAY,
+    qs: c.questions.map(function (q) {
+      const opts = shuffle([q.answer].concat(q.wrong || []));
+      return { opts: opts, a: opts.indexOf(q.answer) };
+    }),
+    got: c.questions.map(function () { return null; })
+  };
   save();
 }
+
+function cpScreen() {
+  if (ST.cp.length >= CPS.length) { ST.ph = "ready"; save(); return home(); }
+  const k = ST.cp.length;
+  if (!ST.cpnow || ST.cpnow.k !== k ||
+      !ST.cpnow.qs || ST.cpnow.qs.length !== CPS[k].questions.length) cpArm(k);
+  const c = CPS[k], now = ST.cpnow;
+  $("cpcount").textContent = "Card " + (k + 1) + " of " + CPS.length;
+
+  /* The ones already answered stay on the page above, so the third card --
+     which asks what he thinks happens next, for the third time -- is read
+     next to the two guesses he has already made. */
+  let html = "";
+  for (let d = 0; d < ST.cp.length; d++) html += cpDoneCard(d);
+
+  const letters = "ABCD";
+  /* The live card is named rather than found by position. It used to be
+     ".cpcard:last-child", which a browser understands and the runnable suite's
+     small DOM does not -- so the suite could not tap a single one of these
+     buttons, and a selector that silently matches nothing looks exactly like a
+     page that will not respond. */
+  html += '<div class="cpcard" id="cpnow"><span class="tag">Now · pages ' + esc(c.pages) +
+    '</span><h3>After page ' + c.after + "</h3>" +
+    '<p class="cpnote">The same three questions you ask yourself with the ' +
+    "book. These are practice: they are not part of your ten, and getting " +
+    "one wrong costs you nothing at all.</p>" +
+    '<div class="wait" id="cpwait"></div>' +
+    c.questions.map(function (q, i) {
+      const done = now.got[i];
+      return '<div class="cpq" id="cpq' + i + '">' +
+        '<label>' + esc(q.habit) + "</label>" +
+        '<p class="cpask">' + esc(q.q) + "</p>" +
+        now.qs[i].opts.map(function (t, n) {
+          const picked = done && done.picked === t;
+          return '<button class="opt" data-i="' + i + '" data-n="' + n + '"' +
+            (done || over(now.unlockAt) > 0 ? " disabled" : "") +
+            (picked ? (done.ok ? ' class="opt good"' : ' class="opt bad"') : "") +
+            ' data-k="' + (n === now.qs[i].a ? 1 : 0) + '">' +
+            '<span class="k">' + letters[n] + '</span><span class="otext">' +
+            esc(t) + "</span></button>";
+        }).join("") +
+        '<div class="cpfb" id="cpfb' + i + '">' +
+          (done ? cpSay(q, done.ok) : "") + "</div></div>";
+    }).join("") +
+    '<div class="act" id="cpact"></div></div>';
+
+  $("cplist").innerHTML = html;
+  const bs = document.querySelectorAll("#cpnow .opt");
+  for (let b = 0; b < bs.length; b++) bs[b].onclick = function () {
+    cpPick(this, +this.dataset.i, +this.dataset.n);
+  };
+  cpAct();
+  tick();
+  beat(true);
+  show("cp");
+}
+
+/* A card that is behind him: the questions, what he put, and whether it was
+   right. Nothing to tap. */
+function cpDoneCard(d) {
+  const dc = CPS[d], done = ST.cp[d] || { a: [] };
+  return '<div class="cpcard done"><span class="tag">Done · pages ' +
+    esc(dc.pages) + '</span><h3>After page ' + dc.after + "</h3>" +
+    dc.questions.map(function (q, i) {
+      const g = done.a[i];
+      /* An older save holds what he typed, before these were multiple
+         choice. It is still his answer and it is still worth showing. */
+      if (typeof g === "string")
+        return '<div class="cpq"><label>' + esc(q.habit || q) + "</label>" +
+               '<p class="said">' + esc(g) + "</p></div>";
+      return '<div class="cpq"><label>' + esc(q.habit) + "</label>" +
+        '<p class="cpask">' + esc(q.q) + "</p>" +
+        '<p class="said ' + (g && g.ok ? "yes" : "no") + '">' +
+        (g ? esc(g.picked) + (g.ok ? " — right" : " — not that one") :
+             "not answered") + "</p></div>";
+    }).join("") + "</div>";
+}
+
+function cpSay(q, ok) {
+  return ok
+    ? '<div class="fb yes"><strong>Right.</strong>That is the one.</div>'
+    : '<div class="fb no"><strong>Not quite.</strong>Check pages ' +
+      esc(q.pages) + ".</div>";
+}
+
+function cpPick(btn, i, n) {
+  const now = ST.cpnow;
+  if (!now || now.got[i] || over(now.unlockAt) > 0) return;
+  const q = CPS[now.k].questions[i];
+  const ok = n === now.qs[i].a;
+  now.got[i] = { ok: ok, ms: nowms() - now.unlockAt,
+                 picked: now.qs[i].opts[n] };
+  /* Right gets the sound. Wrong gets nothing -- not a note, not a shake, and
+     not the answer. These do not go in the engine's miss log either: that log
+     is about the quiz, and a practice card in it would read as a miss he owes
+     something for. */
+  if (ok) MC.right();
+  save();
+
+  const row = $("cpq" + i);
+  const bs = row ? row.querySelectorAll(".opt") : [];
+  for (let b = 0; b < bs.length; b++) bs[b].disabled = true;
+  btn.classList.add(ok ? "good" : "bad");
+  $("cpfb" + i).innerHTML = cpSay(q, ok);
+  cpAct();
+}
+
+/* The way on, once all three are answered. */
+function cpAct() {
+  const now = ST.cpnow;
+  const left = now.got.filter(function (g) { return !g; }).length;
+  const last = ST.cp.length === CPS.length - 1;
+  $("cpact").innerHTML = left
+    ? '<p class="cpleft">' + left +
+      (left === 1 ? " question to go on this card" : " questions to go on this card") +
+      "</p>" +
+      '<button class="btn o" id="cphome">Back to the start</button>'
+    : '<button class="btn v" id="cpnext">' +
+      (last ? "Done — open the quiz" : "Next card") + "</button>" +
+      '<button class="btn o" id="cphome">Back to the start</button>';
+  if ($("cpnext")) $("cpnext").onclick = cpDone;
+  $("cphome").onclick = home;
+}
+
 function cpDone() {
-  keepDraft();
-  const c = CPS[ST.cp.length];
-  const thin = [];
-  for (let i = 0; i < c.questions.length; i++)
-    if (words(ST.draft[i]) < MINW) thin.push(i + 1);
-  if (thin.length) {
-    $("cpwarn").innerHTML = '<div class="cpwarn"><b>' +
-      (thin.length === 1 ? "Box " + thin[0] + " needs" : "Boxes " +
-       thin.join(" and ") + " need") +
-      " a bit more</b> — at least " + MINW + " words, a whole sentence. " +
-      "Nobody is marking what you put; the box just will not count a word or " +
-      "two as an answer.</div>";
-    return;
-  }
-  ST.cp.push({ a: ST.draft.slice(0, c.questions.length), t: nowms() });
-  ST.draft = ["", "", ""];
+  const now = ST.cpnow;
+  if (!now || now.got.filter(function (g) { return !g; }).length) return;
+  ST.cp.push({ t: nowms(), a: now.got.slice() });
+  ST.cpnow = null;
   if (ST.cp.length >= CPS.length) ST.ph = "ready";
   save();
   if (ST.cp.length >= CPS.length) return home();
@@ -2969,13 +3152,39 @@ function attemptsScreen() {
         ? "Missed: " + esc(missedNames.join(", "))
         : "Nothing missed.") + "</p>";
     if (a.cp && a.cp.length) {
-      html += '<div class="stk">';
+      const cpAll = [].concat.apply([], a.cp);
+      const cpRight = cpAll.filter(function (g) { return g && g.ok; }).length;
+      const cpTimed = cpAll.filter(function (g) {
+        return g && typeof g.ms === "number" && g.ms >= 0;
+      });
+      html += '<div class="stk"><b>Stop and think · ' +
+        (typeof cpAll[0] === "string"
+          ? "typed, before these were multiple choice"
+          : cpRight + " of " + cpAll.length + " right" +
+            /* "0.1 sec", not "0.1s": this heading is uppercased, and an S glued
+               to a digit reads as a 5. */
+            (cpTimed.length
+              ? " · " + (cpTimed.reduce(function (s, g) { return s + g.ms; },
+                              0) / cpTimed.length / 1000).toFixed(1) +
+                " sec on average" : "") +
+            " · practice, not in the score") + "</b>";
       for (let c = 0; c < a.cp.length; c++) {
         const card = CPS[c] || { after: "?", questions: [] };
-        html += "<b>Stop and think · after page " + card.after + "</b>";
-        html += a.cp[c].map(function (ans, qi) {
-          return "<i>" + esc((card.questions[qi] || "").replace(/\?$/, "")) +
-                 "</i> — " + esc(ans);
+        html += "<b>After page " + card.after + "</b>";
+        html += a.cp[c].map(function (g, qi) {
+          const q = card.questions[qi] || {};
+          /* An older attempt holds what he typed into the boxes these
+             replaced. Shown as it was written, rather than dropped. */
+          if (typeof g === "string")
+            return "<i>" + esc(String(q.habit || q || "").replace(/\?$/, "")) +
+                   "</i> — " + esc(g);
+          if (!g) return "<i>" + esc(String(q.habit || "")) + "</i> — not answered";
+          return "<i>" + esc(String(q.habit || "").replace(/\?$/, "")) + "</i> — " +
+            esc(g.picked) + ' <span class="c ' + (g.ok ? "pass" : "fail") + '">' +
+            (g.ok ? "RIGHT" : "WRONG") + "</span>" +
+            (typeof g.ms === "number" && g.ms >= 0
+              ? ' <span class="c' + (g.ms < FAST ? " fast" : "") + '">' +
+                (g.ms / 1000).toFixed(1) + "s</span>" : "");
         }).join("<br>");
       }
       html += "</div>";
@@ -3009,6 +3218,29 @@ function beat(on) {
    what is on the page is right before the first beat arrives -- and so the
    suite can step the clock by hand instead of waiting on real seconds. */
 function tick() {
+  if (ST.ph === "cp" && ST.cpnow) {
+    /* One hold for the card, not three ticking in step. All three questions
+       are on screen, so ten seconds to read the card is what it means. */
+    const ms = over(ST.cpnow.unlockAt);
+    const w = $("cpwait");
+    if (w) {
+      if (ms > 0) {
+        w.className = "wait";
+        w.innerHTML = '<span class="num">' + Math.ceil(ms / 1000) +
+          "</span><span>Read all three while you wait</span>";
+      } else {
+        w.className = "wait open";
+        w.innerHTML = "<span>Go ahead — one tap each, and that is your answer</span>";
+      }
+    }
+    if (ms <= 0) {
+      const bs = document.querySelectorAll("#cpnow .opt");
+      for (let i = 0; i < bs.length; i++)
+        if (!ST.cpnow.got[+bs[i].dataset.i]) bs[i].disabled = false;
+      beat(false);
+    }
+    return;
+  }
   if (ST.ph === "quiz" || ST.ph === "recheck") {
     const ms = over(unlockAt());
     const w = $("wait");

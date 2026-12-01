@@ -395,55 +395,143 @@
    "after": 152,
    "pages": "151-152",
    "questions": [
-    "Who or what were the pages I just read about?",
-    "What surprised me about the pages I read?",
-    "What do I think is going to happen next?"
-   ],
-   "hints": [
-    "(Hint: the boar hunt, and who got stuck)",
-    "(Hint: what happened to Sancho)",
-    "(Hint: the lights and figures in the woods)"
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 151–152 mostly about?",
+     "answer": "A boar hunt where Sancho ends up stuck in a tree",
+     "wrong": [
+      "Sancho ruling his island",
+      "Don Quixote fighting the windmills",
+      "A wedding at the Duke's castle"
+     ],
+     "pages": "151-152"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "Which of these was the big surprise in pages 151–152?",
+     "answer": "Sancho slipped and got stuck hanging from a branch by his clothes",
+     "wrong": [
+      "The boar became Sancho's pet",
+      "Don Quixote refused to go on the hunt",
+      "The Duchess killed the boar with a sword"
+     ],
+     "pages": "152"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "At the end of page 152, the woods light up, trumpets blare, and ghostly figures appear. What is most likely about to happen?",
+     "answer": "Some kind of magical-looking visit or show for Don Quixote",
+     "wrong": [
+      "Everyone goes to sleep",
+      "Sancho is made a governor right away",
+      "Don Quixote rides home to his village"
+     ],
+     "pages": "152"
+    }
    ]
   },
   {
    "after": 155,
    "pages": "153-155",
    "questions": [
-    "Who or what were the pages I just read about?",
-    "What surprised me about the pages I read?",
-    "What do I think is going to happen next?"
-   ],
-   "hints": [
-    "(Hint: the visitors who came out of the woods)",
-    "(Hint: who the veiled figure turned out to be)",
-    "(Hint: how Sancho will feel about Merlin's plan)"
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 153–155 mostly about?",
+     "answer": "Strange visitors arriving with a message about how to free Dulcinea",
+     "wrong": [
+      "The hunters cooking the boar",
+      "Sancho fixing his torn clothes",
+      "Don Quixote writing a letter to Dulcinea"
+     ],
+     "pages": "153-155"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "What was the biggest surprise in pages 153–155?",
+     "answer": "Merlin says Sancho must get 3,300 lashes to break Dulcinea's spell",
+     "wrong": [
+      "The Devil was afraid of Sancho",
+      "Dulcinea arrived riding the boar",
+      "Don Quixote ran away from the wagons"
+     ],
+     "pages": "155"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Think about what Sancho is usually like. How will he probably react to Merlin's plan?",
+     "answer": "He will refuse, because Sancho usually tries to avoid getting hurt",
+     "wrong": [
+      "He will agree right away, happily",
+      "He will ask for 6,600 lashes instead",
+      "He will fight Merlin with a sword"
+     ],
+     "pages": "155"
+    }
    ]
   },
   {
    "after": 158,
    "pages": "156-158",
    "questions": [
-    "Who or what were the pages I just read about?",
-    "What surprised me about the pages I read?",
-    "What do I think is going to happen next?"
-   ],
-   "hints": [
-    "(Hint: Sancho, Don Quixote, and \"Dulcinea\")",
-    "(Hint: how \"Dulcinea\" talks to Sancho)",
-    "(Hint: will Sancho agree to the lashes?)"
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 156–158 mostly about?",
+     "answer": "Sancho refusing the lashes while Don Quixote and \"Dulcinea\" try to make him agree",
+     "wrong": [
+      "Don Quixote and Sancho leaving the castle",
+      "The Duke teaching Sancho how to govern",
+      "Merlin turning into a boar"
+     ],
+     "pages": "157-158"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "What was most surprising about how \"Dulcinea\" spoke to Sancho?",
+     "answer": "She called him rude names instead of asking him kindly",
+     "wrong": [
+      "She offered him gold coins",
+      "She thanked him and left",
+      "She spoke only in another language"
+     ],
+     "pages": "157-158"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Page 158 ends while Sancho is still arguing. What do you think will happen next?",
+     "answer": "The others keep pushing Sancho until he has to decide",
+     "wrong": [
+      "Merlin gives up and leaves",
+      "Don Quixote takes the lashes himself",
+      "\"Dulcinea\" goes home happy without any lashes"
+     ],
+     "pages": "158"
+    }
    ]
   }
  ],
  "checkpointRules": {
-  "minWordsPerAnswer": 5,
   "graded": false,
-  "note": "Self-check, not validated. Answers are saved for the parent view."
+  "countsTowardScore": false,
+  "oneTry": true,
+  "answerDelaySeconds": 10,
+  "note": "Multiple choice. Practice for the three reading-habit questions; logged for the parent view, not scored."
  },
  "verbatim": {
-  "why": "The ten ideas and their 32 wordings arrived as a finished bank on 30 November 2026, with the instruction to use the questions exactly as written and not to rewrite, add or generate any. Two patterns in it would otherwise stop the build. They are counted here instead of fixed, and the build refuses again the moment a count stops matching -- so this is an exemption for one known bank, not a hole in the rule. Fixing either one means rewriting supplied distractors, which is a change to ask for rather than to make.",
+  "why": "The ten quiz ideas and their 32 wordings arrived as a finished bank on 30 November 2026, and the nine Stop and Think questions that replaced the typed boxes arrived the same way on 1 December, both with the instruction to use the questions exactly as written and not to rewrite, add or generate any. The answer-shape patterns in them would otherwise stop the build. They are counted here instead of fixed, and the build refuses again the moment a count stops matching -- so this is an exemption for two known banks, not a hole in the rule. Fixing any of it means rewriting supplied distractors, which is a change to ask for rather than to make.",
   "longestAnswer": 21,
   "ofMc": 27,
   "tfMajority": 4,
-  "ofTf": 5
+  "ofTf": 5,
+  "cpLongestAnswer": 9,
+  "ofCp": 9
  }
 }

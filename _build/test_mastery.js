@@ -43,6 +43,12 @@ function ok(what, cond, extra) {
 }
 function group(n) { console.log("\n" + n); }
 
+/* The page escapes everything it prints, so a question with a quote in it --
+   and three of the Stop and Think questions have one -- is in the markup as
+   &quot;. Looking for the raw sentence would miss exactly those three. */
+const esc = s => String(s).replace(/[&<>"]/g,
+  c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+
 const HTML = fs.readFileSync(path.join(ROOT, APP, "index.html"), "utf8");
 const HUB = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
 const DATA = JSON.parse(HTML.match(/const DATA = (\{[\s\S]*?\});\r?\n/)[1]);
@@ -123,15 +129,35 @@ function load(store, startAt) {
   return P;
 }
 
-/* Finish the three cards the way a child does: type into the boxes and press
-   the button. */
-function doCards(P) {
-  for (let c = 0; c < DATA.checkpoints.length; c++) {
+/* The live card's buttons: the last .cpcard on the page is the one he is on,
+   the ones above it are finished and have nothing to tap. */
+const cpLive = P => P.q("#cpnow .opt");
+const cpRow = (P, i) => cpLive(P).filter(b => b.attr["data-i"] === String(i));
+function cpTap(P, i, right) {
+  const b = cpRow(P, i).filter(x => (x.attr["data-k"] === "1") === right)[0];
+  if (!b) throw new Error("no " + (right ? "right" : "wrong") + " option on cp q" + i);
+  b.click();
+  return b;
+}
+/* Finish the three cards the way a child does: wait out the hold, tap an
+   answer to each of the three, then move on. `wrongOn` names {card: [q,...]}
+   to get wrong, so a card can be played badly on purpose. */
+function doCards(P, wrongOn) {
+  wrongOn = wrongOn || {};
+  const HOLD = (DATA.checkpointRules.answerDelaySeconds ||
+                DATA.rules.answerDelaySeconds) * 1000;
+  /* However many are left, and whatever has already been answered on the one
+     he is on -- so it can be called on a fresh page or half way through. */
+  let guard = 0;
+  while (P.ST().cp.length < DATA.checkpoints.length) {
+    if (guard++ > 10) throw new Error("the Stop and Think cards never finished");
+    const c = P.ST().cp.length;
     if (P.screen() !== "cp") P.q('#quizzes .qbtn[data-go="cp"]')[0].click();
-    for (let i = 0; i < 3; i++)
-      P.$("cpa" + i).value = "card " + (c + 1) + " box " + (i + 1) +
-                             " a whole sentence here";
-    P.$("cpdone").click();
+    P.tick(HOLD);
+    const bad = wrongOn[c] || [];
+    for (let i = 0; i < DATA.checkpoints[c].questions.length; i++)
+      if (!P.ST().cpnow.got[i]) cpTap(P, i, bad.indexOf(i) < 0);
+    P.$("cpnext").click();
   }
 }
 function startQuiz(P) {
@@ -229,83 +255,151 @@ group("the Stop and Think cards come first, and gate the quiz");
      P.q('#quizzes .qbtn[data-go="start"]').length === 0);
 
   P.q('#quizzes .qbtn[data-go="cp"]')[0].click();
-  ok("one card is editable at a time", P.q("#cplist .cpcard").length === 1);
-  ok("it has three boxes", P.q("#cplist textarea").length === 3);
+  ok("one card is open at a time", P.q("#cplist .cpcard").length === 1);
+  ok("it has three questions", P.q("#cplist .cpq").length === 3);
+  ok("...and nothing to type into", P.q("#cplist textarea").length === 0);
   ok("the card says which it is", /Card 1 of 3/.test(P.txt("cpcount")), P.txt("cpcount"));
-  ok("the three questions are the ones from his sticky-note routine",
-     DATA.checkpoints[0].questions.join("|") ===
-     ["Who or what were the pages I just read about?",
-      "What surprised me about the pages I read?",
-      "What do I think is going to happen next?"].join("|"));
-  ok("each box carries its hint",
-     DATA.checkpoints[0].hints.every(h => P.$("cplist").innerHTML.indexOf(h) !== -1));
 
-  /* Four words is not a sentence. Five is the line that was asked for, so
-     four has to be refused and five has to be taken. */
-  P.$("cpa0").value = "one two three four";
-  P.$("cpa1").value = "one two three four five";
-  P.$("cpa2").value = "one two three four five";
-  P.$("cpdone").click();
-  ok("four words in a box is refused", P.ST().cp.length === 0);
-  ok("...and it names the box", /Box 1 needs/.test(P.txt("cpwarn")), P.txt("cpwarn"));
-  ok("...and never says the answer is wrong",
-     !/wrong|incorrect/i.test(P.txt("cpwarn")), P.txt("cpwarn"));
-  P.$("cpa0").value = "one two three four five";
-  P.$("cpdone").click();
-  ok("five words is taken", P.ST().cp.length === 1);
-  ok("...and card two comes up next", /Card 2 of 3/.test(P.txt("cpcount")),
-     P.txt("cpcount"));
-  ok("...with card one still on the page, read-only",
+  const HABITS = ["Who or what were the pages I just read about?",
+                  "What surprised me about the pages I read?",
+                  "What do I think is going to happen next?"];
+  ok("the three habits are the ones from his sticky-note routine, word for word",
+     DATA.checkpoints.every(c => c.questions.map(q => q.habit).join("|") ===
+                                 HABITS.join("|")),
+     DATA.checkpoints[0].questions.map(q => q.habit).join(" | "));
+  ok("...and the page prints them as the heading over each question",
+     HABITS.every(h => P.$("cplist").innerHTML.indexOf(esc(h)) !== -1));
+  ok("...with this card's own question under each one",
+     DATA.checkpoints[0].questions.every(q =>
+       P.$("cplist").innerHTML.indexOf(esc(q.q)) !== -1));
+  ok("every question offers its options",
+     [0, 1, 2].every(i => cpRow(P, i).length ===
+       1 + DATA.checkpoints[0].questions[i].wrong.length),
+     [0, 1, 2].map(i => cpRow(P, i).length).join(","));
+
+  /* The quiz's rules, on practice. Ten seconds before anything can be tapped. */
+  ok("every option starts held back", cpLive(P).every(b => b.disabled));
+  cpTap(P, 0, true);
+  ok("tapping early does nothing", !P.ST().cpnow.got[0]);
+  P.tick(9000);
+  ok("nine seconds in it is still shut", cpLive(P).every(b => b.disabled));
+  P.tick(1000);
+  ok("at ten it opens", cpLive(P).every(b => !b.disabled));
+  ok("...and the card says so", /Go ahead/.test(P.txt("cpwait")), P.txt("cpwait"));
+
+  /* One tap, no reveal, and the pages named -- not the page the quiz names,
+     the stretch this card covers. */
+  const badBtn = cpTap(P, 1, false);
+  ok("a wrong tap is recorded", P.ST().cpnow.got[1].ok === false);
+  ok("...and locks that question", cpRow(P, 1).every(b => b.disabled));
+  ok("...and marks only the one he tapped", badBtn.classList.contains("bad") &&
+     cpRow(P, 1).filter(b => b.classList.contains("good")).length === 0);
+  ok("...and names the pages, not the answer",
+     P.txt("cpfb1").indexOf("Check pages " +
+       DATA.checkpoints[0].questions[1].pages + ".") !== -1, P.txt("cpfb1"));
+  ok("...and makes no sound: not MC.wrong, not even MC.note",
+     P.calls.wrong === 0 && P.calls.note === 0,
+     "wrong=" + P.calls.wrong + " note=" + P.calls.note);
+  ok("...and the other two questions are still live",
+     cpRow(P, 0).every(b => !b.disabled) && cpRow(P, 2).every(b => !b.disabled));
+
+  const rightCalls = P.calls.right;
+  cpTap(P, 0, true);
+  ok("a right tap says so", /Right\./.test(P.txt("cpfb0")), P.txt("cpfb0"));
+  ok("...and plays the good sound", P.calls.right === rightCalls + 1);
+  ok("a second tap on an answered question changes nothing", (() => {
+    const was = JSON.stringify(P.ST().cpnow.got[0]);
+    cpTap(P, 0, false);
+    return JSON.stringify(P.ST().cpnow.got[0]) === was;
+  })());
+
+  ok("the card will not close with one still unanswered",
+     !P.$("cpnext") && /1 question to go/.test(P.txt("cpact")), P.txt("cpact"));
+  cpTap(P, 2, true);
+  ok("all three answered offers the way on", !!P.$("cpnext"));
+  P.$("cpnext").click();
+  ok("card two comes up next", P.ST().cp.length === 1 &&
+     /Card 2 of 3/.test(P.txt("cpcount")), P.txt("cpcount"));
+  ok("...with card one above it, answered and dead",
      P.q("#cplist .cpcard.done").length === 1 &&
-     P.q("#cplist .cpcard.done textarea").length === 0);
+     P.q("#cplist .cpcard.done .opt").length === 0);
+  ok("...showing what he put and whether it was right",
+     P.txt("cplist").indexOf("— right") !== -1 &&
+     P.txt("cplist").indexOf("— not that one") !== -1,
+     P.txt("cplist").slice(0, 120));
 
-  /* Out of order is not possible: there is one editable card and it is the
-     next one. */
+  /* Out of order is not possible: there is one open card and it is the next. */
   ok("card three cannot be reached before card two",
      P.$("cplist").innerHTML.indexOf("After page " +
        DATA.checkpoints[2].after) === -1);
 
-  P.$("cpa0").value = "one two three four five";
-  P.$("cpa1").value = "one two three four five";
-  P.$("cpa2").value = "one two three four five";
-  P.$("cpdone").click();
-  P.$("cpa0").value = "one two three four five";
-  P.$("cpa1").value = "one two three four five";
-  P.$("cpa2").value = "one two three four five";
-  P.$("cpdone").click();
+  const HOLD = DATA.checkpointRules.answerDelaySeconds * 1000;
+  for (let c = 1; c < 3; c++) {
+    P.tick(HOLD);
+    for (let i = 0; i < 3; i++) cpTap(P, i, true);
+    P.$("cpnext").click();
+  }
   ok("three cards done opens the quiz",
      P.ST().cp.length === 3 && P.ST().ph === "ready" &&
      P.q('#quizzes .qbtn[data-go="start"]').length === 1);
+  ok("...and none of it counted towards anything",
+     P.calls.clear === 0 && P.calls.chest === 0 && P.ST().attempts.length === 0);
 }
 
-group("...and what was typed into them survives the page going away");
+group("...and a half-finished card survives the page going away");
 {
   const store = {};
   const P = load(store);
-  P.$("cpa0").value = "the boar hunt and who got stuck";
-  P.$("cpa1").value = "only four words here";          // deliberately short
-  P.$("cpdone").click();                               // refused, draft kept
-  const Q = load(store);
-  /* Read it back the way a browser does: a textarea's value is whatever is
-     written between its tags, which is where the page puts the kept draft. */
-  const inBox = (X, i) => String(X.$("cpa" + i).textContent || "");
-  ok("a refused card comes back with the typing still in it",
-     inBox(Q, 0) === "the boar hunt and who got stuck" &&
-     inBox(Q, 1) === "only four words here",
-     JSON.stringify([inBox(Q, 0), inBox(Q, 1)]));
-  ok("...and it is in the saved state as well as on the page",
-     Q.ST().draft[0] === "the boar hunt and who got stuck",
-     JSON.stringify(Q.ST().draft));
-  ok("...and it is still card one", /Card 1 of 3/.test(Q.txt("cpcount")));
+  const HOLD = DATA.checkpointRules.answerDelaySeconds * 1000;
+  const shuffled = JSON.stringify(P.ST().cpnow.qs);
+  P.tick(4000);
 
-  doCards(Q);
-  const R = load(store);
-  ok("finished cards survive a reload", R.ST().cp.length === 3);
+  const Q = load(store, P.now());
+  ok("the same card comes back", Q.ST().cpnow.k === 0 &&
+     /Card 1 of 3/.test(Q.txt("cpcount")));
+  ok("...with its options in the same places",
+     JSON.stringify(Q.ST().cpnow.qs) === shuffled);
+  ok("...and the ten seconds carried on rather than starting again",
+     Q.txt("cpwait").indexOf("6") !== -1, Q.txt("cpwait"));
+  Q.tick(6000);
+  cpTap(Q, 0, false);
+  cpTap(Q, 1, true);
+
+  const R = load(store, Q.now());
+  const g = (X, i) => (X.ST().cpnow && X.ST().cpnow.got[i]) || null;
+  ok("two answered, one not: that is what comes back",
+     !!g(R, 0) && g(R, 0).ok === false && !!g(R, 1) && g(R, 1).ok === true &&
+     !g(R, 2), JSON.stringify(R.ST().cpnow && R.ST().cpnow.got));
+  ok("...the answered two are locked and marked",
+     cpRow(R, 0).every(b => b.disabled) && cpRow(R, 1).every(b => b.disabled) &&
+     cpRow(R, 0).filter(b => b.classList.contains("bad")).length === 1 &&
+     cpRow(R, 1).filter(b => b.classList.contains("good")).length === 1);
+  ok("...the third is live", cpRow(R, 2).every(b => !b.disabled));
+  ok("...and the card still will not close", !R.$("cpnext"));
+  ok("...and a wrong one cannot be taken back by reloading", (() => {
+    try { cpTap(R, 0, true); } catch (e) { /* locked, which is the point */ }
+    return !!g(R, 0) && g(R, 0).ok === false;
+  })());
+  /* And the guard under the button: even reached directly, a card with a
+     question still open does not close. The button is only half of it. */
+  ok("...and the card cannot be closed from underneath either", (() => {
+    const was = R.ST().cp.length;
+    R.ctx.cpDone();
+    return R.ST().cp.length === was;
+  })());
+  if (!g(R, 2)) cpTap(R, 2, true);
+  if (R.$("cpnext")) R.$("cpnext").click();
+
+  doCards(R);
+  const S2 = load(store);
+  ok("finished cards survive a reload", S2.ST().cp.length === 3);
   ok("...and the quiz is open on the way back in",
-     R.q('#quizzes .qbtn[data-go="start"]').length === 1);
-  ok("...and what he wrote is still readable word for word",
-     R.ST().cp[0].a[0] === "card 1 box 1 a whole sentence here",
-     JSON.stringify(R.ST().cp[0].a[0]));
+     S2.q('#quizzes .qbtn[data-go="start"]').length === 1);
+  ok("...and what he put is still there, right or wrong", (() => {
+    const a = (S2.ST().cp[0] || {}).a || [];
+    return !!a[0] && a[0].ok === false && !!a[1] && a[1].ok === true &&
+           typeof a[0].picked === "string";
+  })(), JSON.stringify((S2.ST().cp[0] || {}).a));
 }
 
 /* ====================================================================== */
@@ -400,8 +494,11 @@ group("one tap, and no reveal");
 
   P.$("next").click();
   P.tick(10000);
+  /* Counted from here: the Stop and Think cards have already rung the bell
+     nine times on the way in, and they are entitled to. */
+  const beforeRight = P.calls.right;
   tap(P, true);
-  ok("a right answer plays the good sound", P.calls.right === 1);
+  ok("a right answer plays the good sound", P.calls.right === beforeRight + 1);
   ok("...and its dot goes green straight away",
      P.q("#dots .dot")[1].classList.contains("ok"), P.q("#dots .dot")[1].attr.class);
   ok("...and the last card's dot is marked before the run ends", (() => {
@@ -698,11 +795,46 @@ group("the parent's record of it");
      /on average after the buttons woke up/.test(t));
   ok("the one answered inside two seconds is flagged",
      /1 FAST/.test(t) && /inside 2s of unlocking/.test(t), t.slice(0, 260));
-  ok("his Stop and Think answers are there, as he wrote them",
-     t.indexOf("card 1 box 1 a whole sentence here") !== -1 &&
-     t.indexOf("card 3 box 3 a whole sentence here") !== -1);
-  ok("all three cards are shown", (t.match(/Stop and think/g) || []).length === 3,
-     String((t.match(/Stop and think/g) || []).length));
+  ok("all three Stop and Think cards are shown",
+     DATA.checkpoints.every(c => t.indexOf("After page " + c.after) !== -1),
+     t.slice(-400));
+  ok("...with the habit and the option he picked for each",
+     DATA.checkpoints[0].questions.every(q =>
+       t.indexOf(q.habit.replace(/\?$/, "")) !== -1 &&
+       t.indexOf(q.answer) !== -1), t.slice(-400));
+  ok("...marked right or wrong", /RIGHT/.test(t), t.slice(-300));
+  ok("...with how long each one took", /\d\.\ds/.test(t), t.slice(-300));
+  ok("...and said plainly to be practice, out of the score",
+     /practice, not in the score/.test(t) && /9 of 9 right/.test(t),
+     t.slice(-400));
+}
+
+group("a missed Stop and Think question is recorded, and costs nothing");
+{
+  const P = load();
+  doCards(P, { 0: [1], 2: [0, 2] });            // three wrong across two cards
+  ok("the cards still opened the quiz", P.ST().ph === "ready" &&
+     P.q('#quizzes .qbtn[data-go="start"]').length === 1);
+  ok("...with the misses written down",
+     P.ST().cp[0].a[1].ok === false && P.ST().cp[2].a[0].ok === false &&
+     P.ST().cp[2].a[2].ok === false &&
+     P.ST().cp[1].a.every(g => g.ok === true),
+     JSON.stringify(P.ST().cp.map(c => c.a.map(g => g.ok))));
+  ok("...and nothing owed for them: no review, no reread, no fail",
+     P.ST().rev === null && P.ST().fails === 0 && P.screen() === "home");
+  ok("...and nothing in the engine's miss log either",
+     P.calls.note === 0 && P.calls.wrong === 0,
+     "note=" + P.calls.note + " wrong=" + P.calls.wrong);
+
+  startQuiz(P);
+  playAttempt(P, []);
+  ok("a perfect ten is still a perfect ten after three cards went wrong",
+     P.ST().attempts[0].score === 10 && P.ST().attempts[0].pass === true &&
+     P.calls.chestPct[0] === 100,
+     JSON.stringify(P.calls.chestPct));
+  ok("...so the cards are out of the score, exactly as the rules say",
+     DATA.checkpointRules.countsTowardScore === false &&
+     DATA.checkpointRules.graded === false);
 }
 
 /* ====================================================================== */
