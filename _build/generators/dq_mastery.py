@@ -69,6 +69,22 @@ import re
 
 M32 = 0xFFFFFFFF
 
+# Shared with gen_dq.py, which imports them from here rather than keeping a
+# second copy: two word lists that are meant to be the same are two word lists
+# that will stop being the same.
+STOP = set("""the a an and or of to in on at for from with by is was were be been
+it he she his her they them that this these those as but not no so had has have
+will would could do did you your i we us our him me my if when then than there
+their into out up down over all any one two more most some such only own same
+very can just what which who whom how why where did does done about after before
+again still even ever never now once upon his him said says say told tell asked
+ask made make making made got get gets getting go goes going went gone come came
+first last next other another each every both either neither""".split())
+
+
+def words(s):
+    return set(w for w in re.findall(r"[a-z]{4,}", str(s).lower()) if w not in STOP)
+
 
 def imul(a, b):
     return ((a & M32) * (b & M32)) & M32
@@ -102,9 +118,42 @@ def opts_of(v):
     return [v.get("answer", "")] + list(v.get("wrong") or [])
 
 
+def spread(pages):
+    """"159-160" -> ["159", "160"]. A card covers a stretch, not a page."""
+    s = str(pages or "").strip()
+    m = re.fullmatch(r"(\d+)\s*-\s*(\d+)", s)
+    if m:
+        return [str(n) for n in range(int(m.group(1)), int(m.group(2)) + 1)]
+    return [p for p in re.findall(r"\d+", s)]
+
+
+def onpage(src, nums):
+    """Every word that was read on those pages, facts and glossary together."""
+    out = set()
+    for n in nums:
+        page = (src.get("pages") or {}).get(str(n))
+        if not page:
+            continue
+        out |= words(" ".join(page.get("facts") or []))
+        out |= words(" ".join("%s %s" % (k, v) for k, v in
+                              (page.get("glossary") or {}).items()))
+    return out
+
+
 def check(spec, src=None):
     """Refuse to build anything that would ask him something unanswerable, or
-    that would run out of wordings part way through a review."""
+    that would run out of wordings part way through a review.
+
+    `src` is the transcription, when the spec names one with `from`. The Core
+    Classics reader is a scan with no text layer, so the pages were read by eye
+    into that file and it is the only record of what is on them. A question
+    whose answer shares nothing with what was read on the page it cites has
+    drifted away from the book, which is the fault that got shipped in the
+    explorers quiz and had to be found by a ten-year-old's father.
+
+    A bank handed over finished names no transcription and gets no such check:
+    there is nothing to check it against, and inventing one after the fact
+    would be checking the questions against themselves."""
     bad = []
 
     for f in ("id", "title", "h1", "pages", "note", "sub", "blurb", "cite",
@@ -209,6 +258,23 @@ def check(spec, src=None):
                     if len(ans) < min(len(str(w)) for w in wrong):
                         shortest.append(vl)
 
+            # Against the book, where there is a record of the book.
+            #
+            # For a multiple choice that is the answer. For a true/false it is
+            # the question: "True" shares nothing with any page ever written,
+            # and the claim being judged is in the stem, which is the thing
+            # that can actually drift away from the book.
+            if src and isinstance(idea.get("page"), int):
+                have = onpage(src, [idea["page"]])
+                what, text = ("question", v.get("q", "")) if t == "tf"                     else ("answer", v.get("answer", ""))
+                if not have:
+                    bad.append("%s cites page %s, which is not in the "
+                               "transcription" % (vl, idea["page"]))
+                elif not (words(text) & have):
+                    bad.append("the %s of %s shares nothing with what was "
+                               "read on page %s: %r"
+                               % (what, vl, idea["page"], str(text)[:60]))
+
     # The ideas are listed in page order even though the mode asks them in a
     # shuffled order. The file is read by people; a jumbled file is read
     # against the book, and the book is in page order.
@@ -301,6 +367,19 @@ def check(spec, src=None):
             o = opts_of(q)
             if len(set(o)) != len(o):
                 bad.append("%s offers the same option twice: %s" % (ql, o))
+            # A card covers a stretch rather than one page, so its answer is
+            # checked against everything read across that stretch.
+            if src and q.get("pages"):
+                have = onpage(src, spread(q["pages"]))
+                if not have:
+                    bad.append("%s cites pages %r, which are not in the "
+                               "transcription" % (ql, q["pages"]))
+                else:
+                    what, text = ("question", q.get("q", ""))                         if q.get("type") == "tf"                         else ("answer", q.get("answer", ""))
+                    if not (words(text) & have):
+                        bad.append("the %s of %s shares nothing with what was "
+                                   "read on pages %s: %r"
+                                   % (what, ql, q["pages"], str(text)[:60]))
             if wrong:
                 cp_n += 1
                 ans = str(q.get("answer", ""))
@@ -388,6 +467,13 @@ def check(spec, src=None):
 def build(spec, here, root, out_dir, pin=None, spec_path=None):
     stats = None
 
+    # The transcription, where the spec names one. A bank written here cites
+    # it; a bank handed over finished does not, and is checked only for shape.
+    src = None
+    if spec.get("from"):
+        src = json.load(io.open(os.path.join(here, spec["from"]),
+                                encoding="utf-8"))
+
     if pin is not None:
         pin = str(pin).strip()
         if not re.fullmatch(r"\d{4}", pin):
@@ -401,10 +487,12 @@ def build(spec, here, root, out_dir, pin=None, spec_path=None):
             print("  pin set: %s holds the hash, not the number"
                   % os.path.basename(spec_path))
 
-    stats = check(spec)
+    stats = check(spec, src)
 
     page = dict(spec)
     page.pop("verbatim", None)        # build-time bookkeeping, not page data
+    page.pop("from", None)            # the transcription is checked against,
+                                      # not shipped: the app never reads it
 
     shell = io.open(os.path.join(here, "dqm_shell.html"),
                     encoding="utf-8").read()
@@ -441,6 +529,16 @@ def build(spec, here, root, out_dir, pin=None, spec_path=None):
           % (len(spec["checkpoints"]), stats["cp_n"]))
     print("    ideas listed in page order, %s to %s"
           % (stats["pages"][0], stats["pages"][-1]))
+    if src:
+        print("    every answer checked against %s" % spec["from"])
+        asked = set(stats["pages"])
+        art = set(int(p) for p, v in src["pages"].items() if v.get("art"))
+        miss = sorted(set(int(p) for p in src["pages"]) - asked - art)
+        if miss:
+            print("    NOTE: no idea touches page(s) %s"
+                  % ", ".join(str(m) for m in miss))
+    else:
+        print("    no transcription to check against: the bank was supplied")
     if stats["longest"]:
         print("    NOTE: the answer is the longest option on %d of %d "
               "multiple-choice wordings" % (len(stats["longest"]), stats["nmc"]))
@@ -451,6 +549,6 @@ def build(spec, here, root, out_dir, pin=None, spec_path=None):
         print("    NOTE: true/false answers run %s"
               % ", ".join("%s x%d" % (k, v) for k, v in
                           sorted(stats["tf"].items())))
-    if stats["longest"] or stats["ntf"]:
-        print("          both declared in the spec's `verbatim` block: the "
-              "bank was supplied finished and may not be rewritten")
+    if spec.get("verbatim"):
+        print("          counted in the spec's `verbatim` block: that bank "
+              "was supplied finished and may not be rewritten")

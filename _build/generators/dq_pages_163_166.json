@@ -1,0 +1,86 @@
+{
+ "book": "Don Quixote, Core Classics abridged edition",
+ "author": "Miguel de Cervantes",
+ "note": "A summary of what happens on each printed page of 163-166, read off the Core Classics scan page by page. The book is a scan with no text layer, so this file is the record of that reading and is what every question is checked against. These are notes on the action, not the book's text. Page 163 runs on from the middle of a sentence begun on 162. Page 164 is a short page: the chapter ends halfway down it, and the rest is a captioned drawing of a bustard. Page 165 opens Chapter 13 with its title and a drop capital, so it carries less text than a full page. Page 166 ends on a question Sancho asks, which page 167 answers.",
+ "chapter": "The end of Don Quixote's advice, and Chapter 13: Sancho's Island, His Reception and Judgments",
+ "pages": {
+  "163": {
+   "facts": [
+    "Don Quixote tells Sancho to do what is right and just and he will have no occasion to regret that he is not a lord",
+    "He says virtue is a broad sea open to all the world and of greater value than being born to the nobility",
+    "He tells Sancho to keep his own will in check, to be compassionate to the poor, and to be merciful when he can do so without being unjust",
+    "He says Sancho must not let his personal likes and dislikes influence his judgments, and must not be swayed by the tears or smiles of beauty",
+    "He says not to abuse any man he must punish, because it is enough that he must cause him suffering",
+    "He says to remember that we are all sinners and to show some consideration even for the most unworthy",
+    "Don Quixote then turns from moral behavior to personal habits",
+    "He tells Sancho to stay clean and keep his fingernails trimmed, because they are not a hawk's talons",
+    "He tells him to be neat about his dress, because carelessness about his clothes will suggest a carelessness in his thought",
+    "He tells him to avoid eating garlic and onions, to walk with dignity, to speak with deliberation, and to eat and drink moderately",
+    "He tells him not to chew on both sides of his mouth at once and not to belch in front of people",
+    "He says that is the best advice in his power to give, and asks God to bless Sancho's government",
+    "He says he fears Sancho's ignorance will cause him to turn his island upside down",
+    "He wonders aloud whether it would not be for the best if he told the Duke frankly that he thinks Sancho is not fit for the job",
+    "Sancho replies that if his master really thinks he is not good enough he will give it up at once, and begins to say that he cares more for his soul, which the sentence finishes on page 164"
+   ],
+   "glossary": {
+    "virtue": "doing what is right; Don Quixote says it is worth more than being born noble",
+    "compassionate": "kind and sorry for people who are suffering",
+    "deliberation": "speaking slowly and carefully, having thought first",
+    "talons": "the hooked claws of a bird of prey, which is what Don Quixote says fingernails must not look like"
+   }
+  },
+  "164": {
+   "facts": [
+    "Sancho finishes his sentence: he cares more for his soul than for his body",
+    "He says Sancho the simple can live as well on bread and onions as Sancho the governor can on roast chicken, and sleep as soundly too",
+    "He asks who gave him these ideas except Don Quixote himself",
+    "He says he had no more thought of governing an island than does a bustard",
+    "He says that if being governor means going to the Devil, he would rather go to heaven as Sancho than to hell as governor",
+    "Don Quixote replies that by heaven he thinks Sancho deserves to be the governor of a thousand islands",
+    "He says that with all his faults Sancho has character, and that without character knowledge is worthless",
+    "He tells Sancho to keep to his purpose to do what is right and just in all circumstances",
+    "The chapter ends here, halfway down the page, beside a drawing of a bustard with a caption about the bird"
+   ],
+   "glossary": {
+    "bustard": "a heavy-bodied bird that can fly but most often runs along the ground; still found in Asia, Africa and Australia, it was hunted for food and has almost disappeared from Europe",
+    "character": "the thing Don Quixote says Sancho has in spite of all his faults, and without which knowledge is worthless"
+   }
+  },
+  "165": {
+   "facts": [
+    "Chapter 13 begins, titled Sancho's Island, His Reception and Judgments",
+    "That evening, as part of their plan for amusing themselves with the knight and his squire, the Duke and Duchess sent Sancho with a number of servants to a place he was told was the island of Barrataria",
+    "In fact it was a walled village of about a thousand inhabitants on one of the Duke's largest estates",
+    "When Sancho's party arrived at the gates of the town, bells pealed out merrily and the people came in crowds to welcome their new governor",
+    "First they took him to their church to give thanks to God for his arrival",
+    "After some ridiculous ceremonies, which the sentence carries on to describe on page 166, he was formally given the keys to the town"
+   ],
+   "glossary": {
+    "Barrataria": "the name of the island Sancho is told he is to govern; it is not an island at all",
+    "inhabitants": "the people who live in a place",
+    "estates": "the lands a great family owns",
+    "pealed": "rang out loudly, as church bells do"
+   }
+  },
+  "166": {
+   "facts": [
+    "After the ceremonies Sancho was formally given the keys to the town and the title of Perpetual Governor of the Island of Barrataria",
+    "The fatness, the shortness, and the dress of the new governor astonished all those who were not in on the secret about the game being played, and there were many of those",
+    "Finally they took him to the courthouse and seated him in the judge's chair",
+    "The Duke's steward addressed him as My Lord the Governor and said it is the ancient custom of this island for the new governor to answer intricate questions put to him",
+    "The steward said that by his answers the people may judge his understanding, and so be either joyful or dejected",
+    "As the steward spoke, Sancho was looking at the wall where a number of large letters were painted",
+    "Since he could not read, Sancho asked what all the writing was about",
+    "He was told it was the record of the date when he became governor",
+    "The writing said that on this day and this month of such a year, possession of this island was taken by Lord Don Sancho Panza, and may he live long to enjoy it",
+    "Sancho asked who Don Sancho Panza was, and the steward answered that it was none other than himself"
+   ],
+   "glossary": {
+    "Perpetual Governor": "governor for life, which is the grand title they give him",
+    "intricate": "complicated and full of twists, which is the kind of question the custom calls for",
+    "dejected": "downhearted and gloomy",
+    "courthouse": "the building where cases are judged; Sancho is put in the judge's chair in it"
+   }
+  }
+ }
+}

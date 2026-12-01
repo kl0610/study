@@ -431,6 +431,32 @@ def dqp151(s):
     return Patcher(s, "dqp151")
 
 
+def dqp159(s):
+    """Don Quixote pages 159-162 - Sancho finally agreeing to the three
+    thousand three hundred, on three conditions of his own; the man who
+    played Merlin turning out to be the Duke's steward, who had a flair for
+    such things; five lashes given with the palm of a hand, which the Duchess
+    says is slapping and not lashing; and Don Quixote sitting his squire down
+    to teach him how to govern, writing every word on paper for a man who
+    cannot read. MASTERY MODE, built by dq_mastery.py from
+    dqm_quiz_p159_162.json and checked against dq_pages_159_162.json. Two
+    Stop and Think cards rather than three: it is a four-page reading, and
+    three stops in four pages is more stopping than reading. Config only."""
+    return Patcher(s, "dqp159")
+
+
+def dqp163(s):
+    """Don Quixote pages 163-166 - the end of the long lecture, down to
+    trimmed fingernails and not belching in front of people; a master who
+    says out loud that he fears his squire is not fit for the job; a squire
+    who would rather go to heaven as Sancho than to hell as governor; and the
+    island of Barrataria, which is a walled village of a thousand people on
+    the Duke's own land. Chapter 13 opens on page 165. MASTERY MODE, built by
+    dq_mastery.py from dqm_quiz_p163_166.json and checked against
+    dq_pages_163_166.json. Config only."""
+    return Patcher(s, "dqp163")
+
+
 def dqp143(s):
     """Don Quixote pages 143-150 - the tangled stirrup that puts both men on
     the ground, the Prince of Knights welcomed into the Duke's castle, an
@@ -740,6 +766,13 @@ APPS = {
     "reading/dq-p63-70":           (dqp63, dict(app="dqp63", shake="#card", lift=None,
                                            dragon=["all"])),
     "reading/dq-p151-158":         (dqp151, dict(app="dqp151", shake="#card", lift=None,
+                                           dragon=["all"])),
+    # Mastery mode, one section a night: the cards, the hold, one tap, the
+    # reread and the parent's four digits. Same engine config as the rest --
+    # everything that is different about them is in their own shell.
+    "reading/dq-p159-162":         (dqp159, dict(app="dqp159", shake="#card", lift=None,
+                                           dragon=["all"])),
+    "reading/dq-p163-166":         (dqp163, dict(app="dqp163", shake="#card", lift=None,
                                            dragon=["all"])),
     "reading/dq-p143-150":         (dqp143, dict(app="dqp143", shake="#card", lift=None,
                                            dragon=["all"])),

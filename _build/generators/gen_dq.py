@@ -40,22 +40,17 @@ import io, json, os, re, sys
 ROOT = r"C:\Users\kl\projects\study"
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(ROOT, "_build"))
+# And this directory, so dq_mastery is importable however the script is
+# started. python -I does not put the script's own folder on the path.
+sys.path.insert(0, HERE)
 MINE = sys.argv[1:]
 sys.argv = ["x"]
 import build_theme as B                                           # noqa: E402
 
-STOP = set("""the a an and or of to in on at for from with by is was were be been
-it he she his her they them that this these those as but not no so had has have
-will would could do did you your i we us our him me my if when then than there
-their into out up down over all any one two more most some such only own same
-very can just what which who whom how why where did does done about after before
-again still even ever never now once upon his him said says say told tell asked
-ask made make making made got get gets getting go goes going went gone come came
-first last next other another each every both either neither""".split())
-
-
-def words(s):
-    return set(w for w in re.findall(r"[a-z]{4,}", str(s).lower()) if w not in STOP)
+# The stop list and the word split live in dq_mastery, which has no main() to
+# run on import, so both generators share one copy. Two word lists that are
+# meant to be the same are two word lists that will stop being the same.
+from dq_mastery import words                                      # noqa: E402
 
 
 def norm(s):

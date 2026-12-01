@@ -515,19 +515,22 @@ by book: a `{ book, of }` row with no `href` starts a section, and the ranges
 sit under it lowest page first. Sherlock Holmes is finished; Don Quixote is
 current.
 
-### Mastery mode, and the one section that blocks
+### Mastery mode, and the sections that block
 
-Asked for on 30 November 2026, for Don Quixote 151-158 and nothing else. It is
-opt-in per section: `"mode": "mastery"` in the spec sends `gen_dq.py` to
-`dq_mastery.py` and a different shell, and every section without the flag
-behaves exactly as it always has. Turning it on everywhere would turn a study
-aid into an exam every evening, which is not what it is for.
+Asked for on 30 November 2026 for Don Quixote 151-158, and used for 159-162
+and 163-166 the following night. It is opt-in per section: `"mode": "mastery"`
+in the spec sends `gen_dq.py` to `dq_mastery.py` and a different shell, and
+every section without the flag behaves exactly as it always has. It is not the
+default and should not become one -- turning it on everywhere would turn a
+study aid into an exam every evening, which is not what it is for. It is for a
+night's reading he is expected to have under control.
 
-**What it does.** Three Stop and Think cards first, in order. Each carries the
-same three reading-habit questions -- the ones he asks himself with the book --
-printed word for word as the heading over that week's example of each. The quiz
-does not open until all three cards are answered. Then ten questions, one per
-idea. Ten seconds before the answers can be tapped at all, with the count on
+**What it does.** Stop and Think cards first, in order -- three for an
+eight-page reading, two for a four-page one, because three stops in four pages
+is more stopping than reading. Each carries the same three reading-habit
+questions -- the ones he asks himself with the book -- printed word for word as
+the heading over that stretch's example of each. The quiz does not open until
+every card is answered. Then ten questions, one per idea. Ten seconds before the answers can be tapped at all, with the count on
 the card. One tap each: the card locks, and a wrong tap does **not** reveal the
 right answer -- it says "Check page 157." Eight of ten passes.
 
@@ -598,17 +601,28 @@ hash, `--pin` recomputes it, and the plain digits are only ever typed at the
 command line. Anyone who reads the source can work it out, and the person it
 is meant to stop is ten and is looking at the screen.
 
-**One exemption, counted.** Both banks arrived finished, with "use the
-questions exactly as written" -- the ten quiz ideas on 30 November 2026 and the
-nine Stop and Think questions on 1 December. Neither meets the rule that an
-answer must not be findable from its shape: the correct option is the longest
-on 21 of the quiz's 27 multiple-choice wordings and on **all nine** of the
-cards, and four of the five true/false answers are False. Fixing that means
-rewriting what was handed over, so it is measured instead, in the spec's
-`verbatim` block, with the cards counted separately from the quiz so a pattern
-in one cannot hide behind the other's total -- and the build refuses the moment
-a count stops matching, so it is an exemption for two known banks rather than a
-hole in the rule.
+**A bank written here is checked against the book.** The spec names its
+transcription with `from`, and every answer -- and every true/false stem, since
+"True" shares nothing with any page ever written -- has to share a word with
+what was read on the page it cites. A card is checked against the whole stretch
+it covers. This is the same standard every question in this book has been held
+to since the explorers quiz, and it is deliberately loose: it catches a question
+that has wandered off its page, not one that is merely wrong. Nothing can prove
+a question right about a scanned book; this proves it is about the right page.
+
+**One exemption, counted, and only for 151-158.** That section's two banks
+arrived finished, with "use the questions exactly as written" -- the ten quiz
+ideas on 30 November 2026 and the nine Stop and Think questions on 1 December.
+Neither meets the rule that an answer must not be findable from its shape: the
+correct option is the longest on 21 of the quiz's 27 multiple-choice wordings
+and on **all nine** of the cards, and four of the five true/false answers are
+False. Fixing that means rewriting what was handed over, so it is measured
+instead, in that spec's `verbatim` block, with the cards counted separately
+from the quiz so a pattern in one cannot hide behind the other's total -- and
+the build refuses the moment a count stops matching. 159-162 and 163-166 carry
+no `verbatim` block and need none: they were written against the rule, and the
+build held them to it. Both took two passes to get there, because the first
+draft of each leaned on short answers rather than long ones.
 
 **The hub groups fold.** A book heading is a button now: it folds its sections
 away, remembers which way it was left in `mc.books.v1`, and says "11 sections

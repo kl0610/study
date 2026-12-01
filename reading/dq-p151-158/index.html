@@ -2653,11 +2653,15 @@ function cpDoneCard(d) {
     }).join("") + "</div>";
 }
 
+/* "page 152", "pages 153-155". It said "pages" either way until the
+   screenshots were looked at, and a card that says "Check pages 160" is
+   a small thing he will read every time he gets one wrong. */
 function cpSay(q, ok) {
+  const many = (String(q.pages).match(/\d+/g) || []).length > 1;
   return ok
     ? '<div class="fb yes"><strong>Right.</strong>That is the one.</div>'
-    : '<div class="fb no"><strong>Not quite.</strong>Check pages ' +
-      esc(q.pages) + ".</div>";
+    : '<div class="fb no"><strong>Not quite.</strong>Check ' +
+      (many ? "pages " : "page ") + esc(q.pages) + ".</div>";
 }
 
 function cpPick(btn, i, n) {

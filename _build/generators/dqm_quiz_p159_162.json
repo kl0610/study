@@ -1,0 +1,467 @@
+{
+ "id": "dq-159-162",
+ "book": "Don Quixote (Core Classics, abridged)",
+ "pages": "159-162",
+ "title": "The Lashes Agreed, and Advice for a Governor",
+ "h1": "Don Quixote, pages 159–162",
+ "mode": "mastery",
+ "from": "dq_pages_159_162.json",
+ "note": "Printed book page numbers. Page 159 begins in the middle of Sancho's complaint, which starts on page 158, and page 162 stops in the middle of Don Quixote's advice, which carries on to page 163.",
+ "sub": "Two Stop and Think cards, then ten questions. Eight right passes it — and every one you miss sends you back to the book before it is asked again.",
+ "blurb": "Sancho finally agrees to the whipping, on three conditions of his own; the man who played Merlin turns out to be the Duke's steward; and Don Quixote sits his squire down to teach him how to govern.",
+ "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
+ "pinSalt": "dqm:dq-159-162",
+ "pinHash": "00b4a1f833d2fa1e",
+ "rules": {
+  "questionsPerAttempt": 10,
+  "passScore": 8,
+  "answerDelaySeconds": 10,
+  "rereadSeconds": 120,
+  "maxFailedAttemptsBeforeParent": 2
+ },
+ "ideas": [
+  {
+   "id": "ultimatum",
+   "page": 159,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What does the Duke tell Sancho the lashes have to do with the island?",
+     "answer": "No flogging, no governorship",
+     "wrong": [
+      "The island will be given to Don Quixote instead",
+      "Sancho may govern for a week and then decide",
+      "He can pay a fine"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why does the Duke say he cannot send his islanders a stony-hearted governor?",
+     "answer": "He would not be moved by beauty, even over so trifling a thing",
+     "wrong": [
+      "He would spend the island's money on new clothes for himself",
+      "He would not know how to read any of the island's laws and papers",
+      "He would be frightened of the wicked magician Malambruno"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: the Duke says Sancho can be his governor whether or not he takes the lashes.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "decide",
+   "page": 159,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Sancho asks for a couple of days to think it over. What does Merlin say?",
+     "answer": "No — he must decide on the spot",
+     "wrong": [
+      "Yes, but only if Don Quixote agrees to it as well",
+      "Yes, and he may take as long as a week over it",
+      "Yes, two days exactly"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Merlin says Lady Dulcinea can leave that place in only two ways. Which two?",
+     "answer": "As her proper self, or in the shape she hates",
+     "wrong": [
+      "As a peasant girl, or not at all",
+      "As herself, or never again until Sancho is a governor",
+      "In the Duke's carriage, or on foot through the dark woods"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: the Duchess tells Sancho to be brave and show his gratitude to his master.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "conditions",
+   "page": 159,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Sancho finally consents to the lashes. How many conditions does he set?",
+     "answer": "Three",
+     "wrong": [
+      "None at all",
+      "Seven",
+      "A dozen"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Which of these is one of the conditions Sancho sets before he will agree?",
+     "answer": "He gives them to himself, whenever he pleases",
+     "wrong": [
+      "The Duchess must count every one of them out loud",
+      "Don Quixote must give them to him",
+      "They must all be finished before he sails for the island"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Sancho says some of the strokes may be mere fly-swats. What does he want agreed about those?",
+     "answer": "They count all the same, and he need not draw blood",
+     "wrong": [
+      "They count as half a lash each, and no more than that",
+      "He may use a thorny bramble instead of his own hand",
+      "Merlin must watch him give every single one of them"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "miscount",
+   "page": 160,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What does Merlin say about Sancho losing count and giving himself too many?",
+     "answer": "It cannot happen — Dulcinea changes the moment the number is reached",
+     "wrong": [
+      "It would undo the spell and she would have to stay enchanted for ever",
+      "Sancho would have to begin the whole three thousand again",
+      "Merlin would take the extra lashes onto himself instead"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "And if Sancho honestly loses count the other way, and gives himself too few?",
+     "answer": "Honest mistakes made in good faith are forgiven",
+     "wrong": [
+      "Merlin adds a hundred lashes on top as a punishment",
+      "The Duchess has to count out the rest of them for him",
+      "Nothing happens at all and the spell is simply broken"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Merlin says Dulcinea will appear to Sancho to reward him once the number is reached.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "steward",
+   "page": 160,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Who had organized and directed the whole performance in the woods?",
+     "answer": "The Duke's steward",
+     "wrong": [
+      "Merlin himself",
+      "The Duchess and her governesses",
+      "A company of travelling players"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "The man who played Merlin was no magician at all. What was he really?",
+     "answer": "The steward who runs the Duke's household",
+     "wrong": [
+      "A priest the Duke had sent for from the village",
+      "The Duke's own brother, dressed up for the night",
+      "An actor from the city"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did the steward have ready for the very next day?",
+     "answer": "Another entertainment, about the magician Malambruno",
+     "wrong": [
+      "Sancho's island, with its people waiting on the shore",
+      "A real boar-hunt, this time without any of the acting",
+      "The whip the Duchess had promised to find for Sancho"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "five",
+   "page": 160,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "The Duchess asks how the flogging is going. What does Sancho answer?",
+     "answer": "Five of the three thousand three hundred",
+     "wrong": [
+      "Three hundred of the three thousand three hundred",
+      "None, because he has not been given a whip yet",
+      "Half of them, and the rest before he sails"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How many lashes had Sancho given himself by the time the Duchess asked him?",
+     "answer": "Five",
+     "wrong": [
+      "None",
+      "Fifty",
+      "Three hundred"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: by the time the Duchess asked, Sancho had already finished more than half the lashes.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "whip",
+   "page": 161,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How had Sancho been giving himself the lashes?",
+     "answer": "With the palm of his hand",
+     "wrong": [
+      "With a knotted whip from the stable",
+      "With a thorny bramble he cut himself",
+      "With a rope"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "The Duchess says that is more like slapping than lashing. What must he use instead?",
+     "answer": "A thorny bramble or a knotted whip",
+     "wrong": [
+      "A length of rope from the Duke's own stables",
+      "The same branch that tore his new clothes",
+      "Anything at all, so long as he counts them"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why does Sancho say he does not want a whip that hurts too much?",
+     "answer": "His skin is as soft as cotton, and he is no rough peasant",
+     "wrong": [
+      "He has promised Don Quixote he would be finished before dawn",
+      "The Duchess has already counted the lashes for him",
+      "He wants to keep the whip for when he is a governor"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clothes",
+   "page": 161,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How does the Duke say Sancho will be dressed as a governor?",
+     "answer": "Like a scholar and a warrior",
+     "wrong": [
+      "Like a priest, since he must know his prayers",
+      "Like the Duke himself, in the family colours",
+      "In his old clothes"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why does the Duke say a governor should be dressed in that way?",
+     "answer": "Because a governor unites learning with arms",
+     "wrong": [
+      "Because the islanders expect their governor to be grand",
+      "Because Don Quixote wore the same when he was knighted",
+      "Because a lawyer must never be taken for a soldier"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Sancho say about being dressed up for the part?",
+     "answer": "However it is, he will always be the same Sancho Panza",
+     "wrong": [
+      "He would rather have the money than the clothes themselves",
+      "He will only wear what Don Quixote has worn before him",
+      "He wants a hat with a feather in it, like a real lord"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "advice",
+   "page": 162,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Why does Don Quixote ask to take Sancho aside into his own room?",
+     "answer": "To give him private advice about being a governor",
+     "wrong": [
+      "To talk him out of taking the island after all",
+      "To make him promise to finish the lashes that night",
+      "To show him the paper Merlin had left behind for him"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Don Quixote says one thing is the hardest of all for any man to do. What is it?",
+     "answer": "To know himself",
+     "wrong": [
+      "To keep a promise",
+      "To rule fairly",
+      "To forgive"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Don Quixote tells the story of the frog that wanted to be an ox. What is the warning in it?",
+     "answer": "Do not try to puff yourself up",
+     "wrong": [
+      "Do not take a job that is too hard for you",
+      "Do not trust a magician who hides his face",
+      "Do not keep an ox"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "writing",
+   "page": 162,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What was Don Quixote doing all the while he gave Sancho this advice?",
+     "answer": "Writing every word down on paper for him",
+     "wrong": [
+      "Mending the tear in Sancho's new clothes",
+      "Counting the lashes Sancho had given himself",
+      "Packing the armour Sancho would take with him"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why is it odd that Don Quixote wrote all the advice down for Sancho?",
+     "answer": "Sancho could not read a word of it",
+     "wrong": [
+      "Sancho was not listening",
+      "The Duke had forbidden it",
+      "Sancho had already heard all of it before"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Quixote reminds Sancho he began as a swine herder, and Sancho says that as he grew up he herded geese.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "after": 160,
+   "pages": "159-160",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 159–160 mostly about?",
+     "answer": "Sancho finally agreeing to the lashes, on his own conditions",
+     "wrong": [
+      "Don Quixote fighting the Knight of the Mirrors all over again",
+      "The Duke handing Sancho the keys to his island at last",
+      "A second boar-hunt, this time in the dark of the woods"
+     ],
+     "pages": "159-160"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "Which of these was the real surprise in pages 159–160?",
+     "answer": "The man who played Merlin was the Duke's own steward",
+     "wrong": [
+      "Dulcinea took off her mask and was Sancho's own wife",
+      "Don Quixote agreed to take half of the lashes himself",
+      "The Duke changed his mind about giving Sancho an island"
+     ],
+     "pages": "160"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "By the end of page 160 Sancho has done five lashes out of three thousand three hundred. What is most likely to happen next?",
+     "answer": "People will keep asking, and five will not be enough",
+     "wrong": [
+      "He will finish the rest before the night is over",
+      "Merlin will come back and let him off the lashes entirely",
+      "Dulcinea will appear to reward him on the next page"
+     ],
+     "pages": "160"
+    }
+   ]
+  },
+  {
+   "after": 162,
+   "pages": "161-162",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 161–162 mostly about?",
+     "answer": "Getting Sancho ready to go and govern his island",
+     "wrong": [
+      "Don Quixote riding out alone to look for Dulcinea",
+      "The Duchess hunting another boar in the mountains",
+      "Sancho counting out all three thousand three hundred"
+     ],
+     "pages": "161-162"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "What was most surprising about the advice Don Quixote gives on page 162?",
+     "answer": "He wrote it all down for a squire who could not read",
+     "wrong": [
+      "He told Sancho to give up the island straight away",
+      "He said a governor need not bother about telling the truth",
+      "He asked the Duke to come and listen to all of it"
+     ],
+     "pages": "162"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Page 162 stops in the middle of Don Quixote's advice. What do you think comes next?",
+     "answer": "More rules for Sancho, and then the island itself",
+     "wrong": [
+      "Sancho refusing the island and going home instead",
+      "Merlin arriving to count the lashes out loud",
+      "The Duke taking back everything he promised"
+     ],
+     "pages": "162"
+    }
+   ]
+  }
+ ],
+ "checkpointRules": {
+  "graded": false,
+  "countsTowardScore": false,
+  "oneTry": true,
+  "answerDelaySeconds": 10,
+  "note": "Multiple choice. Practice for the three reading-habit questions; logged for the parent view, not scored."
+ }
+}

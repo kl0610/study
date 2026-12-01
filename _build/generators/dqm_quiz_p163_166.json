@@ -1,0 +1,465 @@
+{
+ "id": "dq-163-166",
+ "book": "Don Quixote (Core Classics, abridged)",
+ "pages": "163-166",
+ "title": "Sancho Lands on His Island",
+ "h1": "Don Quixote, pages 163–166",
+ "mode": "mastery",
+ "from": "dq_pages_163_166.json",
+ "note": "Printed book page numbers. Page 163 runs on from a sentence begun on 162, and page 166 ends on a question that page 167 answers. Chapter 13 starts on page 165.",
+ "sub": "Two Stop and Think cards, then ten questions. Eight right passes it — and every one you miss sends you back to the book before it is asked again.",
+ "blurb": "The end of a long lecture on how to be a governor, a squire who would rather go to heaven as Sancho than to hell as governor, and an island that turns out to be a walled village on the Duke's own land.",
+ "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
+ "pinSalt": "dqm:dq-163-166",
+ "pinHash": "b053aeb2d3b105d1",
+ "rules": {
+  "questionsPerAttempt": 10,
+  "passScore": 8,
+  "answerDelaySeconds": 10,
+  "rereadSeconds": 120,
+  "maxFailedAttemptsBeforeParent": 2
+ },
+ "ideas": [
+  {
+   "id": "virtue",
+   "page": 163,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Don Quixote says virtue is a broad sea open to all the world. What is he telling Sancho with that?",
+     "answer": "Doing right is worth more than being born noble",
+     "wrong": [
+      "A governor should travel by sea whenever he can",
+      "Only a lord can afford to be good to the poor",
+      "Nobody"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Which of these is part of the moral advice Don Quixote gives?",
+     "answer": "Be merciful when you can be, without being unjust",
+     "wrong": [
+      "Punish every man twice, so that the island fears you",
+      "Let the tears of a beautiful woman soften your judgment",
+      "Take the side of whoever you happen to like best"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Quixote tells Sancho it is enough to punish a man without also abusing him.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "habits",
+   "page": 163,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Don Quixote turns from moral behavior to personal habits. What does he say about fingernails?",
+     "answer": "Keep them trimmed — they are not a hawk's talons",
+     "wrong": [
+      "Grow them long, the way a nobleman wears his",
+      "Keep them hidden inside a pair of leather gloves",
+      "They do not matter at all beside honest judging"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why does Don Quixote tell Sancho to be neat about his dress?",
+     "answer": "Carelessness in clothes suggests carelessness in thought",
+     "wrong": [
+      "A torn coat would remind everyone of the cursed branch",
+      "The Duke paid a great deal of money for those clothes",
+      "A governor is fined for every stain on his own doublet"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Which of these does Don Quixote tell Sancho to avoid?",
+     "answer": "Eating garlic and onions",
+     "wrong": [
+      "Reading too late",
+      "Riding a donkey anywhere on the island",
+      "Speaking to anyone before noon"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doubt",
+   "page": 163,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "At the end of all his advice, what does Don Quixote admit he is afraid of?",
+     "answer": "That Sancho's ignorance will turn the island upside down",
+     "wrong": [
+      "That the Duke will take the island back within a week",
+      "That Sancho will forget every word of it by the morning",
+      "That Merlin will not let Sancho leave the castle at all"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Don Quixote wonder aloud about telling the Duke?",
+     "answer": "That he thinks Sancho is not fit for the job",
+     "wrong": [
+      "That the whole island business is a trick and a cruelty",
+      "That Sancho should be given a bigger island than this",
+      "That he is going too"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Quixote ends his advice by saying he is sure Sancho will govern perfectly.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giveup",
+   "page": 164,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How does Sancho answer when his master says he may not be fit for the job?",
+     "answer": "He will give it up at once if that is what is thought",
+     "wrong": [
+      "He says he will prove him wrong within a month",
+      "He says the Duke has already promised and cannot go back",
+      "He refuses to speak to Don Quixote for the rest of the day"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Sancho says he can live as well one way as the other. Which two does he compare?",
+     "answer": "Sancho the simple on bread and onions, Sancho the governor on roast chicken",
+     "wrong": [
+      "Sancho the squire on the road, Sancho the farmer at home in his village",
+      "Sancho on a donkey in the rain, Sancho in the Duke's own carriage",
+      "Sancho asleep in a barn, Sancho awake all night in a judge's chair"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Sancho says that if being governor means going to the Devil, what would he rather do?",
+     "answer": "Go to heaven as Sancho than to hell as governor",
+     "wrong": [
+      "Stay at the castle and serve the Duchess instead",
+      "Hand the island straight on to his own daughter",
+      "Give up the lashes and let Dulcinea stay enchanted"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bustard",
+   "page": 164,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Sancho says he had no more thought of governing an island than one animal does. Which?",
+     "answer": "A bustard",
+     "wrong": [
+      "A boar",
+      "His own donkey",
+      "A frog that wanted to be an ox"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "The page has a picture of a bustard beside it. What kind of bird is it?",
+     "answer": "A heavy bird that can fly but mostly runs",
+     "wrong": [
+      "A sea bird that never comes to land at all",
+      "A small songbird kept in cages by noblemen",
+      "A bird of prey with talons like hooked nails"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: the bustard has almost disappeared from Europe, though it is still found in Asia, Africa and Australia.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "character",
+   "page": 164,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Don Quixote says Sancho deserves to govern a thousand islands. Why?",
+     "answer": "With all his faults, Sancho has character",
+     "wrong": [
+      "He knows the lecture by heart",
+      "He has already taken five of the three thousand lashes",
+      "No other squire would put up with so much from a master"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Don Quixote says one thing is worthless without character. What?",
+     "answer": "Knowledge",
+     "wrong": [
+      "A title",
+      "An island, however large it may be",
+      "The keys to any town in the world"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What is the last thing Don Quixote tells Sancho to hold on to?",
+     "answer": "His purpose to do what is right and just",
+     "wrong": [
+      "The paper of advice",
+      "The whip the Duchess has promised to find him",
+      "His master's own sword, in case of any trouble"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barrataria",
+   "page": 165,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Sancho is sent off to the island of Barrataria. What is it really?",
+     "answer": "A walled village on one of the Duke's estates",
+     "wrong": [
+      "A real island, a day's sail from the Duke's castle",
+      "The castle itself, with everyone pretending otherwise",
+      "An empty house in the woods where the hunt had been"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "About how many people lived in the place Sancho was told was his island?",
+     "answer": "About a thousand",
+     "wrong": [
+      "Three or four",
+      "Thirty thousand",
+      "Three thousand three hundred"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: the Duke and Duchess sent Sancho there as part of their plan for amusing themselves with the knight and his squire.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "welcome",
+   "page": 165,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What happened when Sancho's party reached the gates of the town?",
+     "answer": "Bells rang and crowds came out to welcome him",
+     "wrong": [
+      "The gates were shut and nobody would open them",
+      "A single servant met them and showed them inside",
+      "The people laughed at him openly from the walls"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Where did the townspeople take their new governor first?",
+     "answer": "To the church, to give thanks for his arrival",
+     "wrong": [
+      "To the courthouse, to take the judge's chair",
+      "To the gates, to be handed the keys of the town",
+      "To an inn, to be fed before anything else began"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: the townspeople took Sancho to the courthouse before they took him to the church.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "keys",
+   "page": 166,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What title was Sancho formally given along with the keys to the town?",
+     "answer": "Perpetual Governor of the Island of Barrataria",
+     "wrong": [
+      "Lord High Admiral of the Duke's whole estate",
+      "Knight of the Island, second only to his master",
+      "Chief Judge and Keeper of the Keys of the Town"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What astonished the people who were not in on the secret?",
+     "answer": "How fat and short the new governor was, and how he was dressed",
+     "wrong": [
+      "That he arrived on a donkey instead of on a good horse",
+      "That he could not read a single word of their language",
+      "That he had brought no servants of his own with him at all"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: everyone in the town was in on the secret about the game being played on Sancho.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "letters",
+   "page": 166,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "In the courthouse Sancho sees large letters painted on the wall. Why does he ask what they say?",
+     "answer": "He cannot read",
+     "wrong": [
+      "Too high up",
+      "They are written in another language",
+      "The steward is standing in front of them"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What was the writing on the courthouse wall?",
+     "answer": "The record of the day he became governor",
+     "wrong": [
+      "The intricate questions he was about to be asked",
+      "The laws of the island, for the governor to swear to",
+      "A list of every governor the island has ever had"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "The writing ends by naming Lord Don Sancho Panza. What does Sancho ask?",
+     "answer": "Who Don Sancho Panza is",
+     "wrong": [
+      "If the man is alive",
+      "Why the steward will not read it out",
+      "How long the man governed the island for"
+     ]
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "after": 164,
+   "pages": "163-164",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 163–164 mostly about?",
+     "answer": "The end of Don Quixote's advice, and Sancho answering it",
+     "wrong": [
+      "Sancho arriving at his island and being given the keys",
+      "The Duchess looking for a whip that would not hurt",
+      "A second boar-hunt in the mountains above the castle"
+     ],
+     "pages": "163-164"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "Which of these was the real surprise in pages 163–164?",
+     "answer": "Don Quixote says out loud that Sancho may not be fit for it",
+     "wrong": [
+      "Sancho refuses to listen to a word of the advice",
+      "Don Quixote decides to govern the island himself",
+      "The Duke tears up the promise he made about the island"
+     ],
+     "pages": "163"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Don Quixote fears Sancho's ignorance will turn the island upside down. What do you think will happen when Sancho gets there?",
+     "answer": "He will be tested, and surprise people",
+     "wrong": [
+      "He will be sent straight home again",
+      "He will refuse the island at the gates",
+      "Nothing at all, because there is no island"
+     ],
+     "pages": "163-164"
+    }
+   ]
+  },
+  {
+   "after": 166,
+   "pages": "165-166",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 165–166 mostly about?",
+     "answer": "Sancho arriving at Barrataria and being made governor",
+     "wrong": [
+      "Don Quixote following Sancho secretly to the village",
+      "The Duke's steward confessing the whole trick to Sancho",
+      "Sancho judging his first case from the judge's chair"
+     ],
+     "pages": "165-166"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "What was most surprising about the island of Barrataria?",
+     "answer": "It is not an island — it is a walled village",
+     "wrong": [
+      "It has more people living on it than the Duke's castle",
+      "It is governed by a steward who refuses to leave it",
+      "It is the same village Sancho and his wife came from"
+     ],
+     "pages": "165"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "The steward says the custom is for a new governor to answer intricate questions. What do you think comes next?",
+     "answer": "Hard questions, and Sancho having to judge them",
+     "wrong": [
+      "Sancho admitting he cannot read and going home",
+      "The Duke arriving to take the island back again",
+      "A feast, and no questions asked of him at all"
+     ],
+     "pages": "166"
+    }
+   ]
+  }
+ ],
+ "checkpointRules": {
+  "graded": false,
+  "countsTowardScore": false,
+  "oneTry": true,
+  "answerDelaySeconds": 10,
+  "note": "Multiple choice. Practice for the three reading-habit questions; logged for the parent view, not scored."
+ }
+}
