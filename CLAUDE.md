@@ -124,10 +124,13 @@ What a sentences spec has to be:
 - **One part, `"type": "say"`, every item worth 2 points.** `"outof"` declares
   its own total, so it is not refused for not being 50 — but the rehearsal next
   door still is, and must stay out of 50.
-- **Eight prompts: four asking for two words in one sentence, four for one.**
-  The pairs are the point. Picking two words that have to sit in one sentence
-  is where he has to actually hold both meanings, and a set of eight singles is
-  a set of eight easy ones.
+- **Half the prompts ask for two words in one sentence, half for one, and
+  every word on the list is asked for exactly once.** That is eight prompts for
+  a twelve-word list and ten for a fifteen-word one -- the count follows the
+  list, it is not eight by rule. The pairs are the point: picking two words that
+  have to sit in one sentence is where he has to actually hold both meanings,
+  and a set of singles is a set of easy ones. `probe_sentences.js` checks the
+  halves and the no-word-twice, so a set that quietly drops a word says so.
 - **Every headword on the list asked for somewhere.** `gen_wwtest.py` refuses a
   set that leaves one out, reading the list from the `"from"` spec next door.
 - **A `"rule"` line**, or the page tells him he is sitting the teacher's
@@ -333,8 +336,14 @@ _source/science/  CKSci_G5U1_Matter_TG.pdf                        173 pp
                   CKSci_G5EarthSystems_TG.pdf                     176 pp
                   CKSci_G5EarthSystems_SR.pdf                      76 pp
                     — Book 3, Modeling Earth's Systems. Chapter 1 built as two
-                      apps by page range. `printed = PDF − 5`, confirmed on the
-                      chapter openings in the table of contents.
+                      apps by page range; chapter 4 built whole. `printed =
+                      PDF − 6` — **not − 5, which is what this said until
+                      2 Dec 2026**. Confirmed against the printed number in the
+                      footer at four places: PDF 7 is page 1, PDF 29 is page 23,
+                      PDF 34 is page 28, PDF 35 is page 29. Read the footer, not
+                      the table of contents: the contents gave the right printed
+                      page and the wrong arithmetic, and chapter 4 would have
+                      cited every passage a page out.
 _source/reading/  CC_SherlockHolmes_Reader_W1.pdf                 228 pp
                   Core-Classics-Sherlock-Holmes-Teacher-Guide.pdf  92 pp
 ```

@@ -535,6 +535,30 @@ def wwsent8(s):
     return Patcher(s, "wwsent8")
 
 
+def wwsent9(s):
+    """Word List 9 practice sentences. Ten prompts rather than eight, because
+    the list is fifteen words rather than twelve and every word has to be
+    asked for somewhere: five prompts take two words each, five take one.
+    Config only."""
+    return Patcher(s, "wwsent9")
+
+
+def vocab9(s):
+    """Word List 9 sheet — thirty-one meanings over twenty-two word forms, the
+    longest list of the year so far. Config only."""
+    return Patcher(s, "vocabulary9")
+
+
+def vtest9(s):
+    """Word List 9 practice forms — config only."""
+    return Patcher(s, "vocabtest9")
+
+
+def wwtest9(s):
+    """Word List 9 test rehearsal, the five-part paper — config only."""
+    return Patcher(s, "wwtest9")
+
+
 def vocab8(s):
     """Word List 8 sheet — config only."""
     return Patcher(s, "vocabulary8")
@@ -790,6 +814,16 @@ APPS = {
                                            dragon=["all"])),
     "history/ae-explorers":        (aeexp, dict(app="aeexp", shake="#card", lift=None,
                                            dragon=["match"])),
+    "vocabulary/ww6-lesson9":      (vocab9, dict(app="vocabulary9", shake="#sheet",
+                                           lift=".bar", dragon=["sheet"])),
+    "vocabulary/ww6-lesson9-test": (vtest9, dict(app="vocabtest9", shake=None, lift=None,
+                                           dragon=["final"], hud=False)),
+    "vocabulary/ww6-lesson9-exam": (wwtest9, dict(app="wwtest9", shake="#card", lift=None,
+                                           dragon=["p5"])),
+    # One part, so the dragon sits on it — there is no easier section to clear
+    # it on, which is the point of the thing.
+    "vocabulary/ww6-lesson9-sentences": (wwsent9, dict(app="wwsent9", shake="#card",
+                                           lift=None, dragon=["s1"])),
     "vocabulary/ww6-lesson8":      (vocab8, dict(app="vocabulary8", shake="#sheet",
                                            lift=".bar", dragon=["sheet"])),
     "vocabulary/ww6-lesson8-test": (vtest8, dict(app="vocabtest8", shake=None, lift=None,
@@ -852,6 +886,11 @@ APPS = {
     "science/g5-matter-ch5":  (sci5,  dict(app="science5",   shake="#card",   lift=None,
                                            dragon=["m1"])),
     "science/g5-matter-ch6":  (sci6,  dict(app="science6",   shake="#card",   lift=None,
+                                           dragon=["m1"])),
+    # Chapter 4, The Biosphere, printed pages 23-28. Chapters 2 and 3 were
+    # never set at home, so the hub shows them as gaps rather than quietly
+    # renumbering what was built.
+    "science/g5-earth-ch4":   (earth("4"), dict(app="earth4", shake="#card", lift=None,
                                            dragon=["m1"])),
     "science/g5-earth-ch1a":  (earth("1a"), dict(app="earth1a", shake="#card", lift=None,
                                            dragon=["m1"])),

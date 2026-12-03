@@ -137,6 +137,71 @@ const TRIALS = [
    ["You can interpret a French letter into English, or you can interpret a dog's growl as a warning."],
    []],
 
+  ["sentences_l9.json", "conserve",
+   ["The village has to conserve what is left in the well, because the only other water resource is a river ten miles away.",
+    "Coal was the one resource the town had, so the miners were told to conserve it and burn less of it each winter."],
+   ["The resource was a resource and we should conserve the resource.",
+    "We must conserve our resource because it is good."]],
+
+  ["sentences_l9.json", "contaminate",
+   ["A leaking oil drum behind the garage began to contaminate the soil, and the lettuces grew with an impurity nobody could wash off."],
+   ["The impurity will contaminate things and that is bad."]],
+
+  ["sentences_l9.json", "extravagant",
+   ["A frugal holiday is a tent in a field, but an extravagant one is a hotel with a pool and somebody to carry your bags."],
+   ["Being extravagant is different from being frugal."]],
+
+  ["sentences_l9.json", "perpetual",
+   ["The perpetual barking of the dog next door began to aggravate my mother until she finally went round to complain."],
+   ["The perpetual thing will aggravate you a lot."]],
+
+  ["sentences_l9.json", "drastic",
+   ["The council took the drastic step of banning cars from the park, and the litter began to diminish within a month."],
+   ["We made a drastic change and things diminish now."]],
+
+  ["sentences_l9.json", "accumulate",
+   ["Dirty plates accumulate in the sink all week because nobody in this house will wash one up until Sunday."],
+   ["Things accumulate when you do not deal with them."]],
+
+  ["sentences_l9.json", "peril",
+   ["Climbing the cliff path in a storm put the whole party in peril, because one slip there is a hundred-foot fall."],
+   ["There is a lot of peril in the world today."]],
+
+  ["sentences_l9.json", "substitute",
+   ["When the flour ran out, my father had to substitute oats in the biscuits and they turned out better than usual."],
+   ["I will substitute a substitute for the substitute."]],
+
+  /* The prompt asks for sustain in its first sense. The second bad sentence
+     below is perfectly good English using the other meaning, which is exactly
+     the answer this check exists to question. */
+  ["sentences_l9.json", "sustain",
+   ["A fire and a blanket were all that could sustain the climbers through the storm on the second night."],
+   ["He will sustain himself with sustaining things.",
+    "The goalkeeper sustained a broken wrist in the second half of the match."]],
+
+  /* Same again for vital: the prompt asks for "of the greatest importance",
+     and the second bad sentence answers with "necessary for life". */
+  ["sentences_l9.json", "vital",
+   ["It is vital that we book the tickets tonight, because the train sells out every Friday and there is no later one."],
+   ["It is vital.",
+    "Water is vital for every living thing on the planet."]],
+
+  ["wwtest_l9.json", "frugal",
+   ["A frugal cook makes soup out of yesterday's bones, while an extravagant one throws them away and buys a steak."],
+   ["Frugal and extravagant are opposites of each other."]],
+  ["wwtest_l9.json", "vital",
+   ["Clean water is vital to a village, and a single impurity such as sewage in the well can make everybody ill."],
+   ["Vital means very important and an impurity is bad."]],
+  ["wwtest_l9.json", "accumulate",
+   ["Washing accumulates in the basket all week, and only begins to diminish on Sunday when my mother gives in."],
+   ["Things accumulate and then they diminish again."]],
+  ["wwtest_l9.json", "imperil",
+   ["Swimming out past the rocks can imperil even a strong swimmer, because the peril is a current that drags you under."],
+   []],
+  ["wwtest_l9.json", "drastic",
+   ["The school took the drastic step of shutting the showers, but it could also conserve hot water simply by mending the dripping taps."],
+   []],
+
   ["wwtest_l5.json", "diligent",
    ["A diligent pianist practises for an hour every evening, so the scales she hated in September are easy by Christmas."],
    []],

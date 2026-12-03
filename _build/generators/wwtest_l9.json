@@ -1,0 +1,269 @@
+{
+ "book": "Wordly Wise 3000, Book 6",
+ "lesson": "Word List 9",
+ "cite": "Wordly Wise 3000, Book 6, Word List 9",
+ "title": "Word List 9 — Test rehearsal",
+ "from": "ww6_l9.json",
+ "intro": "Five parts, fifty points, laid out the way the real one is. Part III asks you to write the word yourself, and Part V asks for whole sentences — those are the two that catch people out.",
+ "parts": [
+  {
+   "id": "p1",
+   "name": "Part I",
+   "title": "Vocabulary Matching",
+   "pts": 15,
+   "each": 1,
+   "how": "Choose the letter of the best definition for each word.",
+   "type": "match",
+   "defs": [
+    ["A", "careful in spending or using something"],
+    ["B", "to make or become smaller or less; to reduce"],
+    ["C", "danger; something that is dangerous"],
+    ["D", "to save by using carefully"],
+    ["E", "necessary for continued life; or of the greatest importance"],
+    ["F", "something that is harmful or dirty"],
+    ["G", "to keep up and support; or to suffer or undergo"],
+    ["H", "severe; extreme"],
+    ["I", "to increase in number or amount; to pile up or gather"],
+    ["J", "a supply that can be used when there is a need"],
+    ["K", "to harm by contact with something undesirable"],
+    ["L", "spending, costing or using more than is required"],
+    ["M", "to make worse; or to anger or annoy"],
+    ["N", "to replace one thing or person with another"],
+    ["O", "lasting or seeming to last forever; continuous"]
+   ],
+   "items": [
+    {"w": "accumulate",  "a": "I"},
+    {"w": "aggravate",   "a": "M"},
+    {"w": "conserve",    "a": "D"},
+    {"w": "contaminate", "a": "K"},
+    {"w": "diminish",    "a": "B"},
+    {"w": "drastic",     "a": "H"},
+    {"w": "extravagant", "a": "L"},
+    {"w": "frugal",      "a": "A"},
+    {"w": "impurity",    "a": "F"},
+    {"w": "peril",       "a": "C"},
+    {"w": "perpetual",   "a": "O"},
+    {"w": "resource",    "a": "J"},
+    {"w": "substitute",  "a": "N"},
+    {"w": "sustain",     "a": "G"},
+    {"w": "vital",       "a": "E"}
+   ]
+  },
+  {
+   "id": "p2",
+   "name": "Part II",
+   "title": "Multiple Choice: Meaning in Context",
+   "pts": 10,
+   "each": 1,
+   "how": "Choose the word that best completes each sentence.",
+   "type": "pick",
+   "items": [
+    {"q": "An inch of snow will ______ on the path if it falls all night.",
+     "opts": ["accumulate", "aggravate", "substitute", "conserve"], "a": 0,
+     "why": "To increase in number or amount; to pile up. Snow gathering on the path is the plainest picture of it there is."},
+    {"q": "Lower speed limits help drivers ______ fuel on a long journey.",
+     "opts": ["contaminate", "conserve", "accumulate", "imperil"], "a": 1,
+     "why": "To save by using carefully. The noun is conservation — the saving or protection of something through careful use."},
+    {"q": "A sandwich after school will ______ your hunger before dinner is ready.",
+     "opts": ["accumulate", "aggravate", "sustain", "diminish"], "a": 3,
+     "why": "To make or become smaller or less. Accumulate is its opposite, which is why it is sitting in the list."},
+    {"q": "Losing the whole crop called for ______ measures, so the farmer sold half his land.",
+     "opts": ["frugal", "perilous", "drastic", "vital"], "a": 2,
+     "why": "Severe; extreme. A drastic step is a big one taken because nothing smaller will do."},
+    {"q": "My ______ aunt mends her own shoes and has never wasted a penny in her life.",
+     "opts": ["frugal", "extravagant", "perpetual", "drastic"], "a": 0,
+     "why": "Careful in spending or using something. Extravagant is the exact opposite and is the trap in this question."},
+    {"q": "Filtering the water removes every ______ before it reaches the taps.",
+     "opts": ["resource", "impurity", "aggravation", "substitute"], "a": 1,
+     "why": "Something that is harmful or dirty. The im- is the negative here: not pure."},
+    {"q": "The sailor understood the ______ of crossing the Atlantic alone in a small boat.",
+     "opts": ["resource", "impurity", "extravagance", "peril"], "a": 3,
+     "why": "Danger; something that is dangerous. The verb is imperil, and the adjective is perilous."},
+    {"q": "A ______ rain has been falling for nine days and shows no sign of stopping.",
+     "opts": ["drastic", "frugal", "perpetual", "resourceful"], "a": 2,
+     "why": "Lasting or seeming to last forever; continuous. Nine days of rain only seems forever, which is exactly what the word allows."},
+    {"q": "A ______ person finds a way out of a problem that would stop anybody else.",
+     "opts": ["resourceful", "extravagant", "perilous", "frugal"], "a": 0,
+     "why": "Able to deal with difficult problems. It is built on resource in its second meaning: skill in dealing with difficult situations."},
+    {"q": "Their belief that help was coming was enough to ______ them for four days.",
+     "opts": ["imperil", "diminish", "accumulate", "sustain"], "a": 3,
+     "why": "To keep up; to support. Its other meaning is to suffer or undergo, as in sustaining an injury."}
+   ]
+  },
+  {
+   "id": "p3",
+   "name": "Part III",
+   "title": "Synonyms, Antonyms & Word Relationships",
+   "pts": 10,
+   "each": 1,
+   "how": "Write the best vocabulary word on each line. Spelling counts.",
+   "type": "write",
+   "items": [
+    {"q": "An antonym for wasteful:", "ok": ["frugal"],
+     "why": "Frugal — careful in spending or using something."},
+    {"q": "A synonym for danger:", "ok": ["peril"],
+     "why": "Peril. Watch the spelling: one l, and no double r."},
+    {"q": "A verb meaning to place in danger:", "ok": ["imperil"],
+     "why": "Imperil. The im- here does not mean not — it means into."},
+    {"q": "A verb meaning to make a thing worse, or to anger somebody:", "ok": ["aggravate"],
+     "why": "Aggravate — both meanings are on the list, so know them both. Two g's."},
+    {"q": "A noun meaning the protection of something by using it carefully:",
+     "ok": ["conservation"],
+     "why": "Conservation. The verb is conserve; the -ve turns into -vation."},
+    {"q": "The noun that goes with the adjective extravagant:", "ok": ["extravagance"],
+     "why": "Extravagance. The -ant ending turns into -ance, and it carries two meanings: the habit of wasting money, and a thing you cannot really afford."},
+    {"q": "A noun meaning the act or result of making something dirty or harmful:",
+     "ok": ["contamination"],
+     "why": "Contamination — what happens when something undesirable gets in."},
+    {"q": "An adjective meaning able to deal with difficult problems:", "ok": ["resourceful"],
+     "why": "Resourceful. It is built on the second meaning of resource: skill in dealing with difficult situations."},
+    {"q": "An adjective meaning lasting forever, or seeming to:", "ok": ["perpetual"],
+     "why": "Perpetual — continuous. The ending is -ual, not -ual with an extra a."},
+    {"q": "One word on this list is a verb, a noun and an adjective: to replace, a replacement, and acting in place of something else.",
+     "ok": ["substitute"],
+     "why": "Substitute. Cooks substitute lemon for vinegar; Luis is the substitute; the substitute teacher takes the class."}
+   ]
+  },
+  {
+   "id": "p4",
+   "name": "Part IV",
+   "title": "Parts of Speech",
+   "pts": 5,
+   "each": 1,
+   "how": "Write noun, verb, adjective or adverb for the bold word as it is used.",
+   "type": "pos",
+   "items": [
+    {"q": "The <b>substitute</b> teacher tolerated the class's antics all week.",
+     "a": "adjective",
+     "why": "An adjective here — it tells you which teacher. On its own, substitute is also a verb and a noun, which is why this one is worth a mark."},
+    {"q": "Snow <b>accumulated</b> on the windowsill all through the night.",
+     "a": "verb",
+     "why": "A verb. The -ed ending is the clue: it is something the snow did."},
+    {"q": "The sailor understood the <b>peril</b> of a solo crossing of the Atlantic.",
+     "a": "noun",
+     "why": "A noun — the danger itself. Imperil is the verb and perilous is the adjective."},
+    {"q": "Clean water is <b>vital</b> for our health.",
+     "a": "adjective",
+     "why": "An adjective — it describes the water. Vital is only ever an adjective, in all three of its meanings."},
+    {"q": "Deer and rabbits are a continuous <b>aggravation</b> to rural gardeners.",
+     "a": "noun",
+     "why": "A noun — the thing being complained about. Aggravate is the verb."}
+   ]
+  },
+  {
+   "id": "p5",
+   "name": "Part V",
+   "title": "Application & Critical Thinking",
+   "pts": 10,
+   "each": 2,
+   "how": "Answer in complete sentences, using the vocabulary word correctly.",
+   "type": "say",
+   "items": [
+    {"q": "Explain the difference between somebody who is <b>frugal</b> and somebody who is <b>extravagant</b>.",
+     "need": ["frugal", "extravagant"],
+     "model": "A frugal shopper mends her old coat and keeps the money, while an extravagant one buys a new coat every winter whether she needs it or not.",
+     "sense": {
+      "ask": "One of them holds on to money and the other lets it go. Say what each one actually does.",
+      "show": [
+       {"of": ["but", "while", "whereas", "although", "though", "however", "yet",
+               "instead", "difference", "differ", "other hand", "not the same"],
+        "why": "You are explaining a difference, so both halves have to be in the one answer, with a but or a while between them."},
+       {"of": ["money", "penny", "pound", "dollar", "cash", "save", "spend", "spent",
+               "cost", "price", "cheap", "expensive", "afford", "buy", "bought",
+               "bill", "budget", "waste", "mend", "reuse", "second hand", "sale",
+               "bargain", "coat", "shoe", "meal", "present", "gift", "car",
+               "holiday", "phone", "toy", "new", "old"],
+        "why": "Both words are about money. Say what each person spends it on, or refuses to spend it on."}
+      ],
+      "avoid": [
+       {"of": ["means", "definition", "dictionary", "is when", "is where", "is a word",
+               "opposite of"],
+        "why": "That tells me what the words mean instead of using them. Write a sentence where they are just doing their job."}
+      ]
+     }},
+
+    {"q": "Why is clean water <b>vital</b>, and what happens when an <b>impurity</b> gets into it?",
+     "need": ["vital", "impurity"],
+     "model": "Clean water is vital because nobody can live without drinking it, and a single impurity such as lead or sewage can make a whole town ill.",
+     "sense": {
+      "ask": "Say why people cannot do without it, and then name something that could get into it.",
+      "show": [
+       {"of": ["live", "life", "alive", "drink", "survive", "health", "die", "dead",
+               "body", "thirst", "grow", "crop", "wash", "cook", "town", "city",
+               "village", "people", "everyone", "nobody", "cannot", "without", "need"],
+        "why": "Vital means you cannot do without it. Say what would happen to people with no clean water at all."},
+       {"of": ["lead", "sewage", "chemical", "waste", "dirt", "mud", "germ", "bacteria",
+               "virus", "salt", "rust", "metal", "oil", "petrol", "fertiliser",
+               "fertilizer", "pesticide", "rubbish", "litter", "poison", "plastic",
+               "sand", "ill", "sick", "disease", "unsafe", "boil", "filter", "taste",
+               "smell", "brown", "cloudy"],
+        "why": "Name the thing that gets in, or say what it does to the water and to the people who drink it."}
+      ]
+     }},
+
+    {"q": "Use <b>accumulate</b> and <b>diminish</b> together in one logical sentence.",
+     "need": ["accumulate", "diminish"],
+     "model": "Snow accumulated on the roof for three days, and only began to diminish when the sun finally came out on Thursday.",
+     "sense": {
+      "ask": "One thing is piling up and another is shrinking away. Say what each of them is.",
+      "show": [
+       {"of": ["snow", "leaf", "leaves", "dust", "rubbish", "litter", "post", "letter",
+               "bill", "homework", "washing", "dish", "plate", "money", "saving",
+               "toy", "book", "box", "junk", "ice", "sand", "mud", "water", "heap",
+               "pile", "roof", "floor", "corner", "garage", "shed", "desk", "sink",
+               "drift", "inch", "foot", "day", "week", "month"],
+        "why": "Say what is piling up — the snow, the washing, the pile of homework on the desk."},
+       {"of": ["sun", "melt", "warm", "heat", "thaw", "spring", "clear", "tidy",
+               "shrank", "shrink", "smaller", "less", "away", "gone", "finish",
+               "finally", "once", "after", "until", "when", "began", "start", "end",
+               "over", "spend", "eat", "ate", "drink", "use"],
+        "why": "Say what makes the other thing get smaller, or when it finally starts to shrink."}
+      ],
+      "avoid": [
+       {"of": ["means", "definition", "dictionary", "is when", "is where", "is a word",
+               "opposite of"],
+        "why": "That tells me what the words mean instead of using them. Write a sentence where they are just doing their job."}
+      ]
+     }},
+
+    {"q": "Give an example of something that could <b>imperil</b> a person, and say what the <b>peril</b> actually is.",
+     "need": ["imperil", "peril"],
+     "model": "Driving too fast in fog can imperil everyone in the car, because the peril is that a lorry may be stopped just ahead where the driver cannot see it.",
+     "sense": {
+      "ask": "Name the dangerous thing first, and then say exactly what could go wrong.",
+      "show": [
+       {"of": ["driving", "drive", "driver", "car", "lorry", "truck", "bike", "road",
+               "fog", "ice", "snow", "rain", "storm", "sea", "boat", "ship", "swim",
+               "river", "cliff", "climb", "mountain", "fire", "smoke", "wire",
+               "electric", "gas", "knife", "ladder", "roof", "traffic", "speed",
+               "fast", "dark", "night", "crossing", "railway", "train"],
+        "why": "Name the actual thing that puts somebody in danger, rather than only saying that it is dangerous."},
+       {"of": ["crash", "hit", "fall", "drown", "burn", "hurt", "injur", "kill", "die",
+               "dead", "trapped", "lost", "cold", "shock", "break", "broken",
+               "cannot see", "too late", "stop", "ahead", "swept", "carried", "under",
+               "over"],
+        "why": "Say what could actually happen to the person, or the sentence never says what the danger is."}
+      ]
+     }},
+
+    {"q": "A town has to cut its water use in half. Give one <b>drastic</b> step it could take, and one way it could <b>conserve</b> water without anybody noticing.",
+     "need": ["drastic", "conserve"],
+     "model": "A drastic step would be to shut the swimming pool for the whole summer, but the town could also conserve water quietly by fixing every leaking pipe under the streets.",
+     "sense": {
+      "ask": "One big step that people would notice, and one small step that they would not. Say both of them.",
+      "show": [
+       {"of": ["but", "while", "whereas", "although", "though", "however", "yet",
+               "instead", "also", "second", "other"],
+        "why": "The question asks for two different steps, so the two of them have to be joined up in the one answer."},
+       {"of": ["pool", "bath", "shower", "hose", "sprinkler", "garden", "lawn", "tap",
+               "toilet", "flush", "wash", "laundry", "dish", "car", "leak", "pipe",
+               "drip", "meter", "fountain", "fix", "mend", "repair", "shut", "clos",
+               "ban", "stop", "limit", "ration", "shorter", "less", "half", "rain",
+               "barrel", "reuse", "recycl"],
+        "why": "Name the actual water that somebody uses — the pool, the hose, the leaking pipe. A step nobody can picture is not a step."}
+      ]
+     }}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "book": "Wordly Wise 3000, Book 6",
+ "lesson": "Word List 9",
+ "cite": "Wordly Wise 3000, Book 6, Word List 9",
+ "title": "Word List 9 — Practice sentences",
+ "from": "ww6_l9.json",
+ "outof": 20,
+ "intro": "Ten prompts. Five ask for two words in one sentence and five ask for one, and between them they use every word on the list. This is the part of the test nobody can guess their way through.",
+ "rule": "Ten prompts, two points each — <b>20 points</b>. There is nothing here to tap. You write the sentence; the app checks it is a proper sentence <i>and</i> looks for the thing the question was actually after; then you read an answer that would score full marks and mark your own against it honestly.",
+ "parts": [
+  {
+   "id": "s1",
+   "name": "Practice sentences",
+   "title": "Use the words in sentences of your own",
+   "pts": 20,
+   "each": 2,
+   "how": "Answer in complete sentences, using the vocabulary word correctly.",
+   "type": "say",
+   "items": [
+
+    {"q": "Use <b>conserve</b> and <b>resource</b> together in one logical sentence.",
+     "need": ["conserve", "resource"],
+     "model": "Fresh water is the one resource a desert town cannot replace, so everybody there has to conserve every drop they pump out of the ground.",
+     "sense": {
+      "ask": "Say what the supply actually is, and then what people do differently because there is not much of it.",
+      "show": [
+       {"of": ["water", "fuel", "petrol", "diesel", "coal", "oil", "gas", "wood",
+               "timber", "forest", "tree", "soil", "land", "fish", "food",
+               "electric", "power", "paper", "metal", "copper", "iron", "battery",
+               "heat", "ink", "seed", "grain", "money", "time"],
+        "why": "A resource is a supply of something. Say what the supply actually is — water, fuel, wood, electricity."},
+       {"of": ["save", "careful", "less", "little", "short", "shortage", "run out",
+               "ran out", "dry", "drought", "waste", "limit", "ration", "reuse",
+               "recycl", "last", "left", "drop", "sparing", "switch off", "turn off",
+               "mend", "leak", "replace", "cannot", "must", "have to", "everybody",
+               "town", "village", "city", "country", "pump", "well", "tank"],
+        "why": "Conserve means using a thing carefully so that it lasts. Say what people do differently, or why they have to."}
+      ],
+      "avoid": [
+       {"of": ["means", "definition", "dictionary", "is when", "is where", "is a word",
+               "opposite of"],
+        "why": "That tells me what the words mean instead of using them. Write a sentence where they are just doing their job."}
+      ]
+     }},
+
+    {"q": "Use <b>contaminate</b> and <b>impurity</b> together in one logical sentence.",
+     "need": ["contaminate", "impurity"],
+     "model": "One rusty barrel buried near the stream was enough to contaminate the whole village supply, and the tests found an impurity in every bucket they filled.",
+     "sense": {
+      "ask": "Name the thing that does the harm, and then say what it spoils and who has to live with it.",
+      "show": [
+       {"of": ["rust", "barrel", "drum", "chemical", "petrol", "oil", "paint",
+               "sewage", "drain", "waste", "rubbish", "tip", "dump", "factory",
+               "farm", "slurry", "manure", "fertiliser", "fertilizer", "pesticide",
+               "spray", "lead", "mercury", "germ", "bacteria", "mud", "dust",
+               "smoke", "ash", "battery", "plastic", "litter"],
+        "why": "Name the thing that does the harm — the leaking barrel, the sewage, the chemical sprayed on the field."},
+       {"of": ["water", "stream", "river", "lake", "pond", "well", "spring", "tap",
+               "supply", "reservoir", "soil", "ground", "crop", "field", "food",
+               "milk", "air", "fish", "drink", "bucket", "tank", "bottle", "village",
+               "town", "school", "everybody", "unsafe", "ill", "sick", "test",
+               "sample", "smell", "taste"],
+        "why": "Say what gets spoiled, and who has to drink it or live with it afterwards."}
+      ],
+      "avoid": [
+       {"of": ["means", "definition", "dictionary", "is when", "is where", "is a word",
+               "opposite of"],
+        "why": "That tells me what the words mean instead of using them. Write a sentence where they are just doing their job."}
+      ]
+     }},
+
+    {"q": "Explain the difference between something <b>extravagant</b> and something <b>frugal</b>. Neither of them is simply the better one.",
+     "need": ["extravagant", "frugal"],
+     "model": "A frugal birthday is a cake my mother bakes at home, while an extravagant one means a hired hall and a caterer nobody can really afford.",
+     "sense": {
+      "ask": "One of them holds on to money and the other lets it go. Say what each one actually buys, or refuses to buy.",
+      "show": [
+       {"of": ["but", "while", "whereas", "although", "though", "however", "yet",
+               "instead", "difference", "differ", "other hand", "not the same"],
+        "why": "You are explaining a difference, so the sentence needs a turn in it — a but, a while, a whereas."},
+       {"of": ["money", "penny", "pound", "dollar", "cash", "save", "spend", "spent",
+               "cost", "price", "cheap", "expensive", "afford", "buy", "bought",
+               "bill", "budget", "waste", "mend", "reuse", "home", "bake", "cook",
+               "hire", "caterer", "hall", "party", "birthday", "present", "gift",
+               "meal", "holiday", "car", "coat", "shoe", "phone", "new", "old"],
+        "why": "Both words are about money. Say what is being bought or not bought, and roughly what it costs."}
+      ]
+     }},
+
+    {"q": "Use <b>perpetual</b> and <b>aggravate</b> together in one logical sentence — something that never stops, and the effect it has on somebody.",
+     "need": ["perpetual", "aggravate"],
+     "model": "The perpetual thud of music through the ceiling began to aggravate my father more every evening, until he finally went upstairs to knock on the door.",
+     "sense": {
+      "ask": "Say what the never-ending thing actually is, and then what it does to the person who has to listen to it.",
+      "show": [
+       {"of": ["noise", "music", "drum", "thud", "bang", "hammer", "drill", "traffic",
+               "siren", "alarm", "barking", "dog", "baby", "crying", "rain", "drip",
+               "wind", "buzz", "hum", "beep", "talking", "chatter", "question",
+               "moaning", "whistle", "snoring", "ache", "itch", "pain", "roadwork",
+               "building", "ceiling", "wall", "upstairs", "next door", "outside",
+               "engine"],
+        "why": "Say what the thing actually is — the drilling, the dripping tap, the dog two gardens away."},
+       {"of": ["anger", "angry", "annoy", "cross", "temper", "furious", "mad",
+               "nerve", "patience", "snap", "shout", "complain", "knock", "bang on",
+               "headache", "tired", "sleep", "concentrate", "work", "study", "worse",
+               "every", "until", "finally", "in the end", "at last", "after"],
+        "why": "Aggravate means to annoy, or to make worse. Say what it does to the person, or what they end up doing about it."}
+      ],
+      "avoid": [
+       {"of": ["means", "definition", "dictionary", "is when", "is where", "is a word",
+               "opposite of"],
+        "why": "That tells me what the words mean instead of using them. Write a sentence where they are just doing their job."}
+      ]
+     }},
+
+    {"q": "Use <b>drastic</b> and <b>diminish</b> together in one logical sentence.",
+     "need": ["drastic", "diminish"],
+     "model": "After the drastic step of banning cars from the high street, the smoke in the air began to diminish within a month.",
+     "sense": {
+      "ask": "Say what big thing was actually done, and then what got smaller because of it.",
+      "show": [
+       {"of": ["ban", "clos", "shut", "stop", "cancel", "sell", "sold",
+               "cut", "half", "quit", "move", "demolish", "pull down", "sack",
+               "fire", "evacuat", "law", "rule", "fine", "tax", "limit", "ration",
+               "curfew", "lock"],
+        "why": "A drastic step is a big one. Say what was actually done — banned, closed, sold, cancelled."},
+       {"of": ["smoke", "smog", "dust", "noise", "traffic", "crowd", "number",
+               "queue", "waste", "rubbish", "bill", "cost", "price", "water", "fuel",
+               "litter", "crime", "accident", "illness", "hunger", "debt", "stock",
+               "supply", "fewer", "less", "smaller", "month", "week", "year",
+               "within", "soon", "once"],
+        "why": "Say what got smaller, and roughly how long it took — a thing that shrinks for no reason has not been explained."}
+      ]
+     }},
+
+    {"q": "Use <b>accumulate</b> in a sentence of your own, about something that piles up when nobody deals with it.",
+     "need": ["accumulate"],
+     "model": "Letters and junk mail accumulate on the mat behind our front door whenever we are away for a fortnight.",
+     "sense": {
+      "ask": "Say what is piling up, and then where it piles up or how long it takes.",
+      "show": [
+       {"of": ["letter", "post", "mail", "bill", "paper", "newspaper", "magazine",
+               "dish", "plate", "cup", "washing", "laundry", "rubbish", "litter",
+               "bin", "dust", "leaf", "leaves", "snow", "mud", "sand", "toy",
+               "book", "box", "junk", "homework", "email", "message", "sock",
+               "shoe", "coat", "clutter", "water", "ice"],
+        "why": "Say what is piling up. Nothing accumulates in general — it is always a heap of something."},
+       {"of": ["mat", "door", "hall", "floor", "corner", "desk", "table", "sink",
+               "drawer", "cupboard", "shed", "garage", "garden", "step", "stair",
+               "path", "roof", "gutter", "yard", "room", "week", "month", "year",
+               "fortnight", "day", "holiday", "away", "term", "while", "never",
+               "nobody", "forget", "leave", "left"],
+        "why": "Say where it piles up, or how long it takes, so that the sentence has a picture in it."}
+      ]
+     }},
+
+    {"q": "Use <b>peril</b> in a sentence of your own about a real danger. Use the noun itself — not <i>perilous</i>, and not <i>imperil</i>.",
+     "need": ["peril"],
+     "model": "Anyone who walks out onto a frozen lake in March is in real peril, because the ice near the bank thaws first.",
+     "sense": {
+      "ask": "Name the dangerous thing or place, and then say why it is dangerous.",
+      "show": [
+       {"of": ["ice", "frozen", "lake", "river", "sea", "current", "tide", "cliff",
+               "edge", "fall", "mountain", "storm", "lightning", "fire", "smoke",
+               "flood", "wave", "rock", "traffic", "road", "train", "railway",
+               "electric", "wire", "gas", "snake", "bear", "shark", "avalanche",
+               "mine", "well", "swim", "climb", "sail", "cross", "walk"],
+        "why": "Name the dangerous thing or place, so that the sentence says what the danger actually is."},
+       {"of": ["thin", "thaw", "melt", "crack", "break", "deep", "cold", "drown",
+               "slip", "sweep", "swept", "trap", "alone", "nobody", "far", "help",
+               "rescue", "warning", "sign", "because", "once", "march", "spring",
+               "bank", "shore", "middle", "beneath", "under"],
+        "why": "Say why it is dangerous — what gives way, or what happens to somebody when it does."}
+      ]
+     }},
+
+    {"q": "<b>Substitute</b> does three jobs on this list: a verb, a noun and an adjective. Use it as the <i>verb</i> — putting one thing in place of another.",
+     "need": ["substitute"],
+     "model": "If we have run out of butter, my mother will substitute oil in the cake and nobody ever notices the difference.",
+     "sense": {
+      "ask": "Say what goes in, and what it goes in instead of. A swap with nothing named in it is not a swap.",
+      "show": [
+       {"of": ["butter", "oil", "margarine", "milk", "cream", "egg", "sugar",
+               "honey", "flour", "lemon", "vinegar", "salt", "water", "juice",
+               "cheese", "meat", "bean", "sauce", "cake", "bread", "recipe",
+               "dinner", "player", "team", "teacher", "class", "part", "piece",
+               "screw", "bulb", "battery", "tyre", "wheel", "bat", "ball"],
+        "why": "Say what goes in and what it goes in for. A swap with nothing named in it is not a swap."},
+       {"of": ["instead", "in place", "put", "swap", "change", "replace", "run out",
+               "ran out", "none left", "forgot", "missing", "short", "have to",
+               "always", "sometimes", "notice", "taste", "difference"],
+        "why": "The question asks for the verb, so somebody has to be doing the swapping in your sentence."}
+      ]
+     }},
+
+    {"q": "<b>Sustain</b> has two meanings: to keep somebody going, and to suffer something. Use it in the <i>first</i> sense — keeping somebody or something going.",
+     "need": ["sustain"],
+     "model": "A hot meal and two hours of sleep were enough to sustain the rescue team through the second night on the mountain.",
+     "sense": {
+      "ask": "Say what it is that keeps them going, and then who is being kept going, and through what.",
+      "show": [
+       {"of": ["food", "meal", "bread", "soup", "water", "drink", "sleep", "rest",
+               "hope", "belief", "faith", "letter", "photo", "promise", "memory",
+               "thought", "music", "prayer", "company", "friend", "family", "money",
+               "fuel", "wood", "fire", "blanket", "shelter", "supply", "ration",
+               "energy", "strength"],
+        "why": "Say what it is that keeps them going — the food, the sleep, the belief that help is on its way."},
+       {"of": ["team", "crew", "soldier", "sailor", "climber", "rescue", "nurse",
+               "doctor", "worker", "family", "village", "survivor", "prisoner",
+               "night", "day", "week", "winter", "storm", "march", "journey",
+               "mountain", "sea", "desert", "through", "until", "another", "second",
+               "third", "long"],
+        "why": "Say who is being kept going, and what it is that they are getting through."}
+      ]
+     }},
+
+    {"q": "<b>Vital</b> has three meanings on this list. Use it to mean <i>of the greatest importance</i> — not simply necessary for life.",
+     "need": ["vital"],
+     "model": "It is vital that you post the form before Friday, because the school will not look at an application that arrives late.",
+     "sense": {
+      "ask": "Say what has to be done and by when, and then what goes wrong if it is not.",
+      "show": [
+       {"of": ["post", "send", "sign", "form", "letter", "email", "application",
+               "deadline", "friday", "monday", "tuesday", "wednesday", "thursday",
+               "saturday", "sunday", "date", "clock", "train", "plane", "flight",
+               "ticket", "appointment", "exam", "test", "interview", "match",
+               "meeting", "decide", "decision", "answer", "reply", "book", "pay",
+               "register"],
+        "why": "Say what has to be done, and by when. Of the greatest importance means there is a reason it cannot wait."},
+       {"of": ["because", "or else", "otherwise", "late", "too late", "miss", "lose",
+               "lost", "refuse", "reject", "clos", "shut", "end", "gone", "chance",
+               "place", "deadline", "without", "nobody", "will not", "cannot",
+               "no longer"],
+        "why": "Say what goes wrong if it is not done, or nothing in the sentence shows why it matters so much."}
+      ]
+     }}
+   ]
+  }
+ ]
+}
