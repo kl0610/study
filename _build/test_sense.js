@@ -283,6 +283,55 @@ TRIALS.forEach(([file, first, goods, bads]) => {
   });
 });
 
+G("the word, in the tense he actually wrote it in");
+/* The endings a fifth-grader reaches for, built off each need word rather
+   than typed out: the -ing of an -ate verb drops the e, which is the exact
+   shape of the bug this group exists to stop coming back. */
+const endings = w => {
+  const b = w.toLowerCase().replace(/[^a-z]/g, "");
+  const out = [b, b + "s"];
+  if (/e$/.test(b)) { out.push(b + "d", b.slice(0, -1) + "ing"); }
+  else if (/(s|x|z|ch|sh)$/.test(b)) { out.push(b + "es", b + "ed", b + "ing"); }
+  else if (/y$/.test(b)) { out.push(b.slice(0, -1) + "ies", b.slice(0, -1) + "ied"); }
+  else { out.push(b + "ed", b + "ing"); }
+  return out;
+};
+let forms = 0;
+SPECS.forEach(s => s.items.forEach(it => (it.need || []).forEach(w => {
+  endings(w).forEach(f => {
+    forms++;
+    ok(w + " is still " + w + " when he writes " + f,
+       S.uses("The town began to " + f + " something on Tuesday.", w));
+  });
+})));
+
+/* The derived forms the lists themselves teach. Each of these was refused by
+   the old check, and every one of them is a right answer. */
+const GROWN = [
+  ["accumulate", "accumulation"], ["aggravate", "aggravation"],
+  ["conserve", "conservation"], ["contaminate", "contamination"],
+  ["substitute", "substitution"], ["impurity", "impurities"],
+  ["extravagant", "extravagance"], ["peril", "perilous"],
+  ["resource", "resourceful"], ["vital", "vitally"], ["frugal", "frugally"],
+  ["drastic", "drastically"], ["perpetual", "perpetually"],
+  ["imperil", "imperilled"], ["diminish", "diminishing"]
+];
+GROWN.forEach(([w, f]) => ok(f + " counts as " + w,
+  S.uses("Everybody in the town noticed the " + f + " that week.", w)));
+
+G("and not a word he never wrote");
+/* Letters inside letters is what made this hard to see: "win" is inside
+   "window" and "vital" is nearly inside "vitamin". None of these may count. */
+[["accumulate", "The town did something quietly on Tuesday."],
+ ["vital", "He took a vitamin with his breakfast."],
+ ["extravagant", "The extravaganza went on for hours."],
+ ["conserve", "The conservatory was full of plants."],
+ ["peril", "He went to the window and looked out at the warmth."],
+ ["resource", "The source of the river is high in the hills."]
+].forEach(([w, t]) => ok("“" + t.slice(0, 44) + "…” does not use " + w,
+  !S.uses(t, w), "it was counted as " + w));
+console.log("  " + forms + " spellings of the need words, all recognised");
+
 G("who is vouching for what");
 const unvouched = [];
 SPECS.forEach(s => s.items.forEach(it => {

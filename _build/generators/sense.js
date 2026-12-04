@@ -62,13 +62,58 @@
               "ies", "ied", "ion", "ions", "ment", "ments", "ement", "le", "al", "ful",
               "ness", "en", "ant", "ance", "ence", "ous", "ity", "'s"];
 
-  function grown(word, stem) {
+  function grown(word, stem, tail) {
+    tail = tail || TAIL;
     if (word.indexOf(stem) !== 0) return false;
-    if (TAIL.indexOf(word.slice(stem.length)) !== -1) return true;
+    if (tail.indexOf(word.slice(stem.length)) !== -1) return true;
     /* English doubles the last letter before an ending often enough to matter:
        admit/admitting, drop/dropped, stop/stopping, plan/planned. */
     return word.charAt(stem.length) === stem.slice(-1)
-      && TAIL.indexOf(word.slice(stem.length + 1)) !== -1;
+      && tail.indexOf(word.slice(stem.length + 1)) !== -1;
+  }
+
+  /* ---- did he actually use the word he was told to use? ----
+
+     This used to be done by looking for the word's letters inside the
+     sentence's letters, which accepts "accumulated" and refuses
+     "accumulating": English drops the silent e before -ing, and Word List 9
+     is five -ate verbs deep. The right word in the right tense came back as
+     "your answer has to use accumulate", and there was no way past it.
+
+     The endings here are looser than TAIL above, which is why they are a list
+     of their own: TAIL guards the meaning groups, where a false match makes
+     the page agree with nonsense. Here a false match costs nothing -- he still
+     marks himself against the model, and the meaning check still reads what he
+     wrote -- while a false miss stops him on an answer that was right. */
+  var USE_TAIL = TAIL.concat(["ation", "ations", "ition", "itions", "ally",
+                              "ily", "ier", "iest", "ances", "ences", "ants",
+                              "ents", "ities", "ously", "fully", "ive",
+                              "ively", "ism", "ist", "ists", "less", "lessly",
+                              "lessness", "fulness", "ingly", "edly"]);
+
+  /* The spellings a word takes before an ending: conserve -> conserv(ation),
+     impurity -> impurit(ies), extravagant -> extravag(ance). Nothing is
+     shortened below four letters, so no root here is short enough to start
+     matching half the dictionary. */
+  function roots(word) {
+    var b = String(word).toLowerCase().replace(/[^a-z]/g, "");
+    var out = [b];
+    function add(s) { if (s.length >= 4 && out.indexOf(s) === -1) out.push(s); }
+    if (/[^aeiou]e$/.test(b)) add(b.slice(0, -1));          /* substitute, conserve */
+    if (/y$/.test(b)) add(b.slice(0, -1));                  /* impurity -> impurit */
+    if (/(ant|ent|ous|ive)$/.test(b)) add(b.slice(0, -3));  /* extravagant -> extravag */
+    if (/(ance|ence)$/.test(b)) add(b.slice(0, -4));
+    return out;
+  }
+
+  function uses(text, word) {
+    var ws = words(text), rs = roots(word);
+    for (var i = 0; i < rs.length; i++) {
+      for (var j = 0; j < ws.length; j++) {
+        if (grown(ws[j], rs[i], USE_TAIL)) return true;
+      }
+    }
+    return false;
   }
 
   function hasAny(ws, line, of) {
@@ -155,7 +200,8 @@
     return bad;
   }
 
-  var SENSE = { doubts: doubts, faults: faults, words: words, content: content, STOP: STOP };
+  var SENSE = { doubts: doubts, faults: faults, words: words, content: content,
+                STOP: STOP, uses: uses, grown: grown, roots: roots };
 
   if (typeof module !== "undefined" && module.exports) module.exports = SENSE;
   else root.SENSE = SENSE;

@@ -272,7 +272,12 @@ function check(){
   else if (PART.type === "pick"){ right = picked === "1"; say = it.opts[it.a]; }
   else if (PART.type === "pos"){ right = picked === it.a; say = it.a; }
   else if (PART.type === "write"){
-    right = it.ok.some(o => bare(o) === bare($("typed").value)); say = it.ok[0];
+    /* "to imperil" and "an impurity" are the word, written out the way the
+       prompt asked for it -- a leading article or infinitive "to" is not a
+       wrong answer. The form itself still has to be exact, because knowing
+       which form the sentence wants is the whole of this part. */
+    const typed = $("typed").value.replace(/^\s*(?:to|a|an|the)\s+/i, "");
+    right = it.ok.some(o => bare(o) === bare(typed)); say = it.ok[0];
   } else {
     return judgeSay(it);
   }
@@ -325,7 +330,11 @@ SENSE_GOES_HERE
    stop him marking rubbish as right because the full stop was in place. */
 function judgeSay(it, kept){
   const t = $("typed").value.trim();
-  const miss = it.need.filter(w => bare(t).indexOf(bare(w)) === -1);
+  /* Grown an ending still counts: accumulating is accumulate, conservation is
+     conserve, impurities is impurity. Letters-inside-letters accepted the
+     first of each of those pairs and refused the second. SENSE.uses holds the
+     rule, so there is still one copy of it. */
+  const miss = it.need.filter(w => !SENSE.uses(t, w));
   const words = t.split(/\s+/).filter(Boolean);
   let problem = null;
   if (miss.length) problem = "Your answer has to use " +

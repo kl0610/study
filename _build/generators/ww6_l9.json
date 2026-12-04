@@ -107,7 +107,7 @@
    "ant": ["cheerful", "modern", "narrow", "helpless"], "antA": 3},
 
   {"w": "substitute", "head": "substitute", "first": true, "s": 0, "pos": "v.",
-   "def": "To replace one thing or person for another.",
+   "def": "To put or use one thing or person in place of another.",
    "sent": "Cooks sometimes ____ lemon juice for vinegar when they make a salad dressing."},
   {"w": "substitute", "head": "substitute", "s": 1, "pos": "n.",
    "def": "Something or someone that replaces another.",

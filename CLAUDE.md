@@ -175,7 +175,7 @@ clumsy), or a whole phrase if they contain a space. They do **not** match any
 word that merely starts with them — `win` used to match *window*, `sea`
 matched *search* — so a group is a list of short stems, not prefixes.
 
-Four rules, every one of them learned the hard way:
+Five rules, every one of them learned the hard way:
 
 1. **It never blocks.** A doubt shows the reason, offers another go, and takes
    his word for it if he says the sentence is right. Guessing wrong about a
@@ -192,6 +192,22 @@ Four rules, every one of them learned the hard way:
 4. **Add three or four good sentences and two bad ones for each new week** to
    `TRIALS` in that file. It prints how many written answers have nobody
    vouching for them, so skipping it says so out loud instead of going quiet.
+5. **The gate in front of the marking asks `SENSE.uses`, never letters inside
+   letters.** Before any of the above runs, the page checks he used the word
+   it asked for. That used to be `bare(sentence).indexOf(bare(word))`, which
+   accepts *accumulated* and refuses *accumulating*, because English drops the
+   silent e before `-ing`. Word List 9 is five `-ate` verbs deep, so Keith's
+   report on **3 Dec 2026** was that the right word in the right tense came
+   back as *"your answer has to use accumulate"* — with no way past it. The
+   rule now lives in `SENSE.uses(text, word)` beside the rest of it, with an
+   endings list of its own (`USE_TAIL`): looser than `TAIL`, because a false
+   match here costs nothing — he still marks himself against the model, and
+   the meaning check still reads what he wrote — while a false miss stops him
+   on an answer that was right. `test_sense.js` now sweeps every need word
+   through the endings a child actually writes; the old check refused **34 of
+   248** of them. The typed-word part forgives a leading *to*, *a*, *an* or
+   *the* for the same reason, and nothing else: which form the sentence wants
+   is the whole of that part.
 
 ### A section, when a week turns out to be short
 
