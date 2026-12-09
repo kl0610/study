@@ -73,11 +73,40 @@ def pick_distractors(pool, correct, n, avoid=()):
     longest or the shortest option on the screen. Candidates are bucketed by how
     far their length is from the correct answer's and the nearest are preferred,
     with a little jitter so the same neighbours are not picked every time.
+
+    Similar is not the same as straddling, though, and that gap was worth about
+    one card in six: the set came out all-shorter or all-longer often enough
+    that "pick the long one" was a strategy. So the set is then made to straddle
+    the answer -- something at least as long, something at least as short. Ties
+    are fine; it is being *strictly* the longest that hands the answer over.
     """
     cands = [x for x in pool if x != correct and x not in avoid]
     RNG.shuffle(cands)
     cands.sort(key=lambda x: (abs(len(x) - len(correct)) // 6, RNG.random()))
-    return cands[:n]
+    out = cands[:n]
+    L = len(correct)
+
+    def straddle(want_longer):
+        """Swap the most distant option for the nearest one on the missing side."""
+        if want_longer:
+            if any(len(x) >= L for x in out):
+                return
+            swap = next((x for x in cands if len(x) >= L), None)
+        else:
+            if any(len(x) <= L for x in out):
+                return
+            swap = next((x for x in cands if len(x) <= L), None)
+        # No candidate on that side exists -- the answer really is the longest
+        # or shortest string on the whole list. gen_sheet prints those, and the
+        # browser probe fails on them, so they get fixed in the word list.
+        if swap is None:
+            return
+        far = max(out, key=lambda x: abs(len(x) - L))
+        out[out.index(far)] = swap
+
+    straddle(True)
+    straddle(False)
+    return out
 
 
 def balance(opts, ai):

@@ -535,6 +535,19 @@ def wwsent8(s):
     return Patcher(s, "wwsent8")
 
 
+def vocab10(s):
+    """Word List 10 sheet — thirty-five meanings over twenty-two word forms,
+    the longest list of the year. Config only."""
+    return Patcher(s, "vocabulary10")
+
+
+def vtest10(s):
+    """Word List 10 practice forms — config only. This week is the sheet and
+    the forms and nothing else: no rehearsal of the teacher's paper and no
+    writing set, because that is what was asked for."""
+    return Patcher(s, "vocabtest10")
+
+
 def wwsent9(s):
     """Word List 9 practice sentences. Ten prompts rather than eight, because
     the list is fifteen words rather than twelve and every word has to be
@@ -814,6 +827,13 @@ APPS = {
                                            dragon=["all"])),
     "history/ae-explorers":        (aeexp, dict(app="aeexp", shake="#card", lift=None,
                                            dragon=["match"])),
+    # Two apps this week rather than four. The rehearsal and the writing set
+    # were not wanted for List 10, so they are absent rather than built and
+    # left unlinked.
+    "vocabulary/ww6-lesson10":     (vocab10, dict(app="vocabulary10", shake="#sheet",
+                                           lift=".bar", dragon=["sheet"])),
+    "vocabulary/ww6-lesson10-test": (vtest10, dict(app="vocabtest10", shake=None,
+                                           lift=None, dragon=["final"], hud=False)),
     "vocabulary/ww6-lesson9":      (vocab9, dict(app="vocabulary9", shake="#sheet",
                                            lift=".bar", dragon=["sheet"])),
     "vocabulary/ww6-lesson9-test": (vtest9, dict(app="vocabtest9", shake=None, lift=None,
