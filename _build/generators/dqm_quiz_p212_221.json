@@ -1,0 +1,515 @@
+{
+ "id": "dq-212-221",
+ "book": "Don Quixote (Core Classics, abridged)",
+ "pages": "212-221",
+ "title": "Captain Roque, and the Knight of the White Moon",
+ "h1": "Don Quixote, pages 212-221",
+ "mode": "mastery",
+ "from": "dq_pages_212_221.json",
+ "note": "Printed book page numbers. Ten pages, the longest of these five readings, so it has three Stop and Think cards rather than two. Pages 214, 216 and 221 are full-page Dore plates with captions and no story text. Page 220 ends in the middle of a sentence that finishes on 222.",
+ "sub": "Three Stop and Think cards, then ten questions. Eight right passes it -- and every one you miss sends you back to the book before it is asked again.",
+ "blurb": "Forty robbers in the dark, a captain who turns out to be a gentleman, the first sight either of them has ever had of the sea, and a strange knight with a full moon on his shield who brings Don Quixote down in a single charge.",
+ "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
+ "pinSalt": "dqm:dq-212-221",
+ "pinHash": "bd692eeaac4c478e",
+ "rules": {
+  "questionsPerAttempt": 10,
+  "passScore": 8,
+  "answerDelaySeconds": 10,
+  "rereadSeconds": 120,
+  "maxFailedAttemptsBeforeParent": 2
+ },
+ "ideas": [
+  {
+   "id": "surrounded",
+   "page": 212,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How many robbers surrounded the knight and his squire?",
+     "answer": "Some forty of them",
+     "wrong": [
+      "A dozen or so",
+      "Six, and their captain",
+      "More than a hundred"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why was resistance useless?",
+     "answer": "His weapons were some distance away and Rocinante was off grazing",
+     "wrong": [
+      "Don Quixote had promised not to carry arms for a whole year",
+      "Sancho had hidden the sword and would not say where it was",
+      "The robbers had tied them both to a tree before they awoke"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How had Sancho's money escaped the robbers' nimble fingers?",
+     "answer": "He had put it in a belt around his waist",
+     "wrong": [
+      "He had buried it at the foot of a tree",
+      "He had sewn it into the lining of his hat",
+      "He had left it behind at the Duke's castle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "roque",
+   "page": 212,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Who arrived and interrupted the robbers' searching?",
+     "answer": "Their captain, a famous brigand called Roque",
+     "wrong": [
+      "A troop of the officers of the law on horseback",
+      "Don Antonia Moreno and his party of gentlemen",
+      "Sampson Carrasco, in the armour of a strange knight"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How is the captain described when he rides up?",
+     "answer": "A fine, robust man of about thirty-four, clad in armor",
+     "wrong": [
+      "A ragged old man on a mule, older than the rest",
+      "A boy of eighteen or so, the youngest of his band",
+      "A huge man on foot with a beard down to his chest"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Don Quixote admit when he gives his name?",
+     "answer": "That he neglected his duties by being caught unarmed",
+     "wrong": [
+      "That he is no longer a knight-errant at all this year",
+      "That his squire has more courage in him than he does",
+      "That he has come to Catalonia to look for Roque himself"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "returned",
+   "page": 213,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What did Captain Roque order his men to do about the pair?",
+     "answer": "To return everything they had taken from them",
+     "wrong": [
+      "To keep the money and let the two of them go",
+      "To hold them both until a ransom was paid up",
+      "To take them along with the rest of the plunder"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why had the band come into the woods in the first place?",
+     "answer": "To divide the plunder of other robberies between them",
+     "wrong": [
+      "To lie in wait for Don Quixote, who was expected there",
+      "To hide from the officers of the law for a week or two",
+      "To bury what they had taken where nobody would find it"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Captain Roque had never heard of Don Quixote before he met him.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gentleman",
+   "page": 213,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What surprised Don Quixote about this murderer and robber?",
+     "answer": "He was well educated and had a naturally gentle manner",
+     "wrong": [
+      "He could not read a single word of his own written pass",
+      "He was a good deal younger than Sancho had supposed him",
+      "He had once been a squire to a knight-errant of La Mancha"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What had brought Roque into the life he now led?",
+     "answer": "Revenge, and a sense of injustice",
+     "wrong": [
+      "Poverty, and a large family to feed",
+      "A love of danger above everything else",
+      "A quarrel with the officers of the law"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Who were among the prisoners the robbers brought back?",
+     "answer": "Pilgrims, two infantry officers, a lady and her daughter",
+     "wrong": [
+      "A bishop, his servants, and three mules loaded with gold",
+      "Shepherds driving a flock down from the hills for market",
+      "The Duke's steward, on his way home from Barcelona again"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ransom",
+   "page": 215,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How much were the prisoners' valuables worth, by their own admission?",
+     "answer": "Some nine hundred crowns",
+     "wrong": [
+      "About fifty crowns in all",
+      "Three thousand three hundred",
+      "Ten crowns, and nothing more"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did the travelers finally hand over?",
+     "answer": "One hundred and fifty crowns, as a ransom",
+     "wrong": [
+      "Everything they had, down to their shoes",
+      "Nothing at all, once Don Quixote spoke up",
+      "Half of what they carried, and both their mules"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Roque give them before they went on their way?",
+     "answer": "A written pass, to keep his own band off them",
+     "wrong": [
+      "A guide, to take them as far as the next town",
+      "His word that he would rob nobody else that week",
+      "Back a few of the coins, for food along the road"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sea",
+   "page": 217,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What did the knight and his squire see for the first time in their lives?",
+     "answer": "The mighty and boundless sea",
+     "wrong": [
+      "A city wall with gates in it",
+      "A ship being built on the shore",
+      "An army drawn up for a battle"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What was happening in the harbour that morning?",
+     "answer": "A naval and military review, with a mock battle",
+     "wrong": [
+      "A fleet setting out to sea against the Turks",
+      "A storm that had driven the ships in to shelter",
+      "A market being held along the whole of the shore"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Roque gave Sancho ten crowns when he bid them farewell.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "moreno",
+   "page": 217,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Who rode up and addressed Don Quixote by name and title?",
+     "answer": "Don Antonia Moreno, a wealthy nobleman of Barcelona",
+     "wrong": [
+      "The Duke's steward, who had played Merlin before",
+      "Sampson Carrasco, a friend from his own village",
+      "The captain of the review, in a brilliant uniform"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How did that party of gentlemen introduce themselves?",
+     "answer": "As friends of Captain Roque",
+     "wrong": [
+      "As officers of the law",
+      "As enchanters sent by Merlin",
+      "As knights-errant, like himself"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Don Quixote accept from Don Antonia?",
+     "answer": "An invitation to enter the city as his guest",
+     "wrong": [
+      "A fresh horse to replace poor Rocinante",
+      "A purse of crowns for the journey onward",
+      "A challenge to meet him in single combat"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "whitemoon",
+   "page": 218,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What was painted on the strange knight's shield?",
+     "answer": "A brilliant full moon",
+     "wrong": [
+      "A field of mirrors",
+      "A wood, with a lance in it",
+      "A lion, with its mouth open"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did the Knight of the White Moon demand of Don Quixote?",
+     "answer": "That he admit his own lady is beyond comparison with Dulcinea",
+     "wrong": [
+      "That he hand over Rocinante and his armour on the spot",
+      "That he go home to La Mancha and never come back again",
+      "That he confess he has never seen Dulcinea del Toboso at all"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What had Don Quixote got into the habit of doing every morning in Barcelona?",
+     "answer": "Riding down to the shore fully armed, to keep up his training",
+     "wrong": [
+      "Sitting in Don Moreno's mansion reading books of chivalry",
+      "Walking the city with his host to be shown all the sights",
+      "Waiting at the city gate for word to come from Captain Roque"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "terms",
+   "page": 219,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What did the Knight of the White Moon promise if Don Quixote won?",
+     "answer": "His horse and arms, and the fame of all his victories",
+     "wrong": [
+      "To leave Barcelona that same day and never return",
+      "To take the three thousand lashes in Sancho's place",
+      "To tell him the name of the lady he was really fighting for"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How did Don Quixote answer the arrogant challenge?",
+     "answer": "Calmly, accepting at once so the matter is settled",
+     "wrong": [
+      "Furiously, calling the stranger a liar to his face",
+      "By refusing, since he had never heard of the man",
+      "By asking Don Moreno to fight the stranger for him"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Don Moreno and his friends think was going on?",
+     "answer": "That an outsider was interfering with their own privilege of fooling the knight",
+     "wrong": [
+      "That the stranger was Captain Roque in borrowed armour and a painted shield",
+      "That Don Quixote had arranged the whole thing himself to show off to them",
+      "That the two knights had met and quarrelled somewhere else a long time before now"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "defeat",
+   "page": 220,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Why did Don Quixote lose the charge?",
+     "answer": "The other horse was faster and was already in full gallop",
+     "wrong": [
+      "Rocinante shied away from the moon on the painted shield",
+      "His lance broke against the other knight's shield at once",
+      "He fell off before the two of them had even come together"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did the beaten knight say when told to admit Dulcinea's inferiority?",
+     "answer": "You can take my life, but you cannot kill the truth",
+     "wrong": [
+      "I admit it freely, for I am beaten and must say so",
+      "Give me one more charge and I will prove you wrong",
+      "She is nothing to me now, and never really was so"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What was the one condition the victor held him to?",
+     "answer": "One year's absence from knight-errantry",
+     "wrong": [
+      "The surrender of his horse and his arms",
+      "Three thousand lashes, given to his squire",
+      "A written apology, read out in Barcelona"
+     ]
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "after": 214,
+   "pages": "212-214",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 212-214 mostly about?",
+     "answer": "Forty robbers, and the captain who turned out to be courteous",
+     "wrong": [
+      "A strange knight with a full moon painted on his shield",
+      "The first sight the two of them ever had of the open sea",
+      "A herd of cattle on the road to Saragossa, and a trampling"
+     ],
+     "pages": "212-214"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "Which of these was the real surprise in pages 212-214?",
+     "answer": "The robber captain gave back everything his men had taken",
+     "wrong": [
+      "Don Quixote fought off the whole band of forty single-handed",
+      "Sancho handed over his money belt before anyone asked for it",
+      "The robbers turned out to be the Duke's servants in disguise"
+     ],
+     "pages": "213"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Don Quixote is urging Roque to give up his criminal career. Do you think he will?",
+     "answer": "No, and the band will rob the next travelers along",
+     "wrong": [
+      "Yes, and Roque will go home with them to La Mancha",
+      "Yes, and Roque will become a knight-errant himself",
+      "No, and Roque will have the two of them locked up"
+     ],
+     "pages": "213-214"
+    }
+   ]
+  },
+  {
+   "after": 217,
+   "pages": "215-217",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 215-217 mostly about?",
+     "answer": "A ransom paid, and then the sea at Barcelona at sunrise",
+     "wrong": [
+      "A battle between the robbers and the officers of the law",
+      "The knight being carried into town in a chair by strangers",
+      "Sancho counting out what three thousand lashes would cost"
+     ],
+     "pages": "215-217"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "What was most surprising about Captain Roque on page 215?",
+     "answer": "He was a gentleman driven to the woods, not a common robber",
+     "wrong": [
+      "He kept the whole nine hundred crowns the travelers carried",
+      "He rode into Barcelona openly, in front of all the officers",
+      "He had never once been hunted by the officers of the law"
+     ],
+     "pages": "215"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Don Quixote has just accepted a nobleman's invitation into Barcelona. What do you think happens there?",
+     "answer": "More Barcelona gentlemen having their fun with him",
+     "wrong": [
+      "A quiet few weeks of rest, with no trouble whatever at all",
+      "Sancho handed a second island",
+      "Dulcinea arriving in the city to thank him for it all"
+     ],
+     "pages": "217"
+    }
+   ]
+  },
+  {
+   "after": 221,
+   "pages": "218-221",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 218-221 mostly about?",
+     "answer": "A challenge from a strange knight, and a charge that ended it",
+     "wrong": [
+      "Don Quixote being entertained at Don Moreno's great mansion",
+      "The band of robbers dividing their plunder in the dark woods",
+      "The journey home to La Mancha with the armour on the donkey"
+     ],
+     "pages": "218-221"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "What was most surprising about the fight on page 220?",
+     "answer": "It was over in one charge, and Don Quixote was beaten",
+     "wrong": [
+      "The two knights fought on foot with swords for an hour",
+      "Don Quixote unhorsed the stranger exactly as he had before",
+      "The spectators stopped the fight before either could charge"
+     ],
+     "pages": "220"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Don Quixote has promised to give up knight-errantry for a year. What do you think he does now?",
+     "answer": "He keeps the promise and rides home beaten",
+     "wrong": [
+      "Breaks the promise within the week",
+      "Rides on to Saragossa after all",
+      "Challenges the Knight of the White Moon all over again"
+     ],
+     "pages": "220-221"
+    }
+   ]
+  }
+ ],
+ "checkpointRules": {
+  "graded": false,
+  "countsTowardScore": false,
+  "oneTry": true,
+  "answerDelaySeconds": 10,
+  "note": "Multiple choice. Practice for the three reading-habit questions; logged for the parent view, not scored."
+ }
+}

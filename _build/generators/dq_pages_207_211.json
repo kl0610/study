@@ -1,0 +1,88 @@
+{
+ "book": "Don Quixote, Core Classics abridged edition",
+ "author": "Miguel de Cervantes",
+ "note": "A summary of what happens on each printed page of 207-211, read off the Core Classics scan page by page. The book is a scan with no text layer, so this file is the record of that reading and is what every question is checked against. These are notes on the action, not the book's text. Page 207 carries four lines only: the end of Chapter 16. Page 208 opens Chapter 17 with its title, a drop capital and a round inset map of the coast of Spain showing Barcelona, Saragossa, the Pyrenees and the Mediterranean, so it carries little text. Page 211 is a full-page Dore plate with a caption and no body text.",
+ "chapter": "The end of Chapter 16, and Chapter 17: Adventure with Highwaymen, the Defeat of Don Quixote",
+ "pages": {
+  "207": {
+   "facts": [
+    "Don Quixote was not pleased with Sancho's answer about the lashes, but he had to content himself for the time being with this vague promise",
+    "He pressed the matter no further",
+    "Soon both the knight and the squire were fully enjoying their naps",
+    "Those four lines are the whole of page 207 and the end of Chapter 16"
+   ],
+   "glossary": {
+    "vague": "not definite; Sancho had promised only that he would whip himself sooner or later",
+    "content": "to satisfy; Don Quixote had to make do with what he was given"
+   }
+  },
+  "208": {
+   "facts": [
+    "Chapter 17 begins, titled Adventure with Highwaymen, the Defeat of Don Quixote",
+    "They awoke late in the day and resumed their journey, except that Don Quixote decided to go to Barcelona instead of Saragossa",
+    "For six days they traveled easily without incident",
+    "But on the night of the seventh day, as they rested in a grove of trees not far from the road, an idea came into Don Quixote's head, and the sentence finishes on page 209",
+    "A round inset map on this page shows the coast of Spain with Barcelona marked on the Mediterranean, Saragossa inland, the Pyrenees along the top and the Balearic Islands offshore"
+   ],
+   "glossary": {
+    "highwaymen": "robbers who hold up travelers on the road",
+    "Barcelona": "the city on the Mediterranean coast Don Quixote now makes for instead of Saragossa",
+    "Saragossa": "the inland city he had been heading to, and gives up on",
+    "resumed": "took up again",
+    "incident": "anything happening worth telling"
+   }
+  },
+  "209": {
+   "facts": [
+    "The idea that came into Don Quixote's head was that it was high time Sancho should wipe off some of the lashes he had promised to take in order to free Dulcinea from her spell",
+    "Thinking it would be useless to appeal to Sancho again on the subject, he decided to take the matter into his own hands and himself give a few hundred lashes to Sancho",
+    "Taking Rocinante's reins to serve as a lash, he went up to his sleeping squire and began to unbutton his clothes",
+    "Naturally this woke Sancho up, and he asked Don Quixote what was going on",
+    "Don Quixote said he had come to make up for Sancho's shameful neglect by giving his bare flesh at least two thousand out of the three thousand and odd he agreed to suffer for my lady's sake, and told him to take off his clothes at once",
+    "Sancho said, Not I: the bargain was that he inflict the strokes on himself as he sees fit, and he means to stand by that bargain and make others stand by it too",
+    "He said he is not inclined to lash himself now and so the matter must wait for the future",
+    "Don Quixote said he had had enough of that and has no confidence in Sancho doing anything about it in the future",
+    "With that he grabbed Sancho, who in a moment had taken Don Quixote around the chest, kicked his feet out from under him and laid him down gently on his back",
+    "There the knight was held so firmly that he could not move"
+   ],
+   "glossary": {
+    "neglect": "failing to do what you ought to; Don Quixote calls Sancho's delay over the lashes shameful neglect",
+    "inflict": "to deal out something painful",
+    "bargain": "the agreement Sancho holds his master to: that Sancho whips himself, when he chooses",
+    "reins": "the straps used to guide a horse, which Don Quixote takes off Rocinante to use as a whip"
+   }
+  },
+  "210": {
+   "facts": [
+    "Don Quixote cried, Traitor! How dare you rebel against your rightful master and use violence?",
+    "Sancho said he only defends himself and uses no more violence than necessary for the purpose",
+    "Sancho said that if his worship will promise to leave him alone and leave the whipping matter to him, he will let him up",
+    "After some more discussion the knight agreed and the squire helped him to his feet",
+    "Then Sancho went to look for another tree to sleep under",
+    "As he rolled under one nearby he became aware of something dangling over his head, and reaching up his hand he felt a man's legs, with shoes on, swinging above him",
+    "Astonished and afraid, he shifted to another tree, where he found yet another pair of swinging legs",
+    "Jumping up in terror he ran to Don Quixote, calling loudly, and the knight came to him and heard his story",
+    "Together they felt around in the darkness and found not two pairs of dangling legs, but several pairs",
+    "Don Quixote said in a reassuring tone that officers of the law have been busy around here hanging highway robbers on trees, as they sometimes do by the dozen",
+    "He said there is nothing supernatural about it and Sancho does not need to fear, and that it is a sign they are near civilization, and Barcelona cannot be far off",
+    "Dawn proved Don Quixote to be right: the dangling legs did indeed belong to the bodies of hanged thieves"
+   ],
+   "glossary": {
+    "traitor": "someone who turns against the person they owe loyalty to; what Don Quixote calls Sancho for holding him down",
+    "rebel": "to rise up against the person in charge",
+    "dangling": "hanging loosely and swinging",
+    "supernatural": "ghostly; beyond what nature explains, which Don Quixote says this is not",
+    "civilization": "settled towns and law; the hanged robbers tell Don Quixote a city is near"
+   }
+  },
+  "211": {
+   "art": true,
+   "facts": [
+    "A full-page Dore plate with no story text on it at all",
+    "The picture shows Sancho on the ground in a dark wood, twisting away in terror, with bodies hanging from the branches of the trees around and above him",
+    "The caption printed under it reads, He felt a man's legs, with shoes on, swinging above him"
+   ],
+   "glossary": {}
+  }
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "book": "Don Quixote, Core Classics abridged edition",
+ "author": "Miguel de Cervantes",
+ "note": "A summary of what happens on each printed page of 202-206, read off the Core Classics scan page by page. The book is a scan with no text layer, so this file is the record of that reading and is what every question is checked against. These are notes on the action, not the book's text. Page 202 runs on from a sentence begun on 201 and ends in the middle of another that finishes on 205. Pages 203 and 204 are full-page Dore plates with captions and no body text at all. The running head over this stretch is SANCHO'S JOURNEY, which is Chapter 16.",
+ "chapter": "Chapter 16: Sancho's Journey -- the herd of bulls on the Saragossa road",
+ "pages": {
+  "202": {
+   "facts": [
+    "Don Quixote is demanding that everyone acknowledge the lady shepherdesses here around him are the most beautiful damsels in the world, except of course for Dulcinea del Toboso",
+    "This idea alarmed the party in the woods but amused them as well",
+    "They tried to turn him away from his insane plan, and the shepherdesses told him he need not go so far in return for the small kindnesses they had shown him",
+    "It was all for nothing: he was firm in his decision, and mounting Rocinante with his lance in hand he went off to the highway leading to Saragossa and waited in the middle of the road",
+    "After a while a bustling crowd of men came along herding a mob of cattle to a town not far away, where there was to be a bullfight in a day or two",
+    "As they came near and saw the knight blocking the road they shouted out, Out of the way, fool! Do you want to be gored and trampled to death by bulls?",
+    "Don Quixote answered, Rogues! I do not fear your bulls, though they are the fiercest that ever bellowed",
+    "He told the herdsmen to admit at once, scoundrels, that the ladies of this grove are the most beautiful and graceful of all other ladies, or accept his challenge to battle",
+    "The herdsmen had no time for such nonsensical talk from the strange man in the road",
+    "Before anything more could be done, the herd of cattle overwhelmed Don Quixote, and the sentence finishes on page 205"
+   ],
+   "glossary": {
+    "shepherdesses": "the young women of the party in the woods, who had been kind to Don Quixote",
+    "damsels": "young ladies",
+    "herding": "driving animals along together",
+    "bellowed": "roared, the deep noise a bull makes",
+    "scoundrels": "what Don Quixote calls the herdsmen; dishonourable men"
+   }
+  },
+  "203": {
+   "art": true,
+   "facts": [
+    "A full-page Dore plate with no story text on it at all",
+    "The picture shows Don Quixote and Rocinante going down under a press of horned cattle, his lance still in the air and the herdsmen riding behind",
+    "The caption printed under it reads, The cattle trampled them heedlessly into the dust"
+   ],
+   "glossary": {
+    "heedlessly": "without taking any notice; the cattle trampled them without caring"
+   }
+  },
+  "204": {
+   "art": true,
+   "facts": [
+    "A second full-page Dore plate with no story text on it at all",
+    "The picture shows Don Quixote in armour stretched out against a tree by a stream, with Sancho sitting beside him and the horse behind",
+    "The caption printed under it reads, You eat, Sancho, he said, and let me die"
+   ],
+   "glossary": {}
+  },
+  "205": {
+   "facts": [
+    "The cattle trampled Rocinante and Sancho and Dapple heedlessly into the dust and passed on their way",
+    "No serious injury was done to any of them, and soon Don Quixote was on his feet running after the herdsmen, roaring as loudly as he could",
+    "He shouted, Stop, rascals! Turn and face me, singlehanded as I am!",
+    "The herdsmen ignored him, or perhaps did not hear him, and continued on",
+    "Don Quixote chased them until he was exhausted, then gave up the pursuit and returned to his squire walking slowly and dejectedly",
+    "He abandoned his plan to hold the road, mounted Rocinante, and followed by Sancho rode sadly away without saying anything to the party in the woods",
+    "In a little while they came to a clear spring in a shady grove, where they tried to clean themselves of the dirt they had recently acquired",
+    "Sancho proposed that they eat something, but the knight was too depressed to eat",
+    "He said, You eat, friend Sancho, and let me die in my grief",
+    "He said he is famous in history, renowned for courtesy and chivalry, sought after by princes and beloved by fair damsels, yet instead of the trophies his exploits deserve he is trampled into the dust of the road by the hooves of filthy cattle",
+    "He said, Eat? Never! Let cruel starvation bring death",
+    "Sancho answered soothingly that it is curious how differently people feel or see a thing, and his sentence finishes on page 206"
+   ],
+   "glossary": {
+    "Dapple": "Sancho's donkey, trampled along with Rocinante",
+    "dejectedly": "in a downhearted, gloomy way",
+    "chivalry": "the knightly code of courage and courtesy Don Quixote says he is renowned for",
+    "exploits": "brave deeds",
+    "trophies": "the prizes a hero wins, which Don Quixote says he has not been given"
+   }
+  },
+  "206": {
+   "facts": [
+    "Sancho finishes his thought: to him it appears that the best answer to their mishap is a good meal and a sound nap on the soft, green mattress around them",
+    "He says he is sure that if his master would only try this remedy he would wake up a new man",
+    "Finally the knight gave in to Sancho's persuasion and ate a little",
+    "Don Quixote then said that if Sancho would do as he asks, his sorrows would be greatly relieved and he could sleep soundly",
+    "What he wants is Sancho's promise that while he rests, Sancho will go into the woods and with Rocinante's reins give his naked flesh three or four hundred lashes",
+    "He calls it an installment, long overdue, of the three thousand Sancho agreed to endure in order to free Dulcinea from enchantment",
+    "Sancho replied that he too wishes to enjoy a good sleep, and what his master suggests does not agree with that purpose",
+    "He said there may be things to be said in favor of flogging, since everything has its time and place, but lashing oneself in cold blood is not an appealing pastime, especially to someone with skin as tender as his",
+    "He proposed that they both settle down to sleep and afterwards trust Heaven for guidance",
+    "He said her ladyship will have to have more patience, and perhaps someday when she least expects it she may see a lattice-work of stripes on his back, for he does mean to make good his promise sooner or later"
+   ],
+   "glossary": {
+    "mishap": "a piece of bad luck; being trampled by the cattle",
+    "remedy": "a cure; Sancho's cure is a meal and a nap",
+    "installment": "one part of something owed, paid bit by bit",
+    "enchantment": "the spell Dulcinea is under, which the lashes are supposed to break",
+    "pastime": "something done for amusement, which Sancho says whipping himself is not",
+    "lattice-work": "a criss-cross pattern; Sancho means the crossing stripes a whip would leave on his back"
+   }
+  }
+ }
+}

@@ -508,8 +508,10 @@ render; it is only the questions that stand still. Say so in the `note`: a note
 that still promises shuffled questions is a page telling him something untrue
 about itself, and the build refuses that too.
 
-Gaps are fine. The series skips 13-48 and 125-142 because he has not been set
-them; the order is still lowest page first, with the gaps simply absent.
+Gaps are fine. The series skips 13-48, 125-142 and 167-201 because he has not
+been set them; the order is still lowest page first, with the gaps simply
+absent. The hub prints the page range on every tile, so a gap is visible
+rather than papered over.
 
 **Every question is written twice.** `q`/`opts`/`a` is form A; `b` holds form
 B, the same question asked another way, with its own four options and its own

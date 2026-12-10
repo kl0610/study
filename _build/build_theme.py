@@ -457,6 +457,62 @@ def dqp163(s):
     return Patcher(s, "dqp163")
 
 
+def dqp202(s):
+    """Don Quixote pages 202-206 - a knight who blocks the Saragossa highway to
+    make a herd of cattle admit how beautiful the shepherdesses are, and is
+    walked over for it; a chase on foot that catches nobody; and a squire
+    talking his master into supper and out of three hundred lashes. Pages 203
+    and 204 are full-page Dore plates, so the ideas on them ask about the
+    picture and its caption. MASTERY MODE, built by dq_mastery.py from
+    dqm_quiz_p202_206.json and checked against dq_pages_202_206.json. Config
+    only."""
+    return Patcher(s, "dqp202")
+
+
+def dqp207(s):
+    """Don Quixote pages 207-211 - Chapter 17 opens, and the road turns from
+    Saragossa to Barcelona; a master who decides to deliver his squire's
+    lashes himself and is pinned flat on his back for trying; and a wood with
+    legs hanging in it, which turn out to be hanged highway robbers rather
+    than anything supernatural. MASTERY MODE, built by dq_mastery.py from
+    dqm_quiz_p207_211.json and checked against dq_pages_207_211.json. Config
+    only."""
+    return Patcher(s, "dqp207")
+
+
+def dqp212(s):
+    """Don Quixote pages 212-221 - forty robbers in the dark; Captain Roque,
+    who is well educated, gentle-mannered and a gentleman by birth, driven to
+    the woods by political persecution; the first sight either of them has
+    ever had of the sea; and the Knight of the White Moon, who puts Don
+    Quixote on the ground in a single charge and takes a year of his life as
+    the price. Ten pages, so this one has three Stop and Think cards rather
+    than two. MASTERY MODE, built by dq_mastery.py from dqm_quiz_p212_221.json
+    and checked against dq_pages_212_221.json. Config only."""
+    return Patcher(s, "dqp212")
+
+
+def dqp222(s):
+    """Don Quixote pages 222-227 - the White Moon Knight turns out to be
+    Sampson Carrasco, a neighbour who has twice dressed up as a knight to
+    beat Don Quixote home to bed; Chapter 18 opens; and the road back to La
+    Mancha begins with the same argument about the lashes and Sancho's long
+    speech in praise of sleep. MASTERY MODE, built by dq_mastery.py from
+    dqm_quiz_p222_227.json and checked against dq_pages_222_227.json. Config
+    only."""
+    return Patcher(s, "dqp222")
+
+
+def dqp228(s):
+    """Don Quixote pages 228-232 - a terrible noise in the night that turns
+    out to be pigs; a squire who prices his own back at a penny a stroke and
+    gets the rate doubled before he has taken a dozen; and a flogging in the
+    dark that lands on the bark of the trees. MASTERY MODE, built by
+    dq_mastery.py from dqm_quiz_p228_232.json and checked against
+    dq_pages_228_232.json. Config only."""
+    return Patcher(s, "dqp228")
+
+
 def dqp143(s):
     """Don Quixote pages 143-150 - the tangled stirrup that puts both men on
     the ground, the Prince of Knights welcomed into the Duke's castle, an
@@ -812,6 +868,16 @@ APPS = {
     "reading/dq-p163-166":         (dqp163, dict(app="dqp163", shake="#card", lift=None,
                                            dragon=["all"])),
     "reading/dq-p143-150":         (dqp143, dict(app="dqp143", shake="#card", lift=None,
+                                           dragon=["all"])),
+    "reading/dq-p202-206":         (dqp202, dict(app="dqp202", shake="#card", lift=None,
+                                           dragon=["all"])),
+    "reading/dq-p207-211":         (dqp207, dict(app="dqp207", shake="#card", lift=None,
+                                           dragon=["all"])),
+    "reading/dq-p212-221":         (dqp212, dict(app="dqp212", shake="#card", lift=None,
+                                           dragon=["all"])),
+    "reading/dq-p222-227":         (dqp222, dict(app="dqp222", shake="#card", lift=None,
+                                           dragon=["all"])),
+    "reading/dq-p228-232":         (dqp228, dict(app="dqp228", shake="#card", lift=None,
                                            dragon=["all"])),
     "reading/dq-p116-124":         (dqp116, dict(app="dqp116", shake="#card", lift=None,
                                            dragon=["all"])),

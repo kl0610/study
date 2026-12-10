@@ -1,0 +1,471 @@
+{
+ "id": "dq-222-227",
+ "book": "Don Quixote (Core Classics, abridged)",
+ "pages": "222-227",
+ "title": "Who the White Moon Knight Was",
+ "h1": "Don Quixote, pages 222-227",
+ "mode": "mastery",
+ "from": "dq_pages_222_227.json",
+ "note": "Printed book page numbers. Page 222 runs on from a sentence begun on 220. Page 223 carries four lines only and ends Chapter 17. Chapter 18 opens on 224. Pages 225 and 226 each carry a half-page Dore plate above the text.",
+ "sub": "Two Stop and Think cards, then ten questions. Eight right passes it -- and every one you miss sends you back to the book before it is asked again.",
+ "blurb": "The stranger in the armour turns out to be a neighbour from home who has been trying to rescue Don Quixote for months, and the long sad road back to La Mancha begins with the same old argument about the lashes.",
+ "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
+ "pinSalt": "dqm:dq-222-227",
+ "pinHash": "357dc17c1648e3a9",
+ "rules": {
+  "questionsPerAttempt": 10,
+  "passScore": 8,
+  "answerDelaySeconds": 10,
+  "rereadSeconds": 120,
+  "maxFailedAttemptsBeforeParent": 2
+ },
+ "ideas": [
+  {
+   "id": "chair",
+   "page": 222,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How was Don Quixote finally got back into the town?",
+     "answer": "A chair was sent for and he was carried in it",
+     "wrong": [
+      "He was lifted onto Rocinante and led in slowly",
+      "He walked in on his own, leaning on his squire",
+      "Don Moreno's servants carried him on their shoulders"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Sancho was upset over two things at once. What was the second?",
+     "answer": "The prospect of an unprofitable year in retirement",
+     "wrong": [
+      "The loss of the money he carried in his waistbelt",
+      "The thought of walking the whole way home on foot",
+      "The island of Barrataria being taken back from him"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Antonia set off straight away to find out who the White Moon Knight really was.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "carrasco",
+   "page": 222,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Who was the Knight of the White Moon?",
+     "answer": "Sampson Carrasco, a friend of Don Quixote",
+     "wrong": [
+      "Captain Roque, the brigand of the woods",
+      "The Duke's steward, who had played Merlin",
+      "Don Antonia Moreno, in borrowed armour"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why had he gone to all this trouble?",
+     "answer": "To get Don Quixote home, where he might be restored to reason",
+     "wrong": [
+      "To take the fame of the knight's exploits for his own name",
+      "To win back a horse Don Quixote had taken from him once",
+      "To settle an old quarrel between their two families at last"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "He says this was his second attempt. What was the first?",
+     "answer": "Three months ago, as the Knight of the Mirrors",
+     "wrong": [
+      "A year ago, dressed as an enchanter called Merlin",
+      "Last winter, as a bachelor of arts from Salamanca",
+      "A week ago, in the woods outside Barcelona itself"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "secret",
+   "page": 223,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What does Carrasco ask of Don Antonia on the four lines that are all of page 223?",
+     "answer": "Not to reveal what he has been told",
+     "wrong": [
+      "To keep Don Quixote in Barcelona a week longer",
+      "To lend him a horse for the ride back to the village",
+      "To say nothing to Sancho, but tell the knight himself"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Carrasco say about Don Quixote keeping his pledge?",
+     "answer": "He can be counted on to keep it, unless he discovers the deception",
+     "wrong": [
+      "He will break it before the two of them are out of the city",
+      "He will keep it only if Sancho is paid to make him keep it",
+      "He has never kept a promise of that kind in his life before"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Don Moreno say in reply?",
+     "answer": "You can rely on me, though I wish the world was not to lose the amusing performances",
+     "wrong": [
+      "You have done a cruel thing to him, and I shall not help you to hide it from him at all",
+      "I shall tell Don Quixote myself, before the two of them leave the city",
+      "The knight will find it out on his own within a week of going home"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chapter18",
+   "page": 224,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What is Chapter 18 called?",
+     "answer": "Homeward Bound, Settling the Flogging Account, Death of Don Quixote",
+     "wrong": [
+      "Adventure with Highwaymen, and the Defeat of Don Quixote de la Mancha",
+      "Sancho's Island, His Reception and His Famous Judgments",
+      "The Knight of the Mirrors, and the Return to La Mancha"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How long was Don Quixote confined to his bed?",
+     "answer": "A week",
+     "wrong": [
+      "A fortnight",
+      "Three days",
+      "A month and more"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: his host and friends cheered him up, so he suffered very little while he lay in bed.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "homeward",
+   "page": 224,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What happened on the seventh day?",
+     "answer": "He had recovered enough to travel, and set out sadly for home",
+     "wrong": [
+      "He sent for Carrasco and accused him of the whole deception",
+      "He rose from his bed and rode down to the shore fully armed",
+      "He was carried out to a ship that would take him to La Mancha"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why did Sancho have to trudge along on foot?",
+     "answer": "His master had pledged not to carry arms, so Dapple carried them",
+     "wrong": [
+      "Dapple had gone lame on the stones outside the city gates",
+      "He had sold the donkey in Barcelona to pay for the doctors",
+      "The chair had to be carried home, and Dapple was pulling it"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How did Don Quixote leave his Barcelona friends?",
+     "answer": "Thanking them for their hospitality",
+     "wrong": [
+      "Without a word to any of them",
+      "Promising to come back within the year",
+      "Blaming them for the trick played on him"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "arms",
+   "page": 225,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "The half-page picture on 225 has a line printed under it. What does that line say?",
+     "answer": "Confined to his bed, he suffered the blackest melancholy",
+     "wrong": [
+      "The knight was lifted and carried into town by strangers",
+      "His mind brooded feverishly over his defeat in the charge",
+      "Sancho went off to sleep, but his master could not rest"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What happened to Don Quixote's arms and armour on the journey?",
+     "answer": "They were passed to Sancho, and laden onto Dapple",
+     "wrong": [
+      "They were left behind at Don Moreno's mansion",
+      "They were sold in Barcelona to pay for the chair",
+      "Carrasco took them, as the victor had the right to"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How did the first day of the homeward journey go?",
+     "answer": "Slowly, and without any adventures at all",
+     "wrong": [
+      "Quickly, because the knight was in such a hurry",
+      "Badly, because a herd of pigs ran over them again",
+      "Pleasantly, with the two of them singing as they went"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brooding",
+   "page": 225,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What did Don Quixote's mind brood over that night in the wood?",
+     "answer": "His defeat, and the poor showing he had made as Dulcinea's champion",
+     "wrong": [
+      "The island he had promised Sancho and never once truly delivered to him",
+      "The friends in Barcelona who had made a fool of him for days",
+      "The three days and nights he had spent with Captain Roque"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why did he decide to wake Sancho up?",
+     "answer": "For company, and to beg him again about the lashes",
+     "wrong": [
+      "Because he had heard a noise among the trees nearby",
+      "Because it was Sancho's turn to keep watch till dawn",
+      "Because he wanted to turn back towards Barcelona"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: they camped in a wood and ate a scanty supper, and Sancho went off to sleep at once.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vigils",
+   "page": 226,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What does Don Quixote say is part of the duty of a good servant?",
+     "answer": "To share his master's vigils and his griefs",
+     "wrong": [
+      "To obey without ever asking any questions",
+      "To go hungry so that his master may be fed",
+      "To carry the arms when his master cannot"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How many lashes does he ask for this time, and how?",
+     "answer": "Three or four hundred, with a willing heart and a vigorous hand",
+     "wrong": [
+      "Two thousand of them, and at once tonight, without any argument at all",
+      "All three thousand three hundred and thirty-three tonight",
+      "Only a dozen, to show that the account has been started"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Don Quixote say the hour and the spot invite?",
+     "answer": "Mingling watchfulness with their slumber, and then the lashes",
+     "wrong": [
+      "A long talk about everything that happened in Barcelona",
+      "A ride on through the night to put the miles behind them",
+      "A prayer for the enchanted lady, and nothing more than that"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stone",
+   "page": 227,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What reason does Sancho give for not whipping himself in the middle of the night?",
+     "answer": "He is not a monk, to get up and discipline himself with lashes",
+     "wrong": [
+      "He has already taken more than a thousand of them today",
+      "His master never said anything about doing it after dark",
+      "The whip is packed away under the armour on the donkey"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Don Quixote shout at his squire?",
+     "answer": "Soul of stone! Pitiless squire!",
+     "wrong": [
+      "Traitor! Rebel against your master!",
+      "Rogue! Scoundrel! Out of my sight!",
+      "Coward! And a governor, once, too!"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Don Quixote remind Sancho he owes him?",
+     "answer": "Being made governor of an island, and perhaps a dukedom to come",
+     "wrong": [
+      "Every meal he has eaten since the two of them set out",
+      "The donkey he rides, which was a gift from his master",
+      "The money in his belt, which came out of the Duke's purse"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sleep",
+   "page": 227,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Don Quixote says Post tenebras spero lucem. What does the note on the page say it means?",
+     "answer": "After the darkness I expect the light",
+     "wrong": [
+      "Let the squire obey his own master",
+      "A knight hopes where others despair",
+      "The night is long, but the road is short"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Where does that Latin line come from?",
+     "answer": "The Book of Job, in the Old Testament",
+     "wrong": [
+      "An old Spanish song about shepherds",
+      "The motto on the Duke's own coat of arms",
+      "A book of chivalry Don Quixote once read"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Sancho say about sleep?",
+     "answer": "Blessed be the man who invented it; it is a cloak that covers a man's thoughts",
+     "wrong": [
+      "It is the only thing a governor of an island never gets enough of",
+      "It is altogether wasted on a man who still has three thousand lashes left to take",
+      "It is the one thing his master has never once allowed him to enjoy"
+     ]
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "after": 223,
+   "pages": "222-223",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 222-223 mostly about?",
+     "answer": "The White Moon Knight explaining himself to Don Antonia",
+     "wrong": [
+      "The journey home to La Mancha with the arms on a donkey",
+      "A band of robbers dividing their plunder in a dark wood",
+      "Sancho working out the price of three thousand lashes"
+     ],
+     "pages": "222-223"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "Which of these was the real surprise in pages 222-223?",
+     "answer": "The stranger was a neighbour trying to rescue him",
+     "wrong": [
+      "Don Quixote knew who the stranger was all along",
+      "Carrasco meant to take the knight's fame for himself",
+      "Don Moreno refused to keep Carrasco's secret for him"
+     ],
+     "pages": "222"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Carrasco says rest at home is Don Quixote's only chance. What do you think happens on the way home?",
+     "answer": "He keeps his pledge, and is miserable about it",
+     "wrong": [
+      "Don Quixote discovers the deception and turns back",
+      "Sancho is given another island to govern on the road",
+      "The knight recovers his spirits before the first night"
+     ],
+     "pages": "222-223"
+    }
+   ]
+  },
+  {
+   "after": 227,
+   "pages": "224-227",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 224-227 mostly about?",
+     "answer": "A beaten knight going home, and begging for the lashes again",
+     "wrong": [
+      "The mock battle in the harbour on the day of the review",
+      "Don Moreno's mansion, and the pranks played on the knight",
+      "A herd of pigs that ran over them both in the dark woods"
+     ],
+     "pages": "224-227"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "What was most surprising about Sancho on page 227?",
+     "answer": "He answers his master with a long, eloquent speech on sleep",
+     "wrong": [
+      "He agrees to the lashes and takes four hundred that night",
+      "He admits that he knows the White Moon Knight's real name",
+      "He leaves his master in the wood and walks home by himself"
+     ],
+     "pages": "227"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Don Quixote cannot persuade Sancho and cannot force him. What do you think he tries next?",
+     "answer": "Offering to pay him for the lashes",
+     "wrong": [
+      "Taking the lashes himself instead",
+      "Giving the whole business up for good",
+      "Asking the Duke and Duchess to order it"
+     ],
+     "pages": "226-227"
+    }
+   ]
+  }
+ ],
+ "checkpointRules": {
+  "graded": false,
+  "countsTowardScore": false,
+  "oneTry": true,
+  "answerDelaySeconds": 10,
+  "note": "Multiple choice. Practice for the three reading-habit questions; logged for the parent view, not scored."
+ }
+}

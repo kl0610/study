@@ -1,0 +1,469 @@
+{
+ "id": "dq-228-232",
+ "book": "Don Quixote (Core Classics, abridged)",
+ "pages": "228-232",
+ "title": "Pigs on the Road, and the Price of a Lash",
+ "h1": "Don Quixote, pages 228-232",
+ "mode": "mastery",
+ "from": "dq_pages_228_232.json",
+ "note": "Printed book page numbers. Page 228 runs on from a sentence begun on 227. Page 229 carries a half-page Dore plate above its text. Page 231 is a full-page Dore plate with a caption and no story text. Page 232 ends in the middle of the flogging, which page 233 carries on.",
+ "sub": "Two Stop and Think cards, then ten questions. Eight right passes it -- and every one you miss sends you back to the book before it is asked again.",
+ "blurb": "A herd of pigs instead of an enchantment, a squire who works out what his own back is worth to the penny, and a whipping in the dark that does not land where it is supposed to.",
+ "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
+ "pinSalt": "dqm:dq-228-232",
+ "pinHash": "7a4e5378bf529a9d",
+ "rules": {
+  "questionsPerAttempt": 10,
+  "passScore": 8,
+  "answerDelaySeconds": 10,
+  "rereadSeconds": 120,
+  "maxFailedAttemptsBeforeParent": 2
+ },
+ "ideas": [
+  {
+   "id": "philosopher",
+   "page": 228,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Sancho says sleep has only one fault. What is it?",
+     "answer": "It is too much like death",
+     "wrong": [
+      "It never lasts long enough",
+      "It cannot be had on an empty stomach",
+      "It makes a man forget what he promised"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How does Don Quixote answer the speech about sleep?",
+     "answer": "Why, you are quite eloquent -- I have never heard you talk like that",
+     "wrong": [
+      "That is the foolishest thing you have said on this whole long journey",
+      "Those are not your own words, Sancho, and you know it very well",
+      "Then sleep, and leave the lashes to be settled in the morning"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Sancho says sleep makes a clown the same as a king. Who else does he say it levels?",
+     "answer": "The fool, who becomes as good as a philosopher",
+     "wrong": [
+      "The squire, who becomes as great as his master",
+      "The poor man, who becomes as rich as any duke",
+      "The coward, who becomes as brave as a knight"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rumbling",
+   "page": 228,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What interrupted their conversation?",
+     "answer": "A strange rumbling noise from the woods all around them",
+     "wrong": [
+      "A party of horsemen riding up out of the darkness",
+      "The sound of a trumpet somewhere away to the north",
+      "Rocinante breaking loose and galloping off down the road"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Sancho do when he heard it?",
+     "answer": "Crept under Dapple and walled himself in with the saddle and the armor",
+     "wrong": [
+      "Climbed the nearest tree and would not come down again",
+      "Took his master's sword and stood beside him on guard until it had passed",
+      "Ran off down the road and left his master where he was"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Quixote picked up his sword and stood on guard when the noise began.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pigs",
+   "page": 228,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What was the true cause of the disturbance?",
+     "answer": "A great herd of pigs being driven to a distant fair",
+     "wrong": [
+      "An enchanter sent by Merlin to frighten them both",
+      "The officers of the law hunting robbers in the dark",
+      "A thunderstorm coming down out of the hills above"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Sancho want to do once the herd had gone over them?",
+     "answer": "Take his master's sword and run some of the pigs through",
+     "wrong": [
+      "Follow the drivers and make them pay for the damage",
+      "Catch one of the pigs and cook it for their breakfast",
+      "Go straight back to Barcelona and give the whole thing up"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How did Don Quixote calm himself after the pigs had passed?",
+     "answer": "By singing a song, which lulled Sancho to sleep",
+     "wrong": [
+      "By praying aloud until the sun came up again",
+      "By counting the lashes still owing to Dulcinea",
+      "By walking up and down the road until morning"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "supplies",
+   "page": 229,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What did Sancho discover when he woke and thought about breakfast?",
+     "answer": "The hogs had eaten or spoiled nearly all their supplies",
+     "wrong": [
+      "Dapple had wandered off in the night and was gone",
+      "His master had ridden away and left him there alone",
+      "The money in his belt had been taken while he slept"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "The half-page picture on 229 has a line printed under it. What does that line say?",
+     "answer": "The herd of pigs came rushing over them",
+     "wrong": [
+      "The cattle trampled them into the dust",
+      "He felt a man's legs swinging above him",
+      "Go on, and the price shall be doubled"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: the hogs left plenty of food behind for the homeward journey.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proposal",
+   "page": 229,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What new idea did Don Quixote put to his squire during the day?",
+     "answer": "Paying him to inflict the lashes on himself",
+     "wrong": [
+      "Taking half of the lashes himself, to be fair",
+      "Asking a priest whether the promise still held",
+      "Going back to the Duke to have it all cancelled"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Was Don Quixote sure that paying for them was allowed?",
+     "answer": "No -- he said he did not know if it was permissible, but they might risk it",
+     "wrong": [
+      "Yes -- he said that Merlin himself had suggested that very arrangement to him",
+      "Yes -- he said any knight may pay his squire for a service of it",
+      "No -- but he said he would do it anyway and answer for it later"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How did Sancho take the proposal?",
+     "answer": "He admitted it was tempting, poor as he was with a family to provide for",
+     "wrong": [
+      "He was insulted by it and would not speak another word for the rest of the day",
+      "He refused it flatly, saying his back was not a thing to be sold",
+      "He pretended not to have heard a word of what his master had said"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "price",
+   "page": 230,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How many lashes did Sancho say were still to be suffered?",
+     "answer": "Three thousand three hundred and thirty-three",
+     "wrong": [
+      "Three thousand and odd, as his master said",
+      "Two thousand, now that five had been given",
+      "One thousand, and the rest already forgiven"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What rate did Sancho put on each stroke?",
+     "answer": "A penny a piece, and not a farthing less",
+     "wrong": [
+      "Two pennies, from the very beginning",
+      "A shilling for every ten of the strokes",
+      "Whatever his master thought was right"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did the whole amount come to, by Sancho's calculations?",
+     "answer": "Two hundred and seventy-five shillings",
+     "wrong": [
+      "Nine hundred crowns, as the travelers had",
+      "Ten crowns, the same as Roque gave him",
+      "A hundred and fifty crowns, like the ransom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "begin",
+   "page": 230,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How did Don Quixote answer the price?",
+     "answer": "He agreed at once, and offered more if Sancho would start soon",
+     "wrong": [
+      "He said it was far too dear, and offered him half of it instead",
+      "He said he had no money at all until they reached home",
+      "He said the Duke would have to pay it, not he himself"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Sancho make his whip out of?",
+     "answer": "Part of Dapple's halter",
+     "wrong": [
+      "Rocinante's reins again",
+      "A branch from one of the trees",
+      "The strap of his own money belt"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Don Quixote warn him about before he went into the woods?",
+     "answer": "Not to give way to fury, and to take his time between strokes",
+     "wrong": [
+      "Not to count wrong, since the whole bargain hung on it",
+      "Not to go so far off that the strokes could not be heard",
+      "Not to cry out, in case the drivers of the pigs came back"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plate",
+   "page": 231,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Page 231 is a full-page picture with a line printed under it. What does that line say?",
+     "answer": "Go on, said Don Quixote, and the price shall be doubled",
+     "wrong": [
+      "Sancho whipped the bark of the trees in the darkness",
+      "The knight counted every stroke by the sound of it",
+      "He stripped to the waist and raised the whip high"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does the picture on page 231 show?",
+     "answer": "Sancho stripped to the waist with the whip raised, and his master sitting by",
+     "wrong": [
+      "A herd of pigs pouring over the fallen horse and donkey in the road",
+      "Don Quixote lying in bed with a knight appearing in the air above him",
+      "The two of them asleep on the bare ground among the rocks in the bright moonlight"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: page 231 is a full-page plate with a caption and no story text on it.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "doubled",
+   "page": 232,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How many lashes had Sancho given himself before he stopped?",
+     "answer": "Not even a dozen",
+     "wrong": [
+      "A good two hundred",
+      "More than a thousand",
+      "Three hundred or so"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why did he stop?",
+     "answer": "He said each stroke must be worth two pennies at least",
+     "wrong": [
+      "He said the halter had broken in the middle of it",
+      "He said the pain was more than any man could bear",
+      "He said his master had miscounted them out loud"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Don Quixote say to that?",
+     "answer": "Go on, and the price shall be doubled, if you have the courage",
+     "wrong": [
+      "Then stop where you are, and we will say no more of it",
+      "A bargain is a bargain, Sancho, and yours was a penny",
+      "I will pay it, but you must finish the whole lot of them tonight"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trees",
+   "page": 232,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Where did the whip actually fall?",
+     "answer": "On the bark of the trees around him",
+     "wrong": [
+      "On his own bare back, every stroke",
+      "On the ground, where nobody could see",
+      "On the saddle he had taken off Dapple"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How did Sancho make the whipping sound real?",
+     "answer": "He let out a great howl or groan each time",
+     "wrong": [
+      "He counted the strokes out loud as he went",
+      "He called for his master to come and help him",
+      "He dragged the halter along the ground slowly"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Quixote let the whipping go on and never once called out to Sancho to stop.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "after": 229,
+   "pages": "228-229",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 228-229 mostly about?",
+     "answer": "A herd of pigs in the night, and a bargain offered next day",
+     "wrong": [
+      "The Knight of the White Moon and the charge that beat them",
+      "A week in bed in Barcelona under the care of the doctors",
+      "Sancho whipping the bark of the trees instead of himself"
+     ],
+     "pages": "228-229"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "Which of these was the real surprise in pages 228-229?",
+     "answer": "The terrible noise in the woods turned out to be pigs",
+     "wrong": [
+      "Don Quixote fought the herd off with his sword alone",
+      "Sancho slept right through the whole of the disturbance",
+      "The drivers stopped and paid for the ruined supplies"
+     ],
+     "pages": "228"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Don Quixote has offered to pay for the lashes. What do you think Sancho does with that?",
+     "answer": "Names a price, and makes sure it is a good one",
+     "wrong": [
+      "Refuses the money and takes them for nothing",
+      "Takes the money and never whips himself at all",
+      "Asks his master to give him the island instead"
+     ],
+     "pages": "229"
+    }
+   ]
+  },
+  {
+   "after": 232,
+   "pages": "230-232",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 230-232 mostly about?",
+     "answer": "The price of a lash, and a whipping that was not what it sounded like",
+     "wrong": [
+      "The journey home, and the first night camped out in the wood",
+      "A herd of pigs that ran over the knight and his squire again",
+      "Sampson Carrasco explaining the whole trick to Don Antonia"
+     ],
+     "pages": "230-232"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "What was most surprising about the flogging on page 232?",
+     "answer": "The whip fell on the trees, not on Sancho at all",
+     "wrong": [
+      "Sancho took all three thousand in a single night",
+      "Don Quixote took the whip and used it on himself",
+      "Sancho gave up after a dozen and went to sleep"
+     ],
+     "pages": "232"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Sancho says he does not do things halfway and sends his master farther off. What do you think he is really after?",
+     "answer": "More darkness, so the trees take the rest of it",
+     "wrong": [
+      "A chance to finish off the whole account honestly",
+      "Somewhere quiet to count the strokes properly",
+      "Room to swing the halter harder than before"
+     ],
+     "pages": "232"
+    }
+   ]
+  }
+ ],
+ "checkpointRules": {
+  "graded": false,
+  "countsTowardScore": false,
+  "oneTry": true,
+  "answerDelaySeconds": 10,
+  "note": "Multiple choice. Practice for the three reading-habit questions; logged for the parent view, not scored."
+ }
+}

@@ -1,0 +1,469 @@
+{
+ "id": "dq-202-206",
+ "book": "Don Quixote (Core Classics, abridged)",
+ "pages": "202-206",
+ "title": "Trampled by the Bulls",
+ "h1": "Don Quixote, pages 202-206",
+ "mode": "mastery",
+ "from": "dq_pages_202_206.json",
+ "note": "Printed book page numbers. Page 202 runs on from a sentence begun on 201, and the sentence it ends on finishes on 205. Pages 203 and 204 are full-page Dore plates with captions and no story text.",
+ "sub": "Two Stop and Think cards, then ten questions. Eight right passes it -- and every one you miss sends you back to the book before it is asked again.",
+ "blurb": "A knight who blocks a highway to make a herd of cattle admit how beautiful some shepherdesses are, a herd that walks straight over him, and a hungry squire trying to talk his master into supper.",
+ "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
+ "pinSalt": "dqm:dq-202-206",
+ "pinHash": "4708eda424005b84",
+ "rules": {
+  "questionsPerAttempt": 10,
+  "passScore": 8,
+  "answerDelaySeconds": 10,
+  "rereadSeconds": 120,
+  "maxFailedAttemptsBeforeParent": 2
+ },
+ "ideas": [
+  {
+   "id": "challenge",
+   "page": 202,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What does Don Quixote plant himself in the middle of the road to make people say?",
+     "answer": "That the shepherdesses are the most beautiful, except Dulcinea",
+     "wrong": [
+      "That he is the bravest knight-errant now living in Spain",
+      "That the road to Saragossa belongs to him and nobody else",
+      "That the party in the woods has treated him very badly indeed"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How did the party in the woods take this plan of his?",
+     "answer": "It alarmed them, but it amused them as well",
+     "wrong": [
+      "They were delighted and rode out to the highway with him",
+      "They were so angry that they sent him away from the grove",
+      "They did not believe for a moment that he would really do it"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: the shepherdesses told Don Quixote he need not go so far in return for the small kindnesses they had shown him.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "herd",
+   "page": 202,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Who came bustling along the road while Don Quixote waited there?",
+     "answer": "Men herding cattle to a town for a bullfight",
+     "wrong": [
+      "A troop of the Duke's servants out looking for him",
+      "A band of robbers on their way down to Barcelona",
+      "Pilgrims"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did the herdsmen shout when they saw the knight blocking their way?",
+     "answer": "Out of the way, fool, or be gored and trampled to death",
+     "wrong": [
+      "Make way there for the finest cattle in all of Spain",
+      "Stand aside, sir, and we will gladly hear you out later",
+      "A knight on the road is worth two in a castle, they say"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why were the cattle being driven to the town at all?",
+     "answer": "There was to be a bullfight there in a day or two",
+     "wrong": [
+      "A great fair was to open there at the end of the week",
+      "The herdsmen had been paid to drive them to the Duke",
+      "The grass near the grove had all been eaten down bare"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rogues",
+   "page": 202,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Don Quixote answers the herdsmen with one word before anything else. Which?",
+     "answer": "Rogues",
+     "wrong": [
+      "Fools",
+      "Traitors",
+      "Scoundrels"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Don Quixote say about the bulls themselves?",
+     "answer": "He does not fear them, though they are the fiercest that ever bellowed",
+     "wrong": [
+      "He has fought a bull before and knows exactly how such a thing is done",
+      "They are enchanted animals and no real danger to a knight at all",
+      "He will let them pass if the herdsmen take their hats off to him"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What two choices does Don Quixote offer the herdsmen?",
+     "answer": "Admit the ladies of the grove are the most beautiful, or fight him",
+     "wrong": [
+      "Turn the cattle around, or pay him a toll for crossing the road",
+      "Tell him the way to Saragossa, or be reported to the officers",
+      "Leave one bull behind for him, or answer to the Duke for it"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plate",
+   "page": 203,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Page 203 is a full-page picture with a line printed under it. What does that line say?",
+     "answer": "The cattle trampled them heedlessly into the dust",
+     "wrong": [
+      "The bulls turned aside from the knight and his lance",
+      "Don Quixote stood his ground against the whole herd",
+      "The herdsmen rode back to beg the knight's pardon"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What is happening to Don Quixote in the picture on page 203?",
+     "answer": "He and Rocinante are going down under the horned cattle",
+     "wrong": [
+      "He is being lifted into a chair by a crowd of strangers",
+      "He is lying under a tree while Sancho offers him food",
+      "He is riding away alone down an empty stretch of road"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: page 203 is a full-page plate with a caption and carries no story text at all.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chase",
+   "page": 205,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How badly were the three of them hurt when the herd went over them?",
+     "answer": "No serious injury was done to any of them",
+     "wrong": [
+      "Rocinante was lamed and had to be led the rest of the way",
+      "Sancho broke a rib and could not sit on Dapple for a week",
+      "Don Quixote's arm was hurt so badly that he could not lift it"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Don Quixote do the moment he was back on his feet?",
+     "answer": "Ran after the herdsmen, roaring as loudly as he could",
+     "wrong": [
+      "Sat down by the roadside and would not say a single word",
+      "Looked first to see whether his squire had been hurt at all",
+      "Called out for a priest, believing himself to be dying there"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did he shout after the herdsmen as he ran?",
+     "answer": "Stop, rascals! Turn and face me, singlehanded as I am!",
+     "wrong": [
+      "Come back, cowards, and bring every one of your bulls!",
+      "Stand, villains, in the name of the Duke and Duchess!",
+      "Halt there, and answer for this to a knight of La Mancha!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "giveup",
+   "page": 205,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How did the chase end?",
+     "answer": "He ran until he was exhausted and the herdsmen never stopped",
+     "wrong": [
+      "He caught the last of them and knocked him off his horse",
+      "The herdsmen turned, saw his lance, and galloped off faster",
+      "Sancho rode after him on Dapple and brought him back again"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Don Quixote do about his plan to hold the road?",
+     "answer": "He abandoned it and rode sadly away",
+     "wrong": [
+      "He kept at it until nightfall",
+      "He made Sancho hold the road in his place for an hour",
+      "He swore to come back to that same road within the year"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Quixote said goodbye to the party in the woods before he rode away.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grief",
+   "page": 205,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "At the spring in the shady grove, what did Don Quixote say when Sancho proposed eating?",
+     "answer": "You eat, friend Sancho, and let me die in my grief",
+     "wrong": [
+      "Eat quickly, and then we ride on to Saragossa tonight",
+      "Give me the bread first, for a knight eats before a squire",
+      "I will eat when I have paid the herdsmen back for this"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Don Quixote say he has been given instead of the trophies his exploits deserve?",
+     "answer": "The hooves of filthy cattle, and the dust of the road",
+     "wrong": [
+      "The laughter of a crowd of strangers in a city street",
+      "A year of retirement from the life of a knight-errant",
+      "Nothing at all, except a squire who will not obey him"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How does Don Quixote describe himself in the same speech?",
+     "answer": "Famous in history, renowned for courtesy and chivalry",
+     "wrong": [
+      "A plain country gentleman who should have stayed home",
+      "The unluckiest man alive between here and Saragossa",
+      "An old fool whom even his own squire laughs at now"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "remedy",
+   "page": 206,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What remedy does Sancho offer for their mishap?",
+     "answer": "A good meal and a sound nap on the soft, green mattress",
+     "wrong": [
+      "A long drink from the spring and then a fast ride home",
+      "A day of rest and a letter sent to the Duke for help",
+      "A prayer, and then a return to the party in the woods"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Sancho promise the remedy will do for his master?",
+     "answer": "He would wake up a new man",
+     "wrong": [
+      "He would sleep soundly",
+      "He would dream of the Lady Dulcinea all night long",
+      "He would be strong enough to catch the herdsmen later"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: the knight refused every mouthful and ate nothing at all that night.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lashes",
+   "page": 206,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What does Don Quixote ask Sancho to promise before he lies down to rest?",
+     "answer": "To go into the woods and give himself three or four hundred lashes",
+     "wrong": [
+      "To stand watch over him the whole night through with the lance in hand",
+      "To ride back and fetch the shepherdesses to the spring at dawn",
+      "To say nothing to anybody about being trampled by the cattle"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What is Sancho to use for the whipping?",
+     "answer": "Rocinante's reins",
+     "wrong": [
+      "A branch cut from the grove",
+      "Dapple's halter",
+      "The lance, with its point broken off"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Don Quixote calls the three or four hundred lashes one thing in particular. What?",
+     "answer": "An installment, long overdue, of the three thousand",
+     "wrong": [
+      "A fair price for a night of peaceful sleep in the grove",
+      "A punishment for the way Sancho behaved on the highway",
+      "The last of them, and the end of the whole sorry business"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tender",
+   "page": 206,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Why does Sancho say he will not whip himself tonight?",
+     "answer": "Lashing oneself in cold blood is not an appealing pastime",
+     "wrong": [
+      "The three thousand lashes were never really agreed to",
+      "His master promised him he would never ask again",
+      "He has already taken more than a thousand of them"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Sancho say about his own skin?",
+     "answer": "It is tender",
+     "wrong": [
+      "It is tough",
+      "It is already scarred from the boar-hunt",
+      "It is thicker than his master supposes it to be"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How does Sancho leave the matter at the end of page 206?",
+     "answer": "Her ladyship must have patience; he will make good sooner or later",
+     "wrong": [
+      "He swears that he will never speak of the lashes again as long as he lives",
+      "He offers to take ten of the lashes before he falls asleep",
+      "He tells his master to find another squire for the business"
+     ]
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "after": 203,
+   "pages": "202-203",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 202-203 mostly about?",
+     "answer": "Don Quixote blocking a road, and the cattle going over him",
+     "wrong": [
+      "Sancho governing his island and judging difficult cases",
+      "The shepherdesses asking the knight to stay in the grove",
+      "A bullfight in a town that the two of them went to watch"
+     ],
+     "pages": "202-203"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "Which of these was the real surprise in pages 202-203?",
+     "answer": "The herdsmen simply drove the cattle straight over him",
+     "wrong": [
+      "The herdsmen agreed with everything Don Quixote said",
+      "The bulls stopped dead in the road in front of the lance",
+      "Sancho rode off and left his master alone on the highway"
+     ],
+     "pages": "202"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Don Quixote has just been trampled into the dust. What do you think happens next?",
+     "answer": "He chases the herdsmen on foot and gets nowhere",
+     "wrong": [
+      "He is badly hurt and has to be carried to a town",
+      "He gives up being a knight-errant that same hour",
+      "The herdsmen come back and beg him for his pardon"
+     ],
+     "pages": "202-203"
+    }
+   ]
+  },
+  {
+   "after": 206,
+   "pages": "205-206",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 205-206 mostly about?",
+     "answer": "A knight too miserable to eat, and a squire talking him round",
+     "wrong": [
+      "A chase on horseback that went on until the sun went down",
+      "The three thousand lashes finally being taken in the grove",
+      "Don Quixote deciding to go to Barcelona instead of Saragossa"
+     ],
+     "pages": "205-206"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "What was most surprising about what Don Quixote asked for on page 206?",
+     "answer": "He wanted Sancho whipped so that he himself could sleep",
+     "wrong": [
+      "He wanted to go straight back and fight the herdsmen",
+      "He wanted Sancho to ride on to Saragossa without him",
+      "He wanted to give up eating altogether from that day on"
+     ],
+     "pages": "206"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Sancho says he will make good his promise sooner or later. What do you think will really happen?",
+     "answer": "He puts it off, and his master keeps asking",
+     "wrong": [
+      "He takes every one of the lashes that night",
+      "He refuses the bargain and goes home alone",
+      "Dulcinea appears in the grove and frees herself"
+     ],
+     "pages": "206"
+    }
+   ]
+  }
+ ],
+ "checkpointRules": {
+  "graded": false,
+  "countsTowardScore": false,
+  "oneTry": true,
+  "answerDelaySeconds": 10,
+  "note": "Multiple choice. Practice for the three reading-habit questions; logged for the parent view, not scored."
+ }
+}

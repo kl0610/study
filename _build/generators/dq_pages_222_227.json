@@ -1,0 +1,123 @@
+{
+ "book": "Don Quixote, Core Classics abridged edition",
+ "author": "Miguel de Cervantes",
+ "note": "A summary of what happens on each printed page of 222-227, read off the Core Classics scan page by page. The book is a scan with no text layer, so this file is the record of that reading and is what every question is checked against. These are notes on the action, not the book's text. Page 222 runs on from a sentence begun on 220. Page 223 carries four lines only and ends Chapter 17. Page 224 opens Chapter 18 with its title and a drop capital, so it carries less text than a full page. Pages 225 and 226 each carry a half-page Dore plate with a caption above the text. The running head changes to DEATH OF DON QUIXOTE from page 226 on.",
+ "chapter": "The end of Chapter 17, and Chapter 18: Homeward Bound, Settling the Flogging Account, Death of Don Quixote",
+ "pages": {
+  "222": {
+   "facts": [
+    "Finally a chair was sent for and the knight was lifted into it to be carried into town under the care of Sancho",
+    "Sancho was as upset over his master's condition as he was over the prospect of an unprofitable year in retirement",
+    "Meanwhile Don Antonia lost no time pursuing the White Moon Knight to find out who he was and what he meant by this mysterious business",
+    "He traced him to his hotel and came upon him in his room as his servant was removing his armor",
+    "The knight replied frankly to Don Antonia's questions",
+    "He said, I am Sampson Carrasco, a friend of Don Quixote, whose madness has long been a cause of distress to his family and neighbors",
+    "He said Don Quixote's folly has excited pity for him from all who know him to be an honorable and generous gentleman",
+    "He said he pledged himself to rescue Don Quixote by any possible means from his wandering, dangerous life",
+    "He said rest at home, in the care of his relatives and friends, is Don Quixote's only chance of being restored to reason and health",
+    "He said he could think of only one method to achieve this goal, and that today he has succeeded in accomplishing it",
+    "He said this is the second time he has tried, and the first time he was the worse off from the encounter",
+    "Three months ago, as the Knight of the Mirrors, he tried this trick and failed miserably: he was mounted on an unmanageable beast and Don Quixote unhorsed him in a moment",
+    "He said he was hurt so badly that he was laid up, and the sentence finishes on page 223"
+   ],
+   "glossary": {
+    "unprofitable": "earning nothing; the year of retirement Sancho dreads",
+    "Sampson Carrasco": "the friend from Don Quixote's own village who is really the Knight of the White Moon, and was the Knight of the Mirrors before that",
+    "folly": "foolishness",
+    "pledged": "promised solemnly",
+    "restored": "brought back; rest at home is said to be his only chance of being brought back to reason",
+    "unmanageable": "impossible to control; the horse Carrasco rode the first time"
+   }
+  },
+  "223": {
+   "facts": [
+    "Sampson Carrasco finishes: he was laid up several weeks, and he managed better this time",
+    "He said he must now rely on Don Antonia's honor not to reveal what he has told him",
+    "He said Don Quixote can be counted on to keep his pledge, so long as he does not discover the deception",
+    "Don Moreno answered, You can rely on me, though I wish the world was not to lose the amusing performances of the knight and his squire",
+    "Those four lines are the whole of page 223 and the end of Chapter 17"
+   ],
+   "glossary": {
+    "deception": "a trick meant to fool someone; the whole White Moon business",
+    "reveal": "to tell what was meant to be kept secret",
+    "pledge": "the promise Don Quixote gave: a year away from knight-errantry"
+   }
+  },
+  "224": {
+   "facts": [
+    "Chapter 18 begins, titled Homeward Bound, Settling the Flogging Account, Death of Don Quixote",
+    "For a week Don Quixote was confined to his bed under the care of doctors",
+    "All the while he suffered from the blackest melancholy, in spite of all the efforts of his host and friends to cheer him up",
+    "On the seventh day he was recovered enough from his bruises that he was able to travel",
+    "Thanking his Barcelona friends for their hospitality, he set out sadly for home",
+    "Sancho had to trudge along on foot, much to his unhappiness, because his master had pledged not to carry arms, and the sentence finishes on page 225"
+   ],
+   "glossary": {
+    "melancholy": "deep, settled sadness; the blackest melancholy is what Don Quixote suffers in bed",
+    "confined": "kept in one place, here in bed",
+    "hospitality": "kindness shown to a guest",
+    "trudge": "to walk heavily and wearily"
+   }
+  },
+  "225": {
+   "facts": [
+    "A half-page Dore plate at the top shows Don Quixote lying in bed with a knight on a rearing horse appearing above him, captioned, Confined to his bed, he suffered the blackest melancholy",
+    "Having pledged not to carry arms for a year, Don Quixote passed them to Sancho, who now had Dapple so laden down that he could not ride her",
+    "They journeyed all day at a slow rate and without any adventures",
+    "That night they camped in a wood and ate a scanty supper",
+    "Sancho went off to sleep at once, but Don Quixote could not rest",
+    "His mind brooded feverishly over his defeat and the poor showing he had made as Lady Dulcinea's champion",
+    "Finally he decided to wake up Sancho, partly for the sake of having company and partly to beg him again to begin taking his lashes to end the enchantment of Dulcinea"
+   ],
+   "glossary": {
+    "laden": "loaded down; Dapple carries the armour Sancho has been given",
+    "scanty": "barely enough; their supper in the wood",
+    "brooded": "thought about something gloomily, over and over",
+    "champion": "the knight who fights for a lady; Don Quixote thinks he made a poor showing as Dulcinea's"
+   }
+  },
+  "226": {
+   "facts": [
+    "A half-page Dore plate at the top shows the knight and his squire asleep on the bare ground among rocks, captioned, His mind brooded over his defeat",
+    "It was with some difficulty that Don Quixote roused Sancho, who remained drowsy",
+    "Don Quixote said it is part of the duty of a good servant to share his master's vigils and his griefs",
+    "He said the solitude of this place this night suggests they should mingle watchfulness with their slumber",
+    "He said the hour and the spot also invite something else: those lashes Sancho has to endure",
+    "He asked Sancho to make use of this favorable chance to reduce the account somewhat",
+    "He told him to go off a short distance and, with a willing heart and a vigorous hand, give himself three or four hundred lashes for the sake of Dulcinea",
+    "He began to say he will not wrestle with him again, and the sentence finishes on page 227"
+   ],
+   "glossary": {
+    "roused": "woke; it took some difficulty to wake Sancho",
+    "vigils": "times of staying awake, often at night",
+    "solitude": "being alone in an empty place",
+    "slumber": "sleep",
+    "vigorous": "strong and energetic, which is how Don Quixote asks Sancho to lay on the lashes"
+   }
+  },
+  "227": {
+   "facts": [
+    "Don Quixote finishes: he will not wrestle with Sancho again because Sancho is too strong for him, and he makes the request as a favor",
+    "Sancho replied that he is not a monk, to get up in the middle of the night and discipline himself with lashes",
+    "He said to leave the flogging alone for the present and let him sleep, or his master will make him swear never to accomplish the promise he so unwillingly made",
+    "Don Quixote shouted, Soul of stone! Pitiless squire!",
+    "He asked whether this is the return Sancho makes to his master for his favors in the past, to say nothing of those to come",
+    "He said that because of him Sancho was made governor of an island, and that through him Sancho may yet become a duke, or some other great person, when his year of retirement is over and is followed by a brighter, more glorious time than ever",
+    "He then said, Post tenebras spero lucem",
+    "A round note printed on the page explains that Post tenebras spero lucem means After the darkness I expect the light, a quotation from the Book of Job in the Bible's Old Testament",
+    "Sancho answered that he does not know what that means, and only knows that when he is asleep he is not bothered by hopes or fears or glory or misfortune",
+    "He said, Blessed be the man who invented sleep, for it is a cloak that covers all a man's thoughts",
+    "He said sleep banishes hunger, quenches thirst, drives away coldness, the very cold that lowers his fever",
+    "He said it is a universal money that buys everything, a counterweight that balances everything, that makes a clown the same as a king and the fool as good, and the sentence finishes on page 228"
+   ],
+   "glossary": {
+    "monk": "a man living under religious rule, who might whip himself as a discipline; Sancho says he is not one",
+    "flogging": "whipping",
+    "pitiless": "showing no pity; what Don Quixote calls Sancho",
+    "Post tenebras spero lucem": "Latin for After the darkness I expect the light, a quotation from the Book of Job in the Old Testament",
+    "counterweight": "a weight that balances another; Sancho's word for what sleep does",
+    "quenches": "puts an end to thirst"
+   }
+  }
+ }
+}

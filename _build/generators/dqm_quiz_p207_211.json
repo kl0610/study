@@ -1,0 +1,467 @@
+{
+ "id": "dq-207-211",
+ "book": "Don Quixote (Core Classics, abridged)",
+ "pages": "207-211",
+ "title": "Highwaymen in the Trees",
+ "h1": "Don Quixote, pages 207-211",
+ "mode": "mastery",
+ "from": "dq_pages_207_211.json",
+ "note": "Printed book page numbers. Page 207 carries four lines only and ends Chapter 16. Chapter 17 opens on 208, which also carries a round inset map of the coast of Spain. Page 211 is a full-page Dore plate with a caption and no story text.",
+ "sub": "Two Stop and Think cards, then ten questions. Eight right passes it -- and every one you miss sends you back to the book before it is asked again.",
+ "blurb": "A new road, to Barcelona instead of Saragossa; a master who decides to deliver his squire's lashes himself and gets pinned flat on his back for it; and a wood full of legs hanging in the dark.",
+ "cite": "Don Quixote by Miguel de Cervantes, Core Classics abridged for young readers",
+ "pinSalt": "dqm:dq-207-211",
+ "pinHash": "22389f2289478e75",
+ "rules": {
+  "questionsPerAttempt": 10,
+  "passScore": 8,
+  "answerDelaySeconds": 10,
+  "rereadSeconds": 120,
+  "maxFailedAttemptsBeforeParent": 2
+ },
+ "ideas": [
+  {
+   "id": "vague",
+   "page": 207,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How does Chapter 16 end, on the four lines that are all of page 207?",
+     "answer": "With both of them fast asleep and the lashes still unpaid",
+     "wrong": [
+      "With Don Quixote riding off alone to look for the herdsmen",
+      "With Sancho taking the first hundred lashes in the darkness",
+      "With the two of them setting out again for Saragossa at once"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Don Quixote have to content himself with for the time being?",
+     "answer": "Sancho's vague promise",
+     "wrong": [
+      "A written oath",
+      "The Duchess's word that it would be seen to",
+      "Fifty lashes given with the palm of a hand"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Quixote kept pressing Sancho about the whipping until the squire gave in.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "barcelona",
+   "page": 208,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Where does Don Quixote decide to go when they take up their journey again?",
+     "answer": "Barcelona, instead of Saragossa",
+     "wrong": [
+      "Saragossa, as he had always meant to",
+      "Home to his own village in La Mancha",
+      "Back to the Duke's castle for the winter"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What is Chapter 17 called?",
+     "answer": "Adventure with Highwaymen, the Defeat of Don Quixote",
+     "wrong": [
+      "Sancho's Island, His Reception and Judgments",
+      "The Boar-Hunt, and the Price Merlin Named",
+      "Homeward Bound, and the Death of a Knight"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "The round map printed on page 208 shows the coast of Spain. What city is marked on the Mediterranean?",
+     "answer": "Barcelona",
+     "wrong": [
+      "Toboso",
+      "Saragossa",
+      "The Pyrenees"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sevendays",
+   "page": 208,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How did the journey go before anything happened?",
+     "answer": "Six days of easy travel without incident",
+     "wrong": [
+      "Two days of hard riding through heavy rain",
+      "A fortnight of adventures, one after another",
+      "Three days with a band of robbers following"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "When did the trouble start?",
+     "answer": "On the night of the seventh day",
+     "wrong": [
+      "On the morning of the third day",
+      "On the first night out of the woods",
+      "On the evening they reached Barcelona"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Where were they resting when the idea came into Don Quixote's head?",
+     "answer": "In a grove of trees not far from the road",
+     "wrong": [
+      "In an inn in a village along the way",
+      "On the open plain with no shelter at all",
+      "Under the walls of a town they had passed"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ownhands",
+   "page": 209,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What idea came into Don Quixote's head as his squire slept?",
+     "answer": "To take the matter into his own hands and whip Sancho himself",
+     "wrong": [
+      "To ride on to Barcelona alone and leave his squire behind",
+      "To go and find an enchanter who could free Dulcinea faster",
+      "To pay Sancho a penny for every lash he agreed to take now"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "Why did he not simply ask Sancho again?",
+     "answer": "He thought it would be useless to appeal to him on the subject",
+     "wrong": [
+      "Sancho had made him swear never to mention the lashes again",
+      "He was afraid Sancho would wrestle him down if he brought it up",
+      "He had promised the Duchess he would not ask his squire twice"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Don Quixote do first?",
+     "answer": "Took Rocinante's reins to serve as a lash",
+     "wrong": [
+      "Cut a switch from one of the trees nearby",
+      "Woke Sancho and told him to take his clothes off",
+      "Counted out the lashes still owing on his fingers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "twothousand",
+   "page": 209,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How many lashes did Don Quixote say he had come to deliver?",
+     "answer": "At least two thousand of them",
+     "wrong": [
+      "Three or four hundred, no more",
+      "Every one of the three thousand",
+      "Five, as the Duchess had counted"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Don Quixote call Sancho's delay over the whipping?",
+     "answer": "Shameful neglect",
+     "wrong": [
+      "An honest mistake",
+      "A squire's privilege",
+      "Nothing worse than laziness"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Don Quixote tells his squire to take off his clothes at once.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pinned",
+   "page": 209,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What does Sancho say the bargain really was?",
+     "answer": "That he would inflict the strokes on himself, as he sees fit",
+     "wrong": [
+      "That his master would deliver half of them, and he the rest",
+      "That the lashes would be counted off against his island pay",
+      "That nobody would ever have to be whipped at all, in the very end"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How did the struggle between master and squire end?",
+     "answer": "Sancho laid him on his back and held him so he could not move",
+     "wrong": [
+      "Don Quixote got the reins round him and gave him ten lashes",
+      "Sancho ran off into the trees and hid there until it was day",
+      "Dapple kicked out at them both and they let go of each other"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did Sancho do before his master could use the reins?",
+     "answer": "Took him around the chest and kicked his feet out from under him",
+     "wrong": [
+      "Snatched the reins away and threw them into the dark woods",
+      "Gave him the slip and climbed up into the branches of a tree",
+      "Shouted for help until the men camped along the road woke up"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "traitor",
+   "page": 210,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What does Don Quixote call Sancho while he is pinned to the ground?",
+     "answer": "Traitor",
+     "wrong": [
+      "Coward",
+      "Soul of stone",
+      "Pitiless squire"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What are Sancho's terms for letting his master up?",
+     "answer": "That the whipping matter be left to him",
+     "wrong": [
+      "That he be given his island back again",
+      "That they turn round and go home at once",
+      "That his master apologise for the insult"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: Sancho says he is using no more violence than necessary and is only defending himself.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "legs",
+   "page": 210,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "What did Sancho find when he went to sleep under another tree?",
+     "answer": "A man's legs, with shoes on, swinging above him",
+     "wrong": [
+      "A nest of snakes coiled among the roots of it",
+      "A lantern hanging from one of the lower branches",
+      "A rope ladder let down from somewhere overhead"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What did he do when he felt them?",
+     "answer": "Shifted to another tree, and found another pair",
+     "wrong": [
+      "Cut them down with his master's sword at once",
+      "Said nothing about it and went to sleep anyway",
+      "Climbed the tree to see who it was hanging there"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "How many pairs of dangling legs did the two of them find in the darkness?",
+     "answer": "Several pairs",
+     "wrong": [
+      "Only the one",
+      "Exactly a dozen",
+      "Two pairs, and no more"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hanged",
+   "page": 210,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "How does Don Quixote explain the legs to his terrified squire?",
+     "answer": "Officers of the law have been hanging highway robbers on the trees",
+     "wrong": [
+      "Enchanters have hung them there to frighten a knight-errant off",
+      "The men of a nearby village hang their washing out in the woods",
+      "They are the ghosts of knights who were beaten in single combat"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does Don Quixote say the hanged men are a sign of?",
+     "answer": "That they are near civilization, and Barcelona cannot be far off",
+     "wrong": [
+      "That some enchanter has been at work in this wood here very lately",
+      "That the road they are on is the wrong one and leads nowhere",
+      "That the robbers of this district are all dead and gone by now"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: when dawn came, the dangling legs turned out to belong to something other than hanged thieves.",
+     "answer": "False",
+     "wrong": [
+      "True"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plate",
+   "page": 211,
+   "versions": [
+    {
+     "type": "mc",
+     "q": "Page 211 is a full-page picture with a line printed under it. What does that line say?",
+     "answer": "He felt a man's legs, with shoes on, swinging above him",
+     "wrong": [
+      "The robbers surrounded them before either could move",
+      "Don Quixote stood guard over his squire until morning",
+      "Dawn found the two of them asleep beneath the trees"
+     ]
+    },
+    {
+     "type": "mc",
+     "q": "What does the picture on page 211 show?",
+     "answer": "Sancho twisting away in terror with bodies hanging over him",
+     "wrong": [
+      "Don Quixote on his knees before a party of highway robbers",
+      "A line of officers of the law riding through a dark wood",
+      "Rocinante and Dapple grazing alone among the dark trees"
+     ]
+    },
+    {
+     "type": "tf",
+     "q": "True or false: page 211 is a full-page plate carrying a caption and no story text at all.",
+     "answer": "True",
+     "wrong": [
+      "False"
+     ]
+    }
+   ]
+  }
+ ],
+ "checkpoints": [
+  {
+   "after": 208,
+   "pages": "207-208",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 207-208 mostly about?",
+     "answer": "A new chapter, and a new road: Barcelona instead of Saragossa",
+     "wrong": [
+      "The last of Don Quixote's long lecture on how to govern well",
+      "Sancho taking the first few hundred lashes in a grove of trees",
+      "A band of highway robbers surrounding the knight on the road"
+     ],
+     "pages": "207-208"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "Which of these was the surprise in pages 207-208?",
+     "answer": "Six whole days passed with nothing happening at all",
+     "wrong": [
+      "Don Quixote gave up the lashes and never asked again",
+      "Sancho refused point-blank to go on towards Barcelona",
+      "The two of them quarrelled and travelled apart for a week"
+     ],
+     "pages": "208"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "The chapter is called Adventure with Highwaymen. What do you think is coming?",
+     "answer": "Robbers on the road, somewhere near Barcelona",
+     "wrong": [
+      "Another visit to the Duke and Duchess's castle",
+      "Sancho being made governor of a second island",
+      "Dulcinea appearing and freeing herself from the spell"
+     ],
+     "pages": "208"
+    }
+   ]
+  },
+  {
+   "after": 211,
+   "pages": "209-211",
+   "questions": [
+    {
+     "habit": "Who or what were the pages I just read about?",
+     "type": "mc",
+     "q": "Who or what were pages 209-211 mostly about?",
+     "answer": "A fight over the lashes, and then a wood full of hanged men",
+     "wrong": [
+      "A night at an inn where nobody would give them any supper",
+      "Captain Roque's band dividing the plunder among themselves",
+      "The knight and squire riding into Barcelona in a procession"
+     ],
+     "pages": "209-211"
+    },
+    {
+     "habit": "What surprised me about the pages I read?",
+     "type": "mc",
+     "q": "What was most surprising about the struggle on page 209?",
+     "answer": "Sancho was the stronger, and held his master down",
+     "wrong": [
+      "Don Quixote managed to deliver two thousand lashes",
+      "Neither of them would speak to the other afterwards",
+      "Rocinante's reins broke in the middle of the struggle"
+     ],
+     "pages": "209"
+    },
+    {
+     "habit": "What do I think is going to happen next?",
+     "type": "mc",
+     "q": "Don Quixote says the hanged robbers mean Barcelona cannot be far off. What do you think comes next?",
+     "answer": "Living robbers, and not only hanged ones",
+     "wrong": [
+      "The officers of the law arresting them both",
+      "A quiet ride into the city",
+      "Sancho going home to his wife and daughter"
+     ],
+     "pages": "210"
+    }
+   ]
+  }
+ ],
+ "checkpointRules": {
+  "graded": false,
+  "countsTowardScore": false,
+  "oneTry": true,
+  "answerDelaySeconds": 10,
+  "note": "Multiple choice. Practice for the three reading-habit questions; logged for the parent view, not scored."
+ }
+}
