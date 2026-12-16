@@ -97,9 +97,25 @@ def pick_distractors(pool, correct, n, avoid=()):
                 return
             swap = next((x for x in cands if len(x) <= L), None)
         # No candidate on that side exists -- the answer really is the longest
-        # or shortest string on the whole list. gen_sheet prints those, and the
-        # browser probe fails on them, so they get fixed in the word list.
+        # or the shortest string on the whole list, and no rewording of the
+        # distractors can change that. List 11 has two: `sneer`, five letters
+        # where the next shortest word form is six, and "Badly behaved.", the
+        # shortest meaning by four characters.
+        #
+        # This used to give up here and keep whatever the bucket had dealt,
+        # which on List 11 meant 5 letters against 7, 8 and 9. So close the gap
+        # instead: draw from the candidates nearest in length, with two
+        # characters of slack so the same three distractors do not come up on
+        # every card the word appears on. That makes the tell smaller rather
+        # than swapping it for a different one.
         if swap is None:
+            d = sorted(abs(len(x) - L) for x in cands)
+            if len(d) < n:
+                return
+            window = max(d[n - 1], d[0] + 2)
+            near = [x for x in cands if abs(len(x) - L) <= window]
+            RNG.shuffle(near)
+            out[:] = near[:n]
             return
         far = max(out, key=lambda x: abs(len(x) - L))
         out[out.index(far)] = swap

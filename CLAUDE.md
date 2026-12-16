@@ -103,8 +103,13 @@ HTML.
 
 ## Vocabulary — what a week ships
 
-**From Word List 8 on (11 Nov 2026), every week is four apps, not three.**
+**From Word List 8 on (11 Nov 2026), a week is up to four apps, not three.**
 Earlier lists are not being gone back over; they stay as they are.
+
+The first two rows below are the week. The rehearsal and the writing set are
+built when they are asked for and left out when they are not — Word Lists 10
+and 11 are the sheet and the practice forms only. A week missing one of them
+is missing it on purpose; do not build it back without being asked.
 
 | App | Spec | Built with |
 |---|---|---|

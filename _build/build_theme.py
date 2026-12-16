@@ -591,6 +591,22 @@ def wwsent8(s):
     return Patcher(s, "wwsent8")
 
 
+def vocab11(s):
+    """Word List 11 sheet — thirty-one meanings over twenty-two word forms.
+    Three of the book's definitions are reworded here because the book writes
+    them as a pointer back to the entry above ("The result of abbreviating",
+    "Having such a feeling"), which on a sheet that asks for the word is the
+    answer printed beside the question. Config only."""
+    return Patcher(s, "vocabulary11")
+
+
+def vtest11(s):
+    """Word List 11 practice forms — config only. The sheet and the forms
+    again, as for List 10: no rehearsal of the teacher's paper and no writing
+    set, because those were not asked for this week."""
+    return Patcher(s, "vocabtest11")
+
+
 def vocab10(s):
     """Word List 10 sheet — thirty-five meanings over twenty-two word forms,
     the longest list of the year. Config only."""
@@ -893,9 +909,13 @@ APPS = {
                                            dragon=["all"])),
     "history/ae-explorers":        (aeexp, dict(app="aeexp", shake="#card", lift=None,
                                            dragon=["match"])),
-    # Two apps this week rather than four. The rehearsal and the writing set
-    # were not wanted for List 10, so they are absent rather than built and
-    # left unlinked.
+    # Two apps a week rather than four, for List 10 and List 11 alike. The
+    # rehearsal and the writing set were not wanted, so they are absent rather
+    # than built and left unlinked.
+    "vocabulary/ww6-lesson11":     (vocab11, dict(app="vocabulary11", shake="#sheet",
+                                           lift=".bar", dragon=["sheet"])),
+    "vocabulary/ww6-lesson11-test": (vtest11, dict(app="vocabtest11", shake=None,
+                                           lift=None, dragon=["final"], hud=False)),
     "vocabulary/ww6-lesson10":     (vocab10, dict(app="vocabulary10", shake="#sheet",
                                            lift=".bar", dragon=["sheet"])),
     "vocabulary/ww6-lesson10-test": (vtest10, dict(app="vocabtest10", shake=None,
