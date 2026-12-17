@@ -1,0 +1,576 @@
+{
+ "chapter": "Study guide - Part I - Vocabulary - chapters 1-9",
+ "title": "Study Guide, Part I - Modeling Earth's Systems",
+ "eyebrow": "CKSci Grade 5 &middot; Modeling Earth&rsquo;s Systems &middot; Study Guide &amp; Review &middot; Chapters 1&ndash;9",
+ "h1": "Study Guide, Part I: <em>the twenty words</em>",
+ "bigQuestion": "What do the twenty terms on the review sheet actually mean?",
+ "videos": [],
+ "passages": {
+  "airmass": {
+   "title": "Air masses, wind, and weather",
+   "cite": "Student Reader, page 21",
+   "vocab": [
+    [
+     "air mass",
+     "a large body of air with similar temperature, air pressure, and moisture throughout"
+    ]
+   ],
+   "text": [
+    "The heating and cooling of the troposphere drives weather. Earth's surface is warmed by the sun, and in turn, the surface warms this layer of air in the lower atmosphere. Land and water features also transfer heat unevenly to air. Both factors cause air masses to heat unevenly. This means that some air masses are warmer than others.",
+    "Variations in temperature among air masses cause them to move in the atmosphere as warm air rises and cool air sinks. This rising and sinking, along with the pushing of one air mass against another, produces wind. Wind carries air masses with their clouds and precipitation to new places, producing changing weather.",
+    "Air pressure also affects weather. Low-pressure weather systems are associated with clouds, wind, and precipitation. High-pressure weather systems generally bring clear skies and calm winds."
+   ]
+  },
+  "atmos": {
+   "title": "What the atmosphere is",
+   "cite": "Student Reader, page 17",
+   "vocab": [
+    [
+     "atmosphere",
+     "the Earth system that is composed of all the gases that surround Earth"
+    ]
+   ],
+   "text": [
+    "The atmosphere is the layer of mostly gases that surrounds Earth and contains the air that you breathe. It is composed overall of about seventy-eight percent nitrogen and twenty percent oxygen. The remaining two percent of the atmosphere's makeup includes trace gases such as carbon dioxide and water vapor.",
+    "Like the hydrosphere and geosphere, the atmosphere is dynamic, so it is always changing. Some of these changes, such as the movement of particles, occur naturally. Other changes, such as the increase of gases and particles from burning fuels, are caused by human activities.",
+    "Organisms are adapted to survive using the types and amounts of gases in Earth's atmosphere. Other planets in our solar system have different atmospheres that cannot support Earth's life-forms. One planet, Mercury, has no atmosphere at all."
+   ]
+  },
+  "bio": {
+   "title": "What the biosphere is",
+   "cite": "Student Reader, page 23",
+   "vocab": [
+    [
+     "biosphere",
+     "the Earth system that is composed of all the living things on Earth"
+    ]
+   ],
+   "text": [
+    "Millions of species of living things are found in environments all over the world. They look and behave differently, but they all have one thing in common: they are alive. What makes a living thing alive is that it can respond to its environment and it can reproduce. This is true of every organism, no matter how simple or complex. All living things on Earth form a system called the biosphere. You, and all other humans, are part of the biosphere.",
+    "Organisms of the biosphere interact with each other. They also interact with the nonliving parts of their environments, including sunlight, air, minerals, and water. Living things use energy sources from their environments to support the processes that keep them alive. These life processes occur over a limited time span. Life spans of different kinds of organisms vary, but all organisms eventually die.",
+    "The word part bio- means life. The picture caption says that the biosphere includes all life on Earth."
+   ]
+  },
+  "biomes": {
+   "title": "Environments, and what a biome is",
+   "cite": "Student Reader, page 26",
+   "vocab": [
+    [
+     "biome",
+     "a large region on Earth with a specific climate that contains certain species"
+    ]
+   ],
+   "text": [
+    "Organisms are adapted to the environments in which they live. These environments can be very small, such as the moist, decaying area under a fallen log. They can also be very large, such as a forest of pine trees. The one thing environments have in common is that they are places where organisms can obtain energy, find shelter, and reproduce. Environments on Earth vary greatly, and so do the organisms that live in them.",
+    "A biome is a large region on Earth with a specific climate that is shared by a collection of species. Other factors besides climate influence life in a biome. They include type of soil and amount of water. Biomes can change. Places on Earth that were once warm and rainy can become hot and dry over time."
+   ]
+  },
+  "cycle": {
+   "title": "The water cycle",
+   "cite": "Student Reader, page 8",
+   "vocab": [
+    [
+     "water cycle",
+     "the dynamic movement of water on, below, and above Earth's surface"
+    ],
+    [
+     "dynamic",
+     "constantly changing, from the Greek dynamikos, meaning powerful"
+    ]
+   ],
+   "text": [
+    "The hydrosphere is constantly moving and changing. Evaporation, wind, and precipitation move water from one water reservoir to another. Gravity also moves water. Its pull causes water to flow downward. Currents in Earth's oceans continuously move the water, too.",
+    "The dynamic movement of water on, below, and above Earth's surface is called the water cycle. As water moves, the hydrosphere interacts with Earth's land, air, and living things. In addition to changing position, water in the water cycle is constantly changing states.",
+    "The sun is the energy source for state changes in the water cycle. It provides heat that causes water to evaporate. Water vapor rises, cools, and condenses into cloud droplets. Then liquid water falls back to Earth as precipitation somewhere else. This process happens over and over, in cycles."
+   ]
+  },
+  "deposit": {
+   "title": "Deposition: sediment set down somewhere new",
+   "cite": "Student Reader, page 45",
+   "vocab": [
+    [
+     "deposition",
+     "the dropping of sediment in a new location"
+    ]
+   ],
+   "text": [
+    "Recall how the hydrosphere moves the geosphere by erosion, picking up and carrying away sediment from a given location. The atmosphere also causes erosion. The wind blowing dust from the Sahara out over the Atlantic Ocean is an example of wind erosion. When sediment is dropped, or deposited, at another location, it is called deposition. The erosion and deposition of sediment affects the geosphere at scales both small and large and at rates both slow and fast.",
+    "For example, a sand dune in Namibia can shift by several centimeters over the course of a few hours. Over a year's time, a dune can move much farther, and a series of dunes might look completely different than it did a year before."
+   ]
+  },
+  "diverse": {
+   "title": "Biodiversity and classification",
+   "cite": "Student Reader, page 24",
+   "vocab": [
+    [
+     "biodiversity",
+     "the variety of species on Earth or in any one environment on Earth"
+    ],
+    [
+     "species",
+     "a group of organisms of the same type that are capable of reproducing together"
+    ]
+   ],
+   "text": [
+    "Life on Earth is incredibly varied. The word for the variety of species is biodiversity. A species is a group of organisms that share many traits and are capable of producing offspring that also share those traits. Earth supports millions of species.",
+    "Living things are very diverse structurally. Individuals of some species exist as a tiny single cell. They are called unicellular. Individuals of other species are made of billions of cells. These organisms have complex systems of structures to carry out their life processes. They are called multicellular.",
+    "Because there are so many kinds of living things, scientists have developed systems for classifying them. The branch of science that names and groups organisms is called taxonomy. Taxonomy organizes living things by levels according to how similar they are. The levels of organization are domain, kingdom, phylum, class, order, family, genus, and species. Every known organism on Earth is classified in this way.",
+    "Let's take a look at how taxonomists classify the African lion. In taxonomy, names for different classifications are often based in Latin. Taxonomy comes from the Greek word taxis, which means arrangement, and the suffix -nomia, which means distribution."
+   ]
+  },
+  "erode": {
+   "title": "Erosion: the pieces carried away",
+   "cite": "Student Reader, page 32",
+   "vocab": [
+    [
+     "erosion",
+     "the movement of sediment"
+    ]
+   ],
+   "text": [
+    "The rock pieces, or sediments, that weathering produces are often carried away by the process of erosion. Erosion is the movement of sediment away from its original location. There are different agents of erosion, or things that can help carry sediment away. Water, of course, moves sediment. Wind is an agent of erosion. Animals can also act as agents of erosion. So can the slow movement of a glacier.",
+    "Other land features are carved slowly by the combined forces of weathering and erosion. The Grand Canyon, for example, has been formed by the flow of the Colorado River over a long period of time. As the Colorado River carved deeper into the rock, its banks continually collapsed. The river eroded the loosened rock and sediment."
+   ]
+  },
+  "exo": {
+   "title": "Exoplanets and the habitable zone",
+   "cite": "Student Reader, page 59",
+   "vocab": [
+    [
+     "exoplanet",
+     "a planet that orbits a star outside our own solar system"
+    ],
+    [
+     "habitable zone",
+     "the distance from a star at which a planet's temperature would allow liquid water to pool on its surface"
+    ]
+   ],
+   "text": [
+    "NASA, the National Aeronautics and Space Administration, has been looking into space for signs of planets that could have the right conditions for life. Such a planet would need a source of energy, so it would most likely orbit a star like the sun. Planets that orbit stars outside our own solar system are called exoplanets.",
+    "NASA has been seriously looking for exoplanets since 1995. The space agency approved a mission called Kepler to look for systems where planets are in the habitable zone around a star. The habitable zone is close enough to the star for the exoplanet's temperature to allow liquid water to pool on the surface and, potentially, support life. The Kepler mission ended in 2018, having discovered thousands of planets within habitable zones of stars and with rocky composition."
+   ]
+  },
+  "fresh": {
+   "title": "Fresh water, groundwater, and reservoirs",
+   "cite": "Student Reader, page 4",
+   "vocab": [
+    [
+     "groundwater",
+     "water stored in the spaces between materials beneath Earth's surface"
+    ],
+    [
+     "reservoir",
+     "a place where water collects"
+    ],
+    [
+     "fresh water",
+     "naturally occurring water that contains little or no salt"
+    ]
+   ],
+   "text": [
+    "Oceans are only one part of the hydrosphere. Water also occurs in streams, rivers, ponds, and lakes. These bodies of water lie on Earth's land surfaces. There is also water beneath Earth's surface in the spaces between rocky material. This water is called groundwater. Places where water collects, in all its states, are called reservoirs. Earth's main water reservoir is the ocean, which contains salt water. But most of Earth's inland water reservoirs contain fresh water. Fresh water is any water that has low amounts of salt in it. Rivers, streams, and wetlands all contain fresh water.",
+    "Some groundwater and water in lakes are salt water instead of fresh water. The Great Salt Lake in Utah is one example. It formed when water carrying salts from rocks flowed into the lake. The lake has nowhere for the water to flow out. When water in the lake evaporates, salt is left behind. Over time, the salt accumulated, making the water very salty."
+   ]
+  },
+  "geo": {
+   "title": "What the geosphere is",
+   "cite": "Student Reader, page 9",
+   "vocab": [
+    [
+     "geosphere",
+     "the Earth system that contains all the rocky layers of Earth"
+    ],
+    [
+     "geologic",
+     "relating to Earth's rocky inner and outer features"
+    ]
+   ],
+   "text": [
+    "Although Earth's surface is mostly covered with water, the planet itself is made almost entirely of solid, rocky material. There are different layers of this material, and each layer has different properties. Taken together, all the rocky material that makes up Earth is called the geosphere. The geosphere includes all of Earth's visible geologic features, such as mountains, as well as the inner rocky layers that you cannot see. It includes all of Earth's rocks and minerals. The bits of rock in soil are also part of the geosphere.",
+    "Like the hydrosphere, the geosphere is dynamic. It is constantly changing because of different Earth processes. Many of these changes to the geosphere occur over a very long time, so they are difficult to directly observe."
+   ]
+  },
+  "hydro": {
+   "title": "What the hydrosphere is",
+   "cite": "Student Reader, page 1",
+   "vocab": [
+    [
+     "hydrosphere",
+     "the Earth system that contains all of the water on Earth"
+    ],
+    [
+     "system",
+     "parts that interact, that is, have an effect on one another"
+    ]
+   ],
+   "text": [
+    "If you look at Earth from space, directly above the center of the Pacific Ocean, you would barely see any land at all. About seven-tenths of Earth's surface is covered by water. Most of the water is found in Earth's oceans. Water is also found in streams, rivers, ponds, and lakes. Cracks and spaces in underground rocks and soil contain water, too. So does the air.",
+    "Most of Earth's water is liquid. However, some of Earth's water is solid, frozen in ice caps and other glaciers. Some of Earth's water is an invisible gas, called water vapor, in the atmosphere. Altogether, all the water on Earth makes up a system called the hydrosphere."
+   ]
+  },
+  "quake": {
+   "title": "Faults, seismic waves, and earthquakes",
+   "cite": "Student Reader, page 14",
+   "vocab": [
+    [
+     "seismic wave",
+     "a transfer of energy through rock at and below Earth's surface; earthquakes occur when the disturbance of matter from seismic waves causes the ground to shake"
+    ]
+   ],
+   "text": [
+    "Movement of crust plates causes both slow and sudden changes. Pressure from two plates moving in relation to one another produces cracks and breaks. Sometimes plates rub against each other. Sometimes they pull apart. Plates can also move up and down. Sometimes one plate will slide underneath the other. Long-term plate pressure causes the buckling or sliding of crust that forces up some types of mountain ranges.",
+    "As plates move slowly against each other, pressure builds. Eventually underground rocks break from the pressure. Cracks and breaks between zones of rock are called faults. When the rock breaks, energy is released in the form of seismic waves. These seismic waves cause the ground to shake in an earthquake. The strength of an earthquake depends on the amount of energy that is released."
+   ]
+  },
+  "rockcycle": {
+   "title": "The rock cycle",
+   "cite": "Student Reader, page 16",
+   "vocab": [
+    [
+     "rock cycle",
+     "the process through which rock changes form through igneous, sedimentary, and metamorphic types"
+    ]
+   ],
+   "text": [
+    "Like the hydrosphere, the geosphere is a dynamic system. Earth's rock changes over time. The rock cycle is the continuous process in which rock changes form.",
+    "Igneous, metamorphic, and sedimentary rock on Earth's surface is broken down into tiny pieces and moved to different locations. Over time, the tiny pieces become pressed together and change to sedimentary rock. As sedimentary rock becomes buried, heat and pressure cause it to change to metamorphic rock. Further heat and pressure below Earth's surface can melt the metamorphic rock, changing it to magma.",
+    "Magma cools, either at or below Earth's surface, forming new igneous rock. The processes of the rock cycle can happen in any order. There is no beginning or end."
+   ]
+  },
+  "shadow": {
+   "title": "Why one side of a mountain is dry",
+   "cite": "Student Reader, pages 36-37",
+   "vocab": [
+    [
+     "rain shadow",
+     "a dry region on one side of a mountain that results from precipitation on the other side of the mountain removing moisture from clouds"
+    ]
+   ],
+   "text": [
+    "If a moving air mass that contains water vapor runs into a mountain, the air mass will be forced to rise to a higher elevation. The higher elevation will be cooler. This will cause the vapor to condense into a cloud.",
+    "As a result of this condensation, the wind-facing, or windward, side of the mountain is much more likely to receive precipitation than the opposite, leeward side of the mountain. Most of the rain in the air mass falls out on the windward side of the mountain. In fact, the leeward side of the mountain is often in what is known as a rain shadow. The shadow is an area that gets very little precipitation because the atmosphere does not receive much moisture from the other side. Landscapes in rain shadows are often grassland or desert biomes."
+   ]
+  },
+  "weather": {
+   "title": "Weathering: rock broken into smaller pieces",
+   "cite": "Student Reader, page 30",
+   "vocab": [
+    [
+     "weathering",
+     "the process of breaking down rock into smaller pieces"
+    ]
+   ],
+   "text": [
+    "Rain affects the geosphere through weathering. Weathering is the breakdown of rock into smaller pieces. The flow of water in a mountain stream, driven by gravity, can carry rocks. They smash along the streambed and against other rocks, breaking into smaller pieces. Over time, this physical weathering can turn what was once a large boulder into a streambed of small, smooth river rocks.",
+    "Precipitation can also weather rock through the freeze-thaw cycle. Rainwater or melting snow seeps into cracks in rock and then freezes and expands. The ice acts as a wedge to open up cracks and even cause chunks of rock to break off. When the ice melts, it can sink deeper into the cracks or into new ones. If it freezes again, even more weathering can occur."
+   ]
+  }
+ },
+ "mission": {
+  "name": "Part I - Vocabulary",
+  "tag": "20 questions - about 12 minutes",
+  "blurb": "The twenty terms from the review sheet. Every meaning is written in plain words rather than copied out of the book, which is what the paper asks you to do."
+ },
+ "items": [
+  {
+   "type": "pick",
+   "p": "hydro",
+   "hi": "Altogether, all the water on Earth makes up a system called the hydrosphere.",
+   "q": "What does hydrosphere mean?",
+   "opts": [
+    "All of the water on Earth, wherever it happens to be",
+    "All of the rocky layers that the planet is built from",
+    "All of the gases that are wrapped around the planet",
+    "All of the living things that the planet supports"
+   ],
+   "a": 0,
+   "why": "The hydrosphere is Earth's water system. It is all of it: the ocean, rivers and lakes, water underground, ice, and water vapour in the air.",
+   "cite": "Student Reader, page 1"
+  },
+  {
+   "type": "pick",
+   "p": "geo",
+   "hi": "Taken together, all the rocky material that makes up Earth is called the geosphere.",
+   "q": "What does geosphere mean?",
+   "opts": [
+    "All of Earth's rock, the mountains you see and the layers you cannot",
+    "All of Earth's water, the liquid and the frozen alike",
+    "All of Earth's air, from the very ground all the way up to outer space",
+    "All of Earth's living things, from bacteria up to whales"
+   ],
+   "a": 0,
+   "why": "Geo- means earth. The geosphere is every bit of Earth's rocky material, including the inner layers nobody can see and the grains of rock in soil.",
+   "cite": "Student Reader, page 9"
+  },
+  {
+   "type": "pick",
+   "p": "atmos",
+   "hi": "The atmosphere is the layer of mostly gases that surrounds Earth and contains the air that you breathe.",
+   "q": "What does atmosphere mean?",
+   "opts": [
+    "The layer of gases wrapped around Earth, including the air you breathe",
+    "The weather a place gets over the course of a whole year",
+    "The water vapour that collects and forms Earth's clouds",
+    "The pressure that the weight of the air puts on everything underneath it"
+   ],
+   "a": 0,
+   "why": "Atmos- means air. The atmosphere is Earth's gas system, about seventy-eight percent nitrogen and twenty percent oxygen, with trace gases making up the rest.",
+   "cite": "Student Reader, page 17"
+  },
+  {
+   "type": "pick",
+   "p": "bio",
+   "hi": "Organisms of the biosphere interact with each other.",
+   "q": "What does biosphere mean?",
+   "opts": [
+    "Every living thing on Earth, taken together as one system",
+    "Every large region of Earth that has a climate of its own",
+    "The range of different kinds of living thing in one place",
+    "The top layer of land where plants put down their roots"
+   ],
+   "a": 0,
+   "why": "Bio- means life. The biosphere is Earth's living system: every organism on the planet, and nothing that is not alive.",
+   "cite": "Student Reader, page 23"
+  },
+  {
+   "type": "pick",
+   "p": "fresh",
+   "hi": "There is also water beneath Earth's surface in the spaces between rocky material. This water is called groundwater.",
+   "q": "What does groundwater mean?",
+   "opts": [
+    "Water sitting in the gaps between rock and soil below the surface",
+    "Water that is held in the clouds drifting high above the land surface",
+    "Water running along the surface in rivers and in streams",
+    "Water locked up as ice in glaciers and in the polar caps"
+   ],
+   "a": 0,
+   "why": "Groundwater is below your feet, in the spaces inside rock and soil. It is still part of the hydrosphere even though you cannot see it.",
+   "cite": "Student Reader, page 4"
+  },
+  {
+   "type": "pick",
+   "p": "fresh",
+   "hi": "Places where water collects, in all its states, are called reservoirs.",
+   "q": "What does reservoir mean?",
+   "opts": [
+    "Any place where water collects and is held",
+    "Any water that has little or no salt in it",
+    "Any movement of water from place to place",
+    "Any narrow channel joining two larger seas"
+   ],
+   "a": 0,
+   "why": "A reservoir is simply a place water collects, in any state. Earth's largest one is the ocean; a lake, a glacier and an aquifer are reservoirs too.",
+   "cite": "Student Reader, page 4"
+  },
+  {
+   "type": "pick",
+   "p": "fresh",
+   "hi": "Fresh water is any water that has low amounts of salt in it.",
+   "q": "What does fresh water mean?",
+   "opts": [
+    "Water that occurs naturally with little or no salt in it",
+    "Water that is clean enough for a person to drink safely",
+    "Water that is stored underground between rocky material",
+    "Water that has dissolved salt in it, the way the sea does"
+   ],
+   "a": 0,
+   "why": "Fresh water is about salt, not about being clean. A muddy river is fresh water; the Great Salt Lake, which is inland, is not.",
+   "cite": "Student Reader, page 4"
+  },
+  {
+   "type": "pick",
+   "p": "cycle",
+   "hi": "The dynamic movement of water on, below, and above Earth's surface is called the water cycle.",
+   "q": "What does water cycle mean?",
+   "opts": [
+    "The constant movement of water above, on, and below the surface",
+    "The way rock is worn down and its pieces are carried somewhere new",
+    "The way rock changes from one of its three types into another",
+    "The yearly pattern of wet months and dry months in one region"
+   ],
+   "a": 0,
+   "why": "The water cycle is water moving and changing state over and over: evaporation, condensation, precipitation, and the flow back downhill.",
+   "cite": "Student Reader, page 8"
+  },
+  {
+   "type": "pick",
+   "p": "weather",
+   "hi": "Weathering is the breakdown of rock into smaller pieces.",
+   "q": "What does weathering mean?",
+   "opts": [
+    "Rock being broken down into smaller pieces",
+    "Sediment being carried off somewhere else",
+    "Sediment being dropped in a new location",
+    "Rain, wind and temperature from day to day"
+   ],
+   "a": 0,
+   "why": "Weathering breaks rock up; it does not move it. Water freezing in a crack and acid rain eating into limestone are both weathering.",
+   "cite": "Student Reader, page 30"
+  },
+  {
+   "type": "pick",
+   "p": "erode",
+   "hi": "Erosion is the movement of sediment away from its original location.",
+   "q": "What does erosion mean?",
+   "opts": [
+    "Sediment being moved away from where it started out",
+    "Rock being broken into pieces where it already sits",
+    "Sediment being set down again in a brand new place",
+    "Rock being melted into magma far below the surface"
+   ],
+   "a": 0,
+   "why": "Erosion is the moving. Water, wind, animals and glaciers are all agents of erosion - the things that carry sediment away.",
+   "cite": "Student Reader, page 32"
+  },
+  {
+   "type": "pick",
+   "p": "deposit",
+   "hi": "When sediment is dropped, or deposited, at another location, it is called deposition.",
+   "q": "What does deposition mean?",
+   "opts": [
+    "Sediment being dropped off in a new location",
+    "Sediment being picked up and carried along",
+    "Rock being split apart by water that freezes",
+    "Water soaking down into the spaces in rock"
+   ],
+   "a": 0,
+   "why": "Deposition is the end of the journey. Weathering breaks rock up, erosion carries the pieces away, and deposition sets them down.",
+   "cite": "Student Reader, page 45"
+  },
+  {
+   "type": "pick",
+   "p": "rockcycle",
+   "hi": "The rock cycle is the continuous process in which rock changes form.",
+   "q": "What does rock cycle mean?",
+   "opts": [
+    "The never-ending process by which rock changes from one type to another",
+    "The order in which Earth's five rocky layers are stacked up inside the planet",
+    "The slow drift of the plates of the crust across the mantle below",
+    "The breaking down of rock and the carrying away of all its pieces"
+   ],
+   "a": 0,
+   "why": "Rock changes between igneous, sedimentary and metamorphic, over and over. The steps can happen in any order - there is no beginning or end.",
+   "cite": "Student Reader, page 16"
+  },
+  {
+   "type": "pick",
+   "p": "diverse",
+   "hi": "The word for the variety of species is biodiversity.",
+   "q": "What does biodiversity mean?",
+   "opts": [
+    "How many different species there are, on Earth or in one place",
+    "How many individual living things there are in any one place on Earth",
+    "A large region of Earth with its own climate and species",
+    "A group of organisms that can reproduce with each other"
+   ],
+   "a": 0,
+   "why": "Biodiversity is about variety, not about numbers. A field with a million blades of one grass has less biodiversity than a hedge with twenty plants.",
+   "cite": "Student Reader, page 24"
+  },
+  {
+   "type": "pick",
+   "p": "biomes",
+   "hi": "A biome is a large region on Earth with a specific climate that is shared by a collection of species.",
+   "q": "What does biome mean?",
+   "opts": [
+    "A large region with its own climate and the species that live there",
+    "Every single living thing on Earth, counted together as one whole system",
+    "The number of different species found in one environment",
+    "A group of living things plus the nonliving things around them"
+   ],
+   "a": 0,
+   "why": "Tundra, forest, ocean, fresh water, grassland and desert are the six major biomes. The climate is what marks one off from the next.",
+   "cite": "Student Reader, page 26"
+  },
+  {
+   "type": "pick",
+   "p": "diverse",
+   "hi": "A species is a group of organisms that share many traits and are capable of producing offspring that also share those traits.",
+   "q": "What does species mean?",
+   "opts": [
+    "A group of organisms of one kind that can reproduce together",
+    "All of the different organisms that live in one single environment",
+    "The whole range of living things found in one environment",
+    "A group of animals that hunt and feed in much the same way"
+   ],
+   "a": 0,
+   "why": "A species is one kind of living thing. Its members share many traits and can produce offspring that share those traits too.",
+   "cite": "Student Reader, page 24"
+  },
+  {
+   "type": "pick",
+   "p": "airmass",
+   "hi": "Variations in temperature among air masses cause them to move in the atmosphere as warm air rises and cool air sinks.",
+   "q": "What does air mass mean?",
+   "opts": [
+    "A big body of air that is much the same all the way through",
+    "The weight of the air pressing down on everything below it",
+    "The layer of the atmosphere where almost all weather happens",
+    "A band of fast-moving air high above Earth's rocky surface"
+   ],
+   "a": 0,
+   "why": "An air mass has roughly the same temperature, air pressure and moisture throughout. Air masses pushing against each other is what makes wind.",
+   "cite": "Student Reader, page 21"
+  },
+  {
+   "type": "pick",
+   "p": "shadow",
+   "hi": "the leeward side of the mountain is often in what is known as a rain shadow",
+   "q": "What does rain shadow mean?",
+   "opts": [
+    "The dry side of a mountain, where the air has already lost its rain",
+    "The cloud that builds up when damp air is pushed up the mountainside",
+    "The green, wet side of a mountain that the wind blows against",
+    "The patch of shade that a tall mountain throws across the land"
+   ],
+   "a": 0,
+   "why": "Damp air rises up the windward side, cools, and drops its rain there. By the time it crosses, there is little moisture left - that dry leeward side is the rain shadow.",
+   "cite": "Student Reader, pages 36-37"
+  },
+  {
+   "type": "pick",
+   "p": "exo",
+   "hi": "Planets that orbit stars outside our own solar system are called exoplanets.",
+   "q": "What does exoplanet mean?",
+   "opts": [
+    "A planet that goes around some star other than our own sun",
+    "A planet in our solar system that might be able to hold life",
+    "A moon big enough to hold on to an atmosphere of its own",
+    "A rocky body that orbits a planet instead of orbiting a star"
+   ],
+   "a": 0,
+   "why": "Exo- means outside. An exoplanet is outside our solar system. NASA's Kepler mission found thousands of them between 1995 and 2018.",
+   "cite": "Student Reader, page 59"
+  },
+  {
+   "type": "pick",
+   "p": "exo",
+   "hi": "The habitable zone is close enough to the star for the exoplanet's temperature to allow liquid water to pool on the surface",
+   "q": "What does habitable zone mean?",
+   "opts": [
+    "The band around a star where a planet could hold liquid water",
+    "The part of Earth in which living things are able to survive",
+    "The share of a planet's surface that is covered by its ocean",
+    "The furthest a spacecraft can travel and still get home again"
+   ],
+   "a": 0,
+   "why": "Too close to the star and the water boils away; too far and it freezes. The habitable zone is the ring in between, where water could pool and life might follow.",
+   "cite": "Student Reader, page 59"
+  },
+  {
+   "type": "pick",
+   "p": "quake",
+   "hi": "When the rock breaks, energy is released in the form of seismic waves.",
+   "q": "What does seismic wave mean?",
+   "opts": [
+    "Energy travelling through rock, which makes the ground shake",
+    "A crack between two zones of rock, where breaking happens",
+    "A huge ocean wave set off by a quake under the sea floor",
+    "The slow sliding of a plate of the crust over the mantle below it"
+   ],
+   "a": 0,
+   "why": "When rock breaks along a fault, the energy released travels through the rock as seismic waves, and the shaking they cause is the earthquake.",
+   "cite": "Student Reader, page 14"
+  }
+ ]
+}

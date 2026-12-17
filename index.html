@@ -1987,6 +1987,18 @@ const SUBJECTS = [
       { n:4, t:"The Biosphere: Every Living Thing", note:"14 questions, about 13 minutes · pages 23–28",
         href:"science/g5-earth-ch4/", app:"earth4", ids:["m1"] },
 
+      /* The study guide for the end-of-book test, in three sittings. These
+         are not chapters and must not be numbered as any: each draws on all
+         nine. The badge carries the range instead, the way a story unit’s
+         does. Forty-six questions is half an hour, which is why it is three
+         tiles and not one — see the minutes rule in test_pages.js. */
+      { pages:"1–9", t:"Study Guide, Part I: the twenty words", note:"20 questions, about 12 minutes · chapters 1–9",
+        href:"science/g5-earth-review1/", app:"earthrev1", ids:["m1"] },
+      { pages:"1–9", t:"Study Guide, Part II: multiple choice", note:"15 questions, about 10 minutes · chapters 1–9",
+        href:"science/g5-earth-review2/", app:"earthrev2", ids:["m1"] },
+      { pages:"1–9", t:"Study Guide, Part III: the written answers", note:"11 questions, about 9 minutes · chapters 1–9",
+        href:"science/g5-earth-review3/", app:"earthrev3", ids:["m1"] },
+
       { book:"Book 2 — Energy and Matter in Ecosystems", of:"8 chapters · finished" },
 
       { n:1, t:"Producers, Consumers, and Decomposers", note:"9 questions, about 8 minutes",
@@ -2666,7 +2678,7 @@ function masteryStatus(id){
 function rowHTML(s,c){
   /* A story-unit subject has no chapter number: the badge carries the page
      range instead, and the title is the story's name. */
-  const badge = s.unit==="story"
+  const badge = (s.unit==="story" || c.pages)
     ? `<span class="n pages">${esc(c.pages||"\u2014")}</span>`
     : `<span class="n">${c.n}</span>`;
   const label = s.unit==="story" ? esc(c.story) : esc(c.t);

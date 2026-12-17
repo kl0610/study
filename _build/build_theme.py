@@ -993,6 +993,15 @@ APPS = {
                                            dragon=["m1"])),
     "science/g5-matter-ch6":  (sci6,  dict(app="science6",   shake="#card",   lift=None,
                                            dragon=["m1"])),
+    # The study guide for the end-of-book test on 17 Dec 2026, in three
+    # sittings rather than one. It draws on all nine chapters, so it is not a
+    # chapter app and is not numbered as one.
+    "science/g5-earth-review1": (earth("rev1"), dict(app="earthrev1",
+                                           shake="#card", lift=None, dragon=["m1"])),
+    "science/g5-earth-review2": (earth("rev2"), dict(app="earthrev2",
+                                           shake="#card", lift=None, dragon=["m1"])),
+    "science/g5-earth-review3": (earth("rev3"), dict(app="earthrev3",
+                                           shake="#card", lift=None, dragon=["m1"])),
     # Chapter 4, The Biosphere, printed pages 23-28. Chapters 2 and 3 were
     # never set at home, so the hub shows them as gaps rather than quietly
     # renumbering what was built.
