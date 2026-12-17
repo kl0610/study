@@ -164,10 +164,16 @@ ok("...and the question count follows the run, not the whole mission",
    APPS.every(a => /Question \$\{idx\+1\} of \$\{RUN\.length\}/.test(a.html) &&
                    !/of \$\{M\.items\.length\}/.test(a.html)),
    APPS.filter(a => /of \$\{M\.items\.length\}/.test(a.html)).map(a => a.rel).join(", "));
+/* The count was pinned at six until 16 Dec 2026, when a second miss stopped
+   leaving a card with a book button on it and took one of the call sites with
+   it. A floor rather than an exact number: what matters is that the key is the
+   question, never its seat in the run, and that no site has gone missing. */
 ok("...and a question is filed under itself, not under where it sat in the run",
-   APPS.every(a => (a.html.match(/M\.id\+"-"\+RUN\[idx\]/g) || []).length === 6 &&
+   APPS.every(a => (a.html.match(/M\.id\+"-"\+RUN\[idx\]/g) || []).length >= 5 &&
                    !/M\.id\+"-"\+idx/.test(a.html)),
-   APPS.filter(a => /M\.id\+"-"\+idx/.test(a.html)).map(a => a.rel).join(", "));
+   APPS.filter(a => /M\.id\+"-"\+idx/.test(a.html) ||
+                    (a.html.match(/M\.id\+"-"\+RUN\[idx\]/g) || []).length < 5)
+       .map(a => a.rel).join(", "));
 
 /* ====================================================================== */
 G("the book opens at the answer, in this app's own text");

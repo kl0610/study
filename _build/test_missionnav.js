@@ -163,9 +163,10 @@ for (const rel of ["science/g5-matter-ch5", "science/g5-matter-ch6",
   ok("...and the way onward still live", !!P.$("next") && P.$("next").disabled === false);
   ok("...and it did not score twice", P.calls.right === 1);
 
-  /* MC-MISS — a fresh page for each of these, because a question that has been
-     set aside stays set aside and there is no undoing it from the outside. */
-  group(rel + " — a first miss names the page and starts the clock");
+  /* MC-MISS — a fresh page for each of these. A question that went by after
+     two tries cannot be put back, and the minute cannot be hurried from
+     outside: the interval is held by the shim and ticked by hand. */
+  group(rel + " — a first miss shuts the question for a minute");
   const A = load(rel);
   startFirst(A);
   const ai = pickQuestion(A);
@@ -184,40 +185,74 @@ for (const rel of ["science/g5-matter-ch5", "science/g5-matter-ch6",
      A.$("fb").innerHTML.indexOf(
        escHtml(A.DATA.passages[A.DATA.missions[0].items[ai].p].cite)) !== -1);
   ok("a clock is running", !!A.$("clock"));
-  ok("...and it is counting down in seconds",
-     /\d+ seconds? left/.test(A.$("clock").textContent || A.$("clock").innerHTML || ""),
+  ok("...and it says what it is counting to",
+     /until you can answer again/.test(A.$("clock").innerHTML || ""),
      A.$("clock").innerHTML);
-  ok("the book can still be opened by hand", !!A.$("read"));
-  ok("the question is still open for a second answer", !!A.$("go"));
 
-  group(rel + " — a second miss sets the question aside");
-  A.q(".opt")[awrong[1]].click(); A.$("go").click();
-  ok("there is no third try", !A.$("go"));
-  ok("the way onward is offered", !!A.$("next"));
-  ok("the answer is still not shown",
-     A.q(".opt").every(o => !o.classList.contains("good")));
-  ok("the clock is gone", !A.$("clock"));
-  ok("the card says it comes back at the end", /comes back|again at the end/.test(A.$("fb").innerHTML),
-     A.$("fb").innerHTML.slice(0, 160));
+  /* The whole point of the minute: it is shut while it runs. */
+  ok("the card is marked shut", A.$("body").classList.contains("locked"));
   ok("every option is dead", A.q(".opt").every(o => o.disabled === true));
+  ok("...and so is the Check button", A.$("go").disabled === true);
+  A.q(".opt")[ar].click();
+  ok("tapping the right answer does nothing", !A.q(".opt")[ar].classList.contains("sel"));
+  A.$("go").click();
+  ok("...and checking does nothing either", A.calls.wrong === 1 && A.calls.right === 0);
+  ok("the book can still be opened by hand", !!A.$("read"));
 
-  group(rel + " — the minute running out does the same thing");
+  group(rel + " — and opens again when it runs down");
+  A.tick(60);
+  ok("the clock says he can go again",
+     /another go/.test(A.$("clock").innerHTML || ""), A.$("clock").innerHTML);
+  ok("the card is no longer marked shut", !A.$("body").classList.contains("locked"));
+  ok("the options he has not ruled out are live",
+     A.q(".opt").filter(o => !o.classList.contains("out")).every(o => o.disabled !== true));
+  ok("...and the one he ruled out stays ruled out",
+     A.q(".opt")[awrong[0]].disabled === true);
+  A.q(".opt")[ar].click();
+  ok("the right answer can be chosen now", A.q(".opt")[ar].classList.contains("sel"));
+  A.$("go").click();
+  ok("...and it is taken on the second go", A.calls.right === 1);
+
+  group(rel + " — a second miss goes straight to the next question");
   const B = load(rel);
-  B.ctx.__SECONDS = 3;          /* the same clock, three seconds of it */
+  B.ctx.__SECONDS = 0;          /* no lock, so both tries can be driven at once */
   startFirst(B);
   const bi = pickQuestion(B);
   const br = rightIndex(B, bi);
-  B.q(".opt")[B.q(".opt").map((_, i) => i).filter(i => i !== br)[0]].click();
-  B.$("go").click();
-  ok("the clock starts", !!B.$("clock"));
-  B.tick(2);
-  ok("...and the question is still open part way down", !!B.$("go"));
-  B.tick(1);
-  ok("running out sets the question aside", !B.$("go") && !!B.$("next"));
-  ok("...and says the time went rather than the tries",
-     /minute gone/.test(B.$("fb").innerHTML), B.$("fb").innerHTML.slice(0, 160));
-  ok("...and still does not show the answer",
-     B.q(".opt").every(o => !o.classList.contains("good")));
+  const bwrong = B.q(".opt").map((_, i) => i).filter(i => i !== br);
+  const wasAt = B.q(".navpos")[0].innerHTML;
+  B.q(".opt")[bwrong[0]].click(); B.$("go").click();
+  ok("the first miss leaves the question open", !!B.$("go"));
+  ok("...and with the clock off there is none", !B.$("clock"));
+  B.q(".opt")[bwrong[1]].click(); B.$("go").click();
+  ok("the second miss counts", B.calls.wrong === 2);
+  ok("...and the next question is already up",
+     B.q(".navpos")[0].innerHTML !== wasAt,
+     wasAt + " -> " + B.q(".navpos")[0].innerHTML);
+  ok("...with no card left to sit on", !B.$("next"));
+  ok("...and the book was never opened on it",
+     B.$("drawer").classList.contains("on") === false);
+
+  group(rel + " — and it is not handed back if he walks into it");
+  B.$("navback").click();
+  ok("going back does not ask it again", !B.q(".opt").length,
+     B.$("body").innerHTML.slice(0, 120));
+  ok("...and offers no book on that page", !B.$("read"));
+  ok("...and says where it has gone", /end/.test(B.$("body").innerHTML),
+     B.$("body").innerHTML.slice(0, 160));
+  ok("...and it did not score", B.calls.right === 0);
+
+  /* One more question answered cleanly before finishing, so the run at the end
+     is genuinely just the missed one and not the whole paper over again. */
+  const bitems = B.DATA.missions[0].items;
+  const bj = bitems.findIndex((it, i) => i > bi && it.type === "pick");
+  if (bj >= 0) {
+    for (let i = bi; i < bj; i++) B.$("navnext").click();
+    const bjr = rightIndex(B, bj);
+    B.q(".opt")[bjr].click(); B.$("go").click();
+  }
+  ok("a second question goes in cleanly, to have something to compare against",
+     bj < 0 || B.calls.right === 1, "right=" + B.calls.right);
 
   group(rel + " — the misses are waiting at the end");
   let bguard = 0;
@@ -230,13 +265,13 @@ for (const rel of ["science/g5-matter-ch5", "science/g5-matter-ch6",
   }
   const bscore = B.$("scorebox").innerHTML;
   ok("the results appear", bscore.length > 0);
-  ok("the set-aside question is counted, not called unanswered",
+  ok("the question that went by is counted, not called unanswered",
      /went by after two tries/.test(bscore), bscore.slice(0, 200));
   ok("...and a run of just the missed ones is offered", !!B.$("justmiss"));
   B.$("justmiss").click();
-  ok("...which starts a shorter run", /of \d+/.test(B.q(".navpos")[0].innerHTML) &&
-     +B.q(".navpos")[0].innerHTML.match(/of (\d+)/)[1] < N,
-     B.q(".navpos")[0].innerHTML);
+  const bof = +(B.q(".navpos")[0].innerHTML.match(/of (\d+)/) || [0, 0])[1];
+  ok("...which is shorter than the whole thing", bof > 0 && bof < N,
+     B.q(".navpos")[0].innerHTML + " of " + N);
   ok("...and says it is a second look", /second look/.test(B.$("card").innerHTML));
 
   group(rel + " — nothing unanswered slips past");

@@ -62,16 +62,21 @@ or `mc.css` and re-run `build_theme.py`, or the copies drift.
 - **Spelling Challenge 2 is a self-check.** It can only verify mechanics (word used,
   6+ words, capitalised, punctuated, not a copy of the example) and it says so out
   loud. Keith chose this over wiring up an API. Do not turn it into a fake validator.
-- **A question on the mission shell gets two tries and a minute, and no more.**
-  A first miss names the page the answer is on and starts a sixty-second clock;
-  the book opens only when he asks and opens with nothing marked, so finding
-  the line is the work. A second miss, or the clock running out, sets the
-  question aside at zero and moves on without revealing anything — every one
-  set aside comes back at the end as a run of just those. Changed 16 Dec 2026,
-  across all 50 apps built on that shell (science, reading, history alike);
-  before it, a miss auto-opened the book on the answering line and the question
-  stayed open for as many tries as he wanted. `window.__SECONDS` shortens the
-  clock, or switches it off at 0, and exists for the browser probes.
+- **A question on the mission shell gets two tries, with a minute shut between
+  them.** A first miss names the page the answer is on and *locks the question*
+  for sixty seconds — every control dead, a clock counting down. The lock is
+  the point: a clock over a question he can still answer buys nothing, because
+  another guess is quicker than the book. The book opens when he asks and opens
+  with nothing marked, so finding the line is the work. **A second miss ends
+  the question and goes straight to the next one** — no card to sit on, no
+  book on that page, nothing revealed. It is logged at zero and comes back at
+  the end as a run of just the missed ones, which is where the answer is had.
+  Changed 16 Dec 2026, across all 50 apps built on that shell (science, reading
+  and history alike); before it, a miss auto-opened the book on the answering
+  line and the question stayed open for as many tries as he wanted.
+  `window.__SECONDS` shortens the lock, or switches it off at 0, and exists for
+  the browser probes. `locked` is the fence, not `disabled`: a mystery table's
+  rows are divs, and the test shim's click() ignores the flag.
 - Wrong answers still open the source passage when he asks for it, and the
   answering line is only ever highlighted on a question he has got right.
   Excerpt first, then the video, then the full page, then a pinned "try again".

@@ -175,11 +175,13 @@ svg.art{display:block;width:100%;height:auto;max-height:210px}
    set aside. */
 .pagehint{font:600 13px var(--mono);color:var(--ink);letter-spacing:.04em;margin:10px 0 0;text-align:center;line-height:1.5}
 .pagehint b{color:var(--red)}
-.clock{font:700 23px var(--mono);letter-spacing:.06em;margin:10px 0 0;text-align:center;color:var(--ink)}
+.clock{font:600 13px var(--mono);letter-spacing:.04em;margin:10px 0 0;text-align:center;color:var(--ink)}
+.clock b{font-size:25px;letter-spacing:.06em;margin-right:5px}
 .clock.low{color:var(--red)}
-/* A question that has been set aside: its controls are dead, so it has to
-   look dead. Left bright, the buttons invite taps that do nothing. */
-#body.aside{opacity:.5}
+.clock.open{font-size:15px;color:var(--green)}
+/* A question shut for its minute. The buttons are dead, so they have to
+   look dead -- left bright they invite taps that do nothing. */
+#body.locked{opacity:.5}
 
 /* mystery table */
 .mtable{display:grid;gap:8px}
@@ -2189,7 +2191,7 @@ function notClean(){
 
 function startRun(list, partial){
   RUN = list.slice(); RUNPART = !!partial;
-  idx=0; log=[]; snap=[]; triesAt=[]; forceFinish=false;
+  idx=0; log=[]; snap=[]; triesAt=[]; lockAt=[]; forceFinish=false;
   MC.begin(partial ? {partial:true} : undefined);
   show("play"); render(); window.scrollTo(0,0);
 }
@@ -2243,7 +2245,7 @@ function start(i){
   fullRun();
 }
 function render(){
-  clockStop();
+  clockStop(); locked=false;
   tries=triesAt[idx]||0; sel=null; place={}; chosen=new Set();
   hintFn=null; hintMarks=new Set(); hinted=false;
   $("dots").innerHTML = RUN.map((_,i)=>
@@ -2254,7 +2256,13 @@ function render(){
   const art  = it.art && ART[it.art] ? `<div class="artbox">${ART[it.art]}</div>` : "";
   $("card").innerHTML = head + art + `<div id="body"></div><div class="act" id="act"></div><div id="fb"></div>`;
   if(snap[idx]) replay(it);
-  else ({pick:rPick, selectall:rMulti, tool:rTool, sort:rPlace, match:rPlace, mystery:rMystery})[it.type](it);
+  else if(log[idx] && log[idx].aside) asideCard();
+  else {
+    ({pick:rPick, selectall:rMulti, tool:rTool, sort:rPlace, match:rPlace, mystery:rMystery})[it.type](it);
+    /* Walking off a question does not run its minute down. */
+    const left = Math.ceil(((lockAt[idx]||0) - Date.now())/1000);
+    if(left > 0) secondChance(it, left);
+  }
   navBar();
 }
 
@@ -2269,12 +2277,14 @@ function rPick(it){
   $("act").innerHTML = `<button class="btn p" id="go" disabled>Check my answer</button>`;
   let picked = null;
   [...document.querySelectorAll(".opt")].forEach(b=>b.onclick=()=>{
+    if(locked) return;
     if(b.disabled || b.classList.contains("out")) return;
     [...document.querySelectorAll(".opt")].forEach(x=>x.classList.remove("sel"));
     b.classList.add("sel"); picked = +b.dataset.i;
     if($("go")) $("go").disabled = false;
   });
   $("go").onclick = ()=>{
+    if(locked) return;
     if(picked===null) return;
     tries++; triesAt[idx] = tries;
     const b = document.querySelector(`.opt[data-i="${picked}"]`);
@@ -2299,6 +2309,7 @@ function rMulti(it){
       : chosen.size+" selected of "+order.length+" choices";
   cnt();
   [...document.querySelectorAll(".opt")].forEach(b=>b.onclick=()=>{
+    if(locked) return;
     const i=+b.dataset.i;
     if(chosen.has(i)) chosen.delete(i); else chosen.add(i);
     b.classList.toggle("on"); cnt();
@@ -2306,6 +2317,7 @@ function rMulti(it){
   });
   $("act").innerHTML = `<button class="btn p" id="go" disabled>Check my answers</button>`;
   $("go").onclick = ()=>{
+    if(locked) return;
     tries++;
     let wrong=0; order.forEach((o,i)=>{ if(o.ok!==chosen.has(i)) wrong++; });
     if(!wrong){
@@ -2324,6 +2336,7 @@ function rTool(it){
   $("body").innerHTML = `<div class="tools">` + order.map((o,i)=>
     `<button class="tool" data-i="${i}">${ART[o.k]||""}<span>${esc(o.lab)}</span></button>`).join("") + `</div>`;
   [...document.querySelectorAll(".tool")].forEach(b=>b.onclick=()=>{
+    if(locked) return;
     if(b.classList.contains("out")) return;
     tries++;
     if(order[+b.dataset.i].ok){ b.classList.add("good"); lockAll(".tool"); win(it); }
@@ -2355,8 +2368,9 @@ function rPlace(it){
         <span class="lab">${esc(s.t)}</span>
         ${held.length?`<span class="held">${held.map(h=>`<span class="${hintMarks.has(h.id)?"wrongmark":""}">${esc(h.t)}</span>`).join("")}</span>`:""}
       </button>`;}).join("");
-    [...document.querySelectorAll(".chip")].forEach(b=>b.onclick=()=>{ sel = sel===b.dataset.c?null:b.dataset.c; draw(); });
+    [...document.querySelectorAll(".chip")].forEach(b=>b.onclick=()=>{ if(locked) return; sel = sel===b.dataset.c?null:b.dataset.c; draw(); });
     [...document.querySelectorAll(".slot")].forEach(b=>b.onclick=()=>{
+      if(locked) return;
       const s=b.dataset.s;
       if(sel){ if(!bins) for(const k in place) if(place[k]===s){ hintMarks.delete(k); delete place[k]; }
                place[sel]=s; hintMarks.delete(sel); sel=null; }
@@ -2371,6 +2385,7 @@ function rPlace(it){
   $("act").innerHTML = `<button class="btn p" id="go" disabled>Check my answers</button>`;
   draw();
   $("go").onclick = ()=>{
+    if(locked) return;
     tries++;
     const wrong = chips.filter(c=>place[c.id]!==want[c.id]).length;
     if(!wrong){ $("go").remove(); document.querySelectorAll(".slot").forEach(s=>s.style.borderColor="var(--green)"); win(it); }
@@ -2396,8 +2411,9 @@ function rMystery(it){
         <div class="cells">${r.cells.map((c,i)=>
           `<div class="cell"><b>${esc(it.headers[i])}</b><span>${esc(c)}</span></div>`).join("")}</div>
       </div>`).join("");
-    [...document.querySelectorAll(".chip")].forEach(b=>b.onclick=()=>{ sel = sel===b.dataset.c?null:b.dataset.c; draw(); });
+    [...document.querySelectorAll(".chip")].forEach(b=>b.onclick=()=>{ if(locked) return; sel = sel===b.dataset.c?null:b.dataset.c; draw(); });
     [...document.querySelectorAll(".mrow")].forEach(b=>b.onclick=()=>{
+      if(locked) return;
       const k=b.dataset.r;
       if(sel){ for(const j in place) if(place[j]===sel){ hintMarks.delete(j); delete place[j]; }
                place[k]=sel; hintMarks.delete(k); sel=null; }
@@ -2410,6 +2426,7 @@ function rMystery(it){
   $("act").innerHTML = `<button class="btn p" id="go" disabled>Name all four</button>`;
   draw();
   $("go").onclick = ()=>{
+    if(locked) return;
     tries++;
     const wrong = rows.filter(r=>place[r.key]!==r.answer).length;
     if(!wrong){ $("go").remove(); document.querySelectorAll(".mrow").forEach(r=>{r.style.borderColor="var(--green)";r.style.background="#EFF8F2";}); win(it); }
@@ -2423,11 +2440,16 @@ function rMystery(it){
    question highlighted on the page, and the question then stayed open for as
    many tries as he cared to take. Both of those are gone.
 
-   A first miss names the page and starts a minute's clock. The book opens only
-   if he asks for it, and it opens with nothing marked, so finding the line is
-   the work. A second miss -- or the minute running out -- sets the question
-   aside and moves on to the next one. Neither path reveals the answer, because
-   every question set aside comes back at the end for one more go. */
+   A first miss names the page and shuts the question for a minute. The shutting
+   is the point: a clock counting down over a question he can still answer buys
+   nothing, because the quickest way past it is another guess. With the buttons
+   dead the minute is spent on the book instead. It opens when he asks and opens
+   with nothing marked, so finding the line is the work.
+
+   A second miss ends the question there and then and moves straight on -- no
+   card to sit on, no book to open. It is logged at zero and comes back at the
+   end in the run of just the missed ones, which is where the answer is to be
+   had. */
 const AGAIN_SECS = 60;
 /* A probe shortens the clock by setting window.__SECONDS, or switches it off
    with 0. Headless Chrome runs on virtual time and would otherwise burn the
@@ -2436,37 +2458,62 @@ const AGAIN_SECS = 60;
 function againSecs(){
   return (typeof window.__SECONDS === "number") ? window.__SECONDS : AGAIN_SECS;
 }
-let clockT = null;
-function clockStop(){ if(clockT){ clearInterval(clockT); clockT = null; } }
-function clockStart(secs, onEnd){
-  clockStop();
-  let left = secs;
-  const paint = ()=>{
-    const e = $("clock"); if(!e) return;
-    e.textContent = left + (left===1 ? " second left" : " seconds left");
-    e.classList.toggle("low", left <= 10);
-  };
-  paint();
-  clockT = setInterval(()=>{
-    left--;
-    if(left <= 0){ clockStop(); onEnd(); return; }
-    paint();
-  }, 1000);
-}
 function citeFor(it){
   const p = DATA.passages ? DATA.passages[it.p] : null;
   return p && p.cite ? p.cite : "";
 }
 
-function miss(it,msg){
-  MC.wrong(M.id+"-"+RUN[idx]); triesAt[idx] = tries;
-  $("card").classList.remove("shake"); void $("card").offsetWidth; $("card").classList.add("shake");
-  $("fb").innerHTML = `<div class="fb no"><strong>Not yet.</strong>${esc(msg)}</div>`;
-  if(tries >= 2){ setAside(it, false); return; }
-
+/* ---- the minute ----
+   Shutting a question has to be undone again, so only the controls this lock
+   closed are opened back up: anything already struck off stays struck off. A
+   chip or a table row is not a button and ignores `disabled`, which is why the
+   render functions check `locked` as well. */
+let locked = false;
+let clockT = null;
+let lockAt = [];
+function clockStop(){ if(clockT){ clearInterval(clockT); clockT = null; } }
+function lockCard(on){
+  locked = on;
+  if($("body")) $("body").classList.toggle("locked", on);
+  const shut = n=>{
+    if(!n) return;
+    if(on){ if(!n.disabled){ n.classList.add("lk"); n.disabled = true; } }
+    else if(n.classList.contains("lk")){ n.classList.remove("lk"); n.disabled = false; }
+  };
+  ".opt,.tool,.chip,.slot,.mrow".split(",").forEach(s=>{
+    [...$("card").querySelectorAll(s)].forEach(shut);
+  });
+  shut($("go"));
+}
+function clockPaint(left){
+  const e = $("clock"); if(!e) return;
+  e.innerHTML = `<b>${left}</b> second${left===1?"":"s"} until you can answer again`;
+  e.classList.toggle("low", left <= 10);
+}
+function runClock(secs){
+  clockStop();
+  let left = secs;
+  clockPaint(left);
+  clockT = setInterval(()=>{
+    left--;
+    if(left <= 0){
+      clockStop();
+      lockCard(false);
+      const e = $("clock");
+      if(e){ e.className = "clock open"; e.textContent = "Now have another go."; }
+      return;
+    }
+    clockPaint(left);
+  }, 1000);
+}
+/* The page, the book, the hint and the minute -- everything a first miss puts
+   on the card. render() calls it too, to pick a minute back up part way down. */
+function secondChance(it, secs){
   const cite = citeFor(it);
   $("fb").insertAdjacentHTML("beforeend", cite
-    ? `<p class="pagehint">The answer is on <b>${esc(cite)}</b>.<br>Go and find it, then try once more.</p>`
+    ? `<p class="pagehint">The answer is on <b>${esc(cite)}</b>.<br>${secs > 0
+        ? "Read it \u2014 the question opens again when the clock runs down."
+        : "Go and find it, then try once more."}</p>`
     : `<p class="pagehint">Read the page again, then try once more.</p>`);
   if(!$("read")) $("act").insertAdjacentHTML("afterbegin", `<button class="btn o" id="read">Open the book at that page</button>`);
   $("read").onclick=()=>drawer(it.p, M.id+"-"+RUN[idx], "retry", null);
@@ -2478,44 +2525,40 @@ function miss(it,msg){
     $("fb").insertAdjacentHTML("beforeend",
       `<p class="hintnote">Hint used \u2014 the ones outlined in red are in the wrong place. This question now scores 25%.</p>`);
   };
-  const secs = againSecs();
   if(secs > 0){
     $("fb").insertAdjacentHTML("beforeend", `<p class="clock" id="clock"></p>`);
-    clockStart(secs, ()=>setAside(it, true));
+    lockCard(true);
+    runClock(secs);
   }
+}
+
+function miss(it,msg){
+  MC.wrong(M.id+"-"+RUN[idx]); triesAt[idx] = tries;
+  if(tries >= 2){ setAside(it); return; }
+  $("card").classList.remove("shake"); void $("card").offsetWidth; $("card").classList.add("shake");
+  $("fb").innerHTML = `<div class="fb no"><strong>Not yet.</strong>${esc(msg)}</div>`;
+  const secs = againSecs();
+  if(secs > 0) lockAt[idx] = Date.now() + secs*1000;
+  secondChance(it, secs);
   $("fb").scrollIntoView({behavior:"smooth",block:"nearest"});
 }
 
-/* Set aside, not failed. It is logged -- scoring zero, like a skipped question
-   -- so that finishing does not stop to say it was never answered, and so that
-   coming back to it shows what happened rather than asking it again. notClean()
-   picks it up either way, which is what puts it in the run at the end.
-
-   The controls are named one kind at a time rather than disabled wholesale:
-   the chips and table rows of a sort or a match are not buttons, so dropping
-   the handler is what stops them, not the disabled flag. */
-function setAside(it, timedOut){
-  clockStop();
-  ".opt,.tool,.chip,.slot,.mrow".split(",").forEach(s=>{
-    [...$("card").querySelectorAll(s)].forEach(n=>{ n.onclick = null; n.disabled = true; });
-  });
-  if($("body")) $("body").classList.add("aside");
-  if($("go")) $("go").remove();
-  if($("hint")) $("hint").remove();
+/* Two tries and the question is over. It is logged -- scoring zero, like a
+   skipped one -- so that finishing does not stop to say it was never answered,
+   and notClean() picks it up for the run at the end. Nothing is said and
+   nothing is shown: the next question is already on the screen. */
+function setAside(it){
+  clockStop(); locked = false; lockAt[idx] = 0;
   log[idx] = {q:idx+1,i:RUN[idx],tries,pts:0,p:it.p,hinted,aside:true}; triesAt[idx] = tries;
-  const cite = citeFor(it);
-  const last = idx===RUN.length-1;
-  $("fb").innerHTML =
-    `<div class="fb no"><strong>${timedOut?"That is the minute gone.":"That is two tries."}</strong>` +
-    `Leave this one and keep going. You get it again at the end, on its own.</div>` +
-    (cite?`<p class="pagehint">Worth reading before then: <b>${esc(cite)}</b>.</p>`:"");
-  $("act").innerHTML = `<button class="btn o" id="read">Open the book at that page</button>
-                        <button class="btn g" id="next">${last?"See how I did":"Next question"}</button>`;
-  $("read").onclick=()=>drawer(it.p, M.id+"-"+RUN[idx], "retry", null);
-  $("next").onclick=()=>{ if(last) tryFinish(); else { idx++; render(); window.scrollTo({top:0,behavior:"smooth"}); } };
-  navBar();
-  snap[idx] = $("card").innerHTML;
-  $("fb").scrollIntoView({behavior:"smooth",block:"nearest"});
+  if(idx === RUN.length-1) tryFinish();
+  else { idx++; render(); window.scrollTo({top:0,behavior:"smooth"}); }
+}
+/* Coming back to one that went by after two tries. It is not asked again and
+   the book does not open on it -- both of those wait for the end. */
+function asideCard(){
+  $("body").innerHTML = `<p class="instr">Two tries went by on this one, so it went on the list.
+    You get it again at the end, with the rest of them.</p>`;
+  $("act").innerHTML = "";
 }
 /* MC-NAV — getting about ----------
    Back and Skip on every question. Until now there was no way past a question
