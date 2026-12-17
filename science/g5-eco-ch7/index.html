@@ -170,6 +170,16 @@ svg.art{display:block;width:100%;height:auto;max-height:210px}
 .held span.wrongmark{background:var(--red);box-shadow:0 0 0 3px rgba(224,104,90,.2)}
 .slot.wrongmark{border-color:var(--red);border-style:solid}
 .hintnote{font:600 12px var(--mono);color:var(--red);letter-spacing:.05em;margin:10px 0 0;text-align:center}
+/* A first miss points at the page instead of opening the book on the
+   answer, and the clock gives him a minute with it before the question is
+   set aside. */
+.pagehint{font:600 13px var(--mono);color:var(--ink);letter-spacing:.04em;margin:10px 0 0;text-align:center;line-height:1.5}
+.pagehint b{color:var(--red)}
+.clock{font:700 23px var(--mono);letter-spacing:.06em;margin:10px 0 0;text-align:center;color:var(--ink)}
+.clock.low{color:var(--red)}
+/* A question that has been set aside: its controls are dead, so it has to
+   look dead. Left bright, the buttons invite taps that do nothing. */
+#body.aside{opacity:.5}
 
 /* mystery table */
 .mtable{display:grid;gap:8px}
@@ -2313,6 +2323,7 @@ const best = MC.bests();
 
 /* ---------- home ---------- */
 function home(){
+  clockStop();
   $("missions").innerHTML = DATA.missions.map((m,i)=>`
     <button class="mission ${best[m.id]==null?'':(best[m.id]>=75?'mc-cleared':'mc-tried')}" style="--c:${COLORS[i]}" data-m="${i}">
       <div class="top"><span class="tag">${esc(m.tag)}</span></div>
@@ -2436,6 +2447,7 @@ function start(i){
   fullRun();
 }
 function render(){
+  clockStop();
   tries=triesAt[idx]||0; sel=null; place={}; chosen=new Set();
   hintFn=null; hintMarks=new Set(); hinted=false;
   $("dots").innerHTML = RUN.map((_,i)=>
@@ -2610,15 +2622,58 @@ function rMystery(it){
 }
 
 /* ---------- feedback ---------- */
+/* MC-MISS -- what a wrong answer costs ----------
+   A miss used to open the book by itself, with the line that answers the
+   question highlighted on the page, and the question then stayed open for as
+   many tries as he cared to take. Both of those are gone.
+
+   A first miss names the page and starts a minute's clock. The book opens only
+   if he asks for it, and it opens with nothing marked, so finding the line is
+   the work. A second miss -- or the minute running out -- sets the question
+   aside and moves on to the next one. Neither path reveals the answer, because
+   every question set aside comes back at the end for one more go. */
+const AGAIN_SECS = 60;
+/* A probe shortens the clock by setting window.__SECONDS, or switches it off
+   with 0. Headless Chrome runs on virtual time and would otherwise burn the
+   whole minute before the first tap landed. Read on each miss rather than once
+   at load, since the probe's own script runs after this one. */
+function againSecs(){
+  return (typeof window.__SECONDS === "number") ? window.__SECONDS : AGAIN_SECS;
+}
+let clockT = null;
+function clockStop(){ if(clockT){ clearInterval(clockT); clockT = null; } }
+function clockStart(secs, onEnd){
+  clockStop();
+  let left = secs;
+  const paint = ()=>{
+    const e = $("clock"); if(!e) return;
+    e.textContent = left + (left===1 ? " second left" : " seconds left");
+    e.classList.toggle("low", left <= 10);
+  };
+  paint();
+  clockT = setInterval(()=>{
+    left--;
+    if(left <= 0){ clockStop(); onEnd(); return; }
+    paint();
+  }, 1000);
+}
+function citeFor(it){
+  const p = DATA.passages ? DATA.passages[it.p] : null;
+  return p && p.cite ? p.cite : "";
+}
+
 function miss(it,msg){
   MC.wrong(M.id+"-"+RUN[idx]); triesAt[idx] = tries;
   $("card").classList.remove("shake"); void $("card").offsetWidth; $("card").classList.add("shake");
   $("fb").innerHTML = `<div class="fb no"><strong>Not yet.</strong>${esc(msg)}</div>`;
-  if(!$("read")) $("act").insertAdjacentHTML("afterbegin", `<button class="btn o" id="read">Open the book again</button>`);
-  $("read").onclick=()=>drawer(it.p, M.id+"-"+RUN[idx], "retry", it.hi);
-  /* Auto-opened on the first miss of a question, in a correction round exactly
-     as in a full one: a retake starts every question's count at zero. */
-  if(tries===1) setTimeout(()=>drawer(it.p, M.id+"-"+RUN[idx], "retry", it.hi), 420);
+  if(tries >= 2){ setAside(it, false); return; }
+
+  const cite = citeFor(it);
+  $("fb").insertAdjacentHTML("beforeend", cite
+    ? `<p class="pagehint">The answer is on <b>${esc(cite)}</b>.<br>Go and find it, then try once more.</p>`
+    : `<p class="pagehint">Read the page again, then try once more.</p>`);
+  if(!$("read")) $("act").insertAdjacentHTML("afterbegin", `<button class="btn o" id="read">Open the book at that page</button>`);
+  $("read").onclick=()=>drawer(it.p, M.id+"-"+RUN[idx], "retry", null);
   if(hintFn && !hinted && !$("hint"))
     $("act").insertAdjacentHTML("afterbegin",
       `<button class="btn h" id="hint">Show me which ones are wrong</button>`);
@@ -2627,6 +2682,43 @@ function miss(it,msg){
     $("fb").insertAdjacentHTML("beforeend",
       `<p class="hintnote">Hint used \u2014 the ones outlined in red are in the wrong place. This question now scores 25%.</p>`);
   };
+  const secs = againSecs();
+  if(secs > 0){
+    $("fb").insertAdjacentHTML("beforeend", `<p class="clock" id="clock"></p>`);
+    clockStart(secs, ()=>setAside(it, true));
+  }
+  $("fb").scrollIntoView({behavior:"smooth",block:"nearest"});
+}
+
+/* Set aside, not failed. It is logged -- scoring zero, like a skipped question
+   -- so that finishing does not stop to say it was never answered, and so that
+   coming back to it shows what happened rather than asking it again. notClean()
+   picks it up either way, which is what puts it in the run at the end.
+
+   The controls are named one kind at a time rather than disabled wholesale:
+   the chips and table rows of a sort or a match are not buttons, so dropping
+   the handler is what stops them, not the disabled flag. */
+function setAside(it, timedOut){
+  clockStop();
+  ".opt,.tool,.chip,.slot,.mrow".split(",").forEach(s=>{
+    [...$("card").querySelectorAll(s)].forEach(n=>{ n.onclick = null; n.disabled = true; });
+  });
+  if($("body")) $("body").classList.add("aside");
+  if($("go")) $("go").remove();
+  if($("hint")) $("hint").remove();
+  log[idx] = {q:idx+1,i:RUN[idx],tries,pts:0,p:it.p,hinted,aside:true}; triesAt[idx] = tries;
+  const cite = citeFor(it);
+  const last = idx===RUN.length-1;
+  $("fb").innerHTML =
+    `<div class="fb no"><strong>${timedOut?"That is the minute gone.":"That is two tries."}</strong>` +
+    `Leave this one and keep going. You get it again at the end, on its own.</div>` +
+    (cite?`<p class="pagehint">Worth reading before then: <b>${esc(cite)}</b>.</p>`:"");
+  $("act").innerHTML = `<button class="btn o" id="read">Open the book at that page</button>
+                        <button class="btn g" id="next">${last?"See how I did":"Next question"}</button>`;
+  $("read").onclick=()=>drawer(it.p, M.id+"-"+RUN[idx], "retry", null);
+  $("next").onclick=()=>{ if(last) tryFinish(); else { idx++; render(); window.scrollTo({top:0,behavior:"smooth"}); } };
+  navBar();
+  snap[idx] = $("card").innerHTML;
   $("fb").scrollIntoView({behavior:"smooth",block:"nearest"});
 }
 /* MC-NAV — getting about ----------
@@ -2690,7 +2782,8 @@ function replay(it){
   [...$("card").querySelectorAll("button")].forEach(b=>{ b.disabled = true; b.onclick = null; });
   const last = idx === M.items.length - 1;
   const r = $("read"), n = $("next");
-  if(r){ r.disabled = false; r.onclick = ()=>drawer(it.p, M.id+"-"+RUN[idx], "review", it.hi); }
+  const kept = log[idx] && log[idx].aside ? null : it.hi;
+  if(r){ r.disabled = false; r.onclick = ()=>drawer(it.p, M.id+"-"+RUN[idx], "review", kept); }
   if(n){ n.disabled = false;
          n.onclick = ()=>{ if(last) tryFinish(); else { idx++; render(); window.scrollTo({top:0,behavior:"smooth"}); } }; }
 }
@@ -2786,6 +2879,7 @@ function finish(){
   const band = pct>=90?["Sharp work","#59B27C"]:pct>=75?["Solid","#3FB4CE"]:pct>=60?["Getting there","#EFB04A"]:["Worth another run","#E0685A"];
   const rough = done.filter(l=>l.tries>1);
   const hints = done.filter(l=>l.hinted).length;
+  const aside = done.filter(l=>l.aside).length;
   const pages = [...new Set(rough.map(l=>DATA.passages[l.p].cite))];
   const miss = notClean();
   const lead = miss.length ? leadUp(miss) : [];
@@ -2805,6 +2899,7 @@ function finish(){
       <div class="stat"><b>${att}</b><span>Total tries</span></div>
       ${hints?`<div class="stat" style="grid-column:1/-1"><b>${hints}</b><span>Hint${hints>1?"s":""} used \u2014 worth rerunning without</span></div>`:""}
     </div>
+    ${aside?`<div class="review"><b>${aside} question${aside>1?"s":""} went by after two tries</b>Two tries each and then on to the next one, which is how it is meant to go. They score zero here \u2014 take them again below and they are the only ones you are asked.</div>`:""}
     ${skipped?`<div class="review"><b>${skipped} question${skipped>1?"s were":" was"} left unanswered</b>Those score zero. Run it again and they are worth full marks.</div>`:""}
     ${rough.length?`<div class="review"><b>Pages worth rereading</b><ul>${pages.map(p=>`<li>${esc(p)}</li>`).join("")}</ul></div>`
                   :(skipped?"":`<div class="review"><b>Nothing to reread.</b>Every question went in on the first try.</div>`)}

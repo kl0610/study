@@ -62,8 +62,19 @@ or `mc.css` and re-run `build_theme.py`, or the copies drift.
 - **Spelling Challenge 2 is a self-check.** It can only verify mechanics (word used,
   6+ words, capitalised, punctuated, not a copy of the example) and it says so out
   loud. Keith chose this over wiring up an API. Do not turn it into a fake validator.
-- Wrong answers open the source passage. Excerpt first, then the video, then the
-  full page, then a pinned "try again". Auto-open on the first miss only.
+- **A question on the mission shell gets two tries and a minute, and no more.**
+  A first miss names the page the answer is on and starts a sixty-second clock;
+  the book opens only when he asks and opens with nothing marked, so finding
+  the line is the work. A second miss, or the clock running out, sets the
+  question aside at zero and moves on without revealing anything — every one
+  set aside comes back at the end as a run of just those. Changed 16 Dec 2026,
+  across all 50 apps built on that shell (science, reading, history alike);
+  before it, a miss auto-opened the book on the answering line and the question
+  stayed open for as many tries as he wanted. `window.__SECONDS` shortens the
+  clock, or switches it off at 0, and exists for the browser probes.
+- Wrong answers still open the source passage when he asks for it, and the
+  answering line is only ever highlighted on a question he has got right.
+  Excerpt first, then the video, then the full page, then a pinned "try again".
 
 ---
 

@@ -35,6 +35,7 @@ function load(rel) {
     "mname", "mtag", "dots", "card", "quit", "quit2", "dtag", "scorebox",
     "drawer", "scrim", "dtitle", "dcite", "dbody", "dfoot", "dclose"], true);
   const store = {};
+  const ticks = [];
   const calls = { begin: 0, right: 0, wrong: 0 };
   const MC = {
     config() {}, begin() { calls.begin++; }, right() { calls.right++; },
@@ -49,6 +50,10 @@ function load(rel) {
     localStorage: { getItem: k => (k in store ? store[k] : null),
                     setItem: (k, v) => { store[k] = String(v); } },
     setTimeout: () => 0, clearTimeout() {},
+    /* A miss starts a minute's clock. The interval is held rather than run, so
+       a test can tick it by hand — nothing here waits sixty real seconds. */
+    setInterval: (fn) => ticks.push(fn),
+    clearInterval: (h) => { if (h) ticks[h - 1] = null; },
     Math, JSON, Date, Number, String, Object, Array, Set, isFinite, RegExp,
   };
   ctx.window = ctx;
@@ -59,7 +64,27 @@ function load(rel) {
   const DATA = JSON.parse(html.match(/const DATA = (\{[\s\S]*?\});\r?\n/)[1]);
   return { ctx, doc, body, calls, DATA,
            $: id => byId(body, id), q: s => find(body, s),
+           tick: n => { for (let i = 0; i < n; i++)
+                          ticks.slice().forEach(f => { if (f) f(); }); },
            text: () => JSON.stringify(body.innerHTML) };
+}
+
+/* The app escapes its option text before putting it on a button, so matching
+   the answer against the rendered markup has to escape it the same way. */
+function escHtml(s) {
+  return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+}
+/* Which option is the right one, read from the data rather than guessed by
+   clicking: the app shuffles the order, and two tries is now all a question
+   gets, so a suite that hunted for the answer by trying them would run out. */
+function answerText(P, i) {
+  const it = P.DATA.missions[0].items[i];
+  const v = it.vs && it.vs.length ? Object.assign({}, it, it.vs[0]) : it;
+  return v.opts[v.a];
+}
+function rightIndex(P, i) {
+  const want = escHtml(answerText(P, i));
+  return P.q(".opt").findIndex(o => (o.innerHTML || "").indexOf(want) !== -1);
 }
 
 /* Start the first mission. The home screen builds the mission buttons and wires
@@ -79,7 +104,7 @@ function pickQuestion(P) {
   const want = items.findIndex(i => i.type === "pick");
   if (want < 0) throw new Error("no multiple choice in this app at all");
   for (let i = 0; i < want; i++) P.$("navnext").click();
-  return P.q(".opt");
+  return want;
 }
 
 for (const rel of ["science/g5-matter-ch5", "science/g5-matter-ch6",
@@ -89,7 +114,8 @@ for (const rel of ["science/g5-matter-ch5", "science/g5-matter-ch6",
 
   group(rel + " — choosing is not answering");
   startFirst(P);
-  const opts = pickQuestion(P);
+  const qi = pickQuestion(P);
+  const opts = P.q(".opt");
   ok("the question renders its options", opts.length >= 2, opts.length + " options");
   const go = P.$("go");
   ok("there is a Check button", !!go && /Check my answer/.test(go.innerHTML || go.textContent || ""));
@@ -106,23 +132,16 @@ for (const rel of ["science/g5-matter-ch5", "science/g5-matter-ch6",
   ok("...and still costs nothing", P.calls.right === 0 && P.calls.wrong === 0);
 
   group(rel + " — checking is answering");
-  /* Which option is right is not knowable from outside — the app shuffles — so
-     this checks each in turn until one lands, and asserts on both outcomes. */
-  let judged = 0, wrongSeen = false;
-  for (const o of P.q(".opt")) {
-    if (o.disabled || o.classList.contains("out")) continue;
-    o.click();
-    const g = P.$("go"); if (!g) break;
-    g.click(); judged++;
-    if (P.calls.right) break;
-    wrongSeen = true;
-  }
-  ok("checking eventually finds the right answer", P.calls.right === 1);
-  ok("...and every check before it counted as a miss",
-     P.calls.wrong === judged - 1, "wrong=" + P.calls.wrong + " checks=" + judged);
-  if (wrongSeen) ok("a wrong option is greyed out and left behind",
-                    P.q(".opt").some(o => o.classList.contains("out")));
-  else { pass++; console.log("  ok   the first option checked was the right one"); }
+  /* The answer is read out of the data, not hunted for by clicking. Two tries
+     is all a question gets now, so a suite that went through the options until
+     one landed would be asserting on a question that had been set aside. */
+  const r1 = rightIndex(P, qi);
+  ok("the right answer is on one of the buttons", r1 >= 0,
+     escHtml(answerText(P, qi)).slice(0, 60));
+  P.q(".opt")[r1].click();
+  P.$("go").click();
+  ok("checking the right one scores it", P.calls.right === 1);
+  ok("...and nothing counted as a miss", P.calls.wrong === 0);
   ok("the right one is marked right", P.q(".opt").some(o => o.classList.contains("good")));
   ok("and the way onward appears", !!P.$("next"));
 
@@ -143,6 +162,82 @@ for (const rel of ["science/g5-matter-ch5", "science/g5-matter-ch6",
   ok("...with its buttons dead", P.q(".opt").every(o => o.disabled === true));
   ok("...and the way onward still live", !!P.$("next") && P.$("next").disabled === false);
   ok("...and it did not score twice", P.calls.right === 1);
+
+  /* MC-MISS — a fresh page for each of these, because a question that has been
+     set aside stays set aside and there is no undoing it from the outside. */
+  group(rel + " — a first miss names the page and starts the clock");
+  const A = load(rel);
+  startFirst(A);
+  const ai = pickQuestion(A);
+  const ar = rightIndex(A, ai);
+  const awrong = A.q(".opt").map((_, i) => i).filter(i => i !== ar);
+  A.q(".opt")[awrong[0]].click(); A.$("go").click();
+  ok("a wrong check counts as a miss", A.calls.wrong === 1);
+  ok("the option he ruled out is struck off", A.q(".opt")[awrong[0]].classList.contains("out"));
+  ok("the book does not open itself any more",
+     A.$("drawer").classList.contains("on") === false);
+  ok("nothing on the card is marked as the answer",
+     A.q(".opt").every(o => !o.classList.contains("good")));
+  ok("the page it is on is named instead", /class="pagehint"/.test(A.$("fb").innerHTML),
+     A.$("fb").innerHTML.slice(0, 160));
+  ok("...and the page named is the one the passage came off",
+     A.$("fb").innerHTML.indexOf(
+       escHtml(A.DATA.passages[A.DATA.missions[0].items[ai].p].cite)) !== -1);
+  ok("a clock is running", !!A.$("clock"));
+  ok("...and it is counting down in seconds",
+     /\d+ seconds? left/.test(A.$("clock").textContent || A.$("clock").innerHTML || ""),
+     A.$("clock").innerHTML);
+  ok("the book can still be opened by hand", !!A.$("read"));
+  ok("the question is still open for a second answer", !!A.$("go"));
+
+  group(rel + " — a second miss sets the question aside");
+  A.q(".opt")[awrong[1]].click(); A.$("go").click();
+  ok("there is no third try", !A.$("go"));
+  ok("the way onward is offered", !!A.$("next"));
+  ok("the answer is still not shown",
+     A.q(".opt").every(o => !o.classList.contains("good")));
+  ok("the clock is gone", !A.$("clock"));
+  ok("the card says it comes back at the end", /comes back|again at the end/.test(A.$("fb").innerHTML),
+     A.$("fb").innerHTML.slice(0, 160));
+  ok("every option is dead", A.q(".opt").every(o => o.disabled === true));
+
+  group(rel + " — the minute running out does the same thing");
+  const B = load(rel);
+  B.ctx.__SECONDS = 3;          /* the same clock, three seconds of it */
+  startFirst(B);
+  const bi = pickQuestion(B);
+  const br = rightIndex(B, bi);
+  B.q(".opt")[B.q(".opt").map((_, i) => i).filter(i => i !== br)[0]].click();
+  B.$("go").click();
+  ok("the clock starts", !!B.$("clock"));
+  B.tick(2);
+  ok("...and the question is still open part way down", !!B.$("go"));
+  B.tick(1);
+  ok("running out sets the question aside", !B.$("go") && !!B.$("next"));
+  ok("...and says the time went rather than the tries",
+     /minute gone/.test(B.$("fb").innerHTML), B.$("fb").innerHTML.slice(0, 160));
+  ok("...and still does not show the answer",
+     B.q(".opt").every(o => !o.classList.contains("good")));
+
+  group(rel + " — the misses are waiting at the end");
+  let bguard = 0;
+  while (bguard++ < N + 4) {
+    const n = B.$("next") || B.$("navnext");
+    if (!n) break;
+    n.click();
+    if (B.$("anyway")) { B.$("anyway").click(); break; }
+    if (B.$("scorebox").innerHTML) break;
+  }
+  const bscore = B.$("scorebox").innerHTML;
+  ok("the results appear", bscore.length > 0);
+  ok("the set-aside question is counted, not called unanswered",
+     /went by after two tries/.test(bscore), bscore.slice(0, 200));
+  ok("...and a run of just the missed ones is offered", !!B.$("justmiss"));
+  B.$("justmiss").click();
+  ok("...which starts a shorter run", /of \d+/.test(B.q(".navpos")[0].innerHTML) &&
+     +B.q(".navpos")[0].innerHTML.match(/of (\d+)/)[1] < N,
+     B.q(".navpos")[0].innerHTML);
+  ok("...and says it is a second look", /second look/.test(B.$("card").innerHTML));
 
   group(rel + " — nothing unanswered slips past");
   /* Skip everything that is left and try to finish. */
